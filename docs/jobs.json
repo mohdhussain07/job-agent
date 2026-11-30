@@ -73,6 +73,24 @@
     ]
   },
   {
+    "title": "Technical Support & DevOps Engineer",
+    "company": "Atfinity",
+    "location": "Z\u00fcrich",
+    "description": "<p>Zurich, Switzerland</p><p>Atfinity is a no-code platform that banks use to automate client onboarding, KYC and other compliance-heavy processes, with AI built into how cases are configured and worked. Many customers run Atfinity on premises, behind strict networks and change processes, while others use our cloud or their own Kubernetes clusters. We\u2019re looking for an engineer to keep those installations healthy, get to the bottom of problems and help us ship and operate the product more reliably.</p><h2>What you\u2019ll do</h2><ul><li><p>Deploy, upgrade and operate Atfinity on Kubernetes (AKS, EKS, GKE) with our Helm chart, and on customer-hosted Docker Compose and VM setups.</p></li><li><p>Get installations working inside bank infrastructure: air-gapped or proxied networks, internal certificate authorities, SSO, Kerberos, and connections to core banking systems.</p></li><li><p>Investigate incidents end to end using logs, Grafana, Loki, Prometheus, Kubernetes events, database queries and the code itself.</p></li><li><p>Support the AI features in production: connecting each customer to the LLM provider they\u2019ve approved, keeping an eye on usage and behaviour, and tracing an unexpected AI result back to its configuration.</p></li><li><p>Look after MariaDB, Elasticsearch and Redis, including backups and restores with Velero.</p></li><li><p>Reproduce problems and hand developers clear findings, or fix them yourself.</p></li><li><p>Improve our deployment scripts, CircleCI pipelines, container images and runbooks so that every upgrade is easier than the last.</p></li></ul><h2>Our stack</h2><p>Python/Django, Celery, React/Next.js, MariaDB, Elasticsearch, Redis, nginx, Docker, Kubernetes, Helm, Azure, AWS, GCP, Velero, Grafana/Loki, Prometheus, CircleCI, LLM integrations and an MCP server. You don\u2019t need to know all of it on day one.</p><h2>What you\u2019ll bring</h2><ul><li><p>A degree in Computer Science or equivalent practical experience.</p></li><li><p>Solid Linux, networking (D",
+    "url": "https://www.arbeitnow.ch/jobs/companies/atfinity/technical-support-devops-engineer-zurich-381466",
+    "source": "Arbeitnow",
+    "posted_at": "2026-11-30T13:01:11+00:00",
+    "tags": [
+      "System and Network Administration"
+    ],
+    "match_score": 5,
+    "matched_skills": [
+      "Python",
+      "React",
+      "Azure"
+    ]
+  },
+  {
     "title": "Content Engineer, Developer Documentation",
     "company": "LiveKit",
     "location": "US Only",
@@ -90,32 +108,15 @@
     ]
   },
   {
-    "title": "Data Scientist",
-    "company": "Almedia",
+    "title": "Engineering Manager",
+    "company": "imago stock & people GmbH",
     "location": "Berlin",
-    "description": "<p style=\"min-height:1.5em\">Our bar is high, and this is the best place for ambitious builders.</p><p style=\"min-height:1.5em\">Bootstrapped and profitable from day one, Almedia is Germany\u2019s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Data Scientist</strong></p><p style=\"min-height:1.5em\">Berlin, On-site <br /><br />You'll join a small team of people who have built and shipped ML systems at scale. You'll work on real problems from week one with the support to solve them. Show us you can own more, and we'll give you more.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What You'll Do </strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build and ship models that predict user value, engagement, and reward behaviour. See them live in production.</p></li><li><p style=\"min-height:1.5em\">Design and run A/B tests on offers, rewards, and ranking. Work out what actually caused the result through causal reasoning.</p></li><li><p style=\"min-height:1.5em\">Build data infrastructure and measurement systems that let you reason rigorously about impact.</p></li><li><p style=\"min-height:1.5em\">Own undefined product problems from first idea to production. No playbook. You own it all.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What You'll Bring </strong>\ud83d\udca1</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Strong Python and SQL. You use AI tools to move faster, and you still verify the output.</p></li><li><p style=\"min-height:1.5em\">Research or academic background with proof of depth: published work, thesis, strong coursework, or competition results.</p></li><li><p style=\"min-height:1.5em\">You get going on a vague problem without waiting for a spec, and you take it further than you were asked.</p></li><li><p style=\"min-height:1.5em\">You qu",
-    "url": "https://www.arbeitnow.com/jobs/companies/almedia/data-scientist-berlin-334553",
+    "description": "<p>IMAGO is one of Europe's leading visual content platforms. Our collection of more than 800 million photos and videos is used every day by international clients across news media, broadcast, sports, brands and corporate sectors. For almost 30 years, we\u2019ve built a strong market position in Germany and continue evolving our platform to meet global digital demands. Our international team works closely together from our headquarters in the heart of Berlin.</p>\n<p>As our Engineering Manager, you lead one of our software engineering teams and are accountable for its people, delivery and technical quality. You work closely with our CTO to turn company strategy into clear priorities, and with colleagues across departments to build a platform that makes it easy for customers to discover and license the right content.</p>\n<p><em>This is a player-coach role with people leadership first. You stay close to the technical work and know when to step in and when to delegate.</em> </p>\n\n<h2>What you will do</h2>\n<ul>\n<li><strong>Lead and develop your engineers</strong> through regular one-to-ones, clear expectations, timely feedback and career development.</li>\n<li><strong>Turn business priorities into a realistic roadmap</strong>, owning the intake and prioritization of requests and making trade-offs explicit.</li>\n<li><strong>Collaborate across departments</strong> with Product, Content, Sales and Marketing to align expectations and resolve friction early.</li>\n<li><strong>Make delivery dependable</strong> with manageable increments, visible progress, early escalation of risks and follow-through to outcome.</li>\n<li>Own engineering standards in your team, covering code review, testing, reliability, security and incident follow-up.</li>\n<li><strong>Improve how the team works with AI and modern tools</strong>, keeping quality, security and maintainability in view.</li>\n</ul>\n<p><em>Our stack: Python, TypeScript, React.js (Next.js), Postgres, Kubernetes, Kafka, Elasticsearch and Het",
+    "url": "https://www.arbeitnow.com/jobs/companies/imago-stock-people-gmbh/engineering-manager-berlin-174861",
     "source": "Arbeitnow",
-    "posted_at": "2026-11-28T15:40:13+00:00",
+    "posted_at": "2026-11-30T15:00:54+00:00",
     "tags": [
-      "Tech"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "SQL"
-    ]
-  },
-  {
-    "title": "Engineering Manager (all genders)",
-    "company": "Wemolo",
-    "location": "Munich",
-    "description": "<p style=\"min-height:1.5em\"><strong>Wemolo is no ordinary company</strong> \u2013 we\u2019re revolutionizing conservative parking management with cutting-edge technology \ud83d\ude80</p><p style=\"min-height:1.5em\">We\u2019re product-focused: what you start, you finish. We foster an environment where innovation and personal development go hand in hand. Are you ready to own (y)our growth?</p><p style=\"min-height:1.5em\">If you\u2019re a <strong>strong engineer with leadership experience</strong> and a <strong>passion for guiding people while still staying close to the tech</strong>, this role is your next big step. You\u2019ll <strong>lead</strong> a talented engineering team, <strong>drive</strong> delivery of impactful projects, and <strong>help</strong> shape the way we build at Wemolo.</p><p style=\"min-height:1.5em\"><em>You\u2019ll lead the \u201cDriver team\u201d that owns Wemolo's B2C product: everything a driver sees and touches when they park with us. The team's work reaches real people every day, and you'll see the effect of what you ship right away.</em></p><p style=\"min-height:1.5em\"><em>Our UI surfaces are very varied: We build web apps, and we also build user flows for terminals and screens running on edge devices out in the field. The team has its own designer, so UX and UI are a core part of the work. Because we're close to the customer, we work hand in hand with Product and Customer Success to understand what drivers need and to fix their problems quickly.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What to expect</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>People Leadership</strong>: Lead and mentor the B2C team, building a culture of collaboration, ownership and learning</p></li><li><p style=\"min-height:1.5em\"><strong>Hands-on Guidance</strong>: Stay connected to the codebase and architecture (Python, React, TypeScript, Postgres, AWS Lambda) through hands-on work while supporting your team in making sound technical decisions.</p></li",
-    "url": "https://www.arbeitnow.com/jobs/companies/wemolo/engineering-manager-all-genders-munchen-473936",
-    "source": "Arbeitnow",
-    "posted_at": "2026-11-28T15:40:12+00:00",
-    "tags": [
-      "Engineering"
+      "Software Development"
     ],
     "match_score": 4,
     "matched_skills": [
@@ -124,49 +125,49 @@
     ]
   },
   {
-    "title": "Security Engineer",
-    "company": "Teampicnic",
-    "location": "Amsterdam",
-    "description": "&lt;h2&gt;&lt;strong&gt;In a nutshell&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Picnic is looking for a passionate engineer who loves to track down, investigate and eliminate weaknesses before they become security risks. Our Security team helps every product and engineering team build and run securely at scale. You will be building and shaping Picnic\u2019s defences across a vast landscape of IT and OT systems.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Tricks of the trade&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Ownership:&lt;/strong&gt; Own one or more security topics, on your own or together with a teammate, from planning to hands-on implementation.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Detection engineering: &lt;/strong&gt;Build and fine tune detections for malicious behaviour, and improve the SOC tooling we use to spot it.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Threat hunting: &lt;/strong&gt;Search security telemetry for attacker behavior, identify visibility gaps, and map detection coverage to MITRE ATT&amp;amp;CK.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;AI security: &lt;/strong&gt;Help Picnic use AI safely. AI is everywhere in how we work, and Security is at the forefront. Strengthen SOC visibility and response for emerging AI-related risks, helping teams adopt useful AI capabilities with confidence.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;SOC integration and automation: &lt;/strong&gt;Improve SIEM workflows, enrich alerts with useful context, and automate repeatable investigation steps.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;On-call:&amp;nbsp;&lt;/strong&gt;Take part in our on-call rotation to help keep Picnic secure.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Our Tech: &lt;/strong&gt;Java 21/25 (Spring 6 with Spring Boot 3.5, Reactor, Immutables, Maven), React, Angular, RabbitMQ, Kafka, PostgreSQL, MongoDB, Git, Docker, AWS, Helm, Terraform, Kubernetes, Vault, Datadog, Python 3.x&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;We\u2019re looking for&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li",
-    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/security-engineer-amsterdam-433686",
+    "title": "Application Support Engineer \u2013 Finance IT (SQL, Python)",
+    "company": "PROSTAFF Schweiz GmbH",
+    "location": "Z\u00fcrich",
+    "description": "<p>F\u00fcr unseren Kunden in Z\u00fcrich suchen wir einen Technical Application Support Engineer, der den Betrieb der Finance-IT-Anwendungen stabilisiert. In dieser Rolle verbinden Sie Duty Management mit technischem Applikationssupport. Sie priorisieren Incidents, analysieren Fehler eigenst\u00e4ndig und setzen kleinere Korrekturen direkt um.</p>\n<ul>\n<li><p>Incidents und Service Requests entgegennehmen, qualifizieren, priorisieren und selbst bearbeiten oder an die zust\u00e4ndigen Spezialist:innen weiterleiten</p>\n</li>\n<li><p>Applikationsst\u00f6rungen, Schnittstellenfehler und fehlgeschlagene Batch-Jobs anhand von Logs und SQL-Abfragen untersuchen</p>\n</li>\n<li><p>Kleinere Fehlerkorrekturen, Patches und Konfigurations\u00e4nderungen im Rahmen der bestehenden Change- und Release-Prozesse umsetzen</p>\n</li>\n<li><p>Die Abstimmung zwischen Finance, Controlling, IT und externen Dienstleistern koordinieren und offene St\u00f6rungen bis zur L\u00f6sung nachverfolgen</p>\n</li>\n<li><p>Den technischen Betrieb w\u00e4hrend der Monats- und Jahresabschl\u00fcsse unterst\u00fctzen und bei Wartungsarbeiten, Deployments und Releases mitwirken</p>\n</li>\n<li><p>Wiederkehrende St\u00f6rungen und Automatisierungsm\u00f6glichkeiten identifizieren, die Betriebsdokumentation pflegen und die \u00dcbergabe an die k\u00fcnftigen Applikationsverantwortlichen unterst\u00fctzen</p>\n</li>\n<li><p>Mehrj\u00e4hrige Erfahrung im technischen Applikationssupport, im Applikationsbetrieb, in der Softwareentwicklung oder in einer vergleichbaren technischen Rolle</p>\n</li>\n<li><p>Fundierte SQL-Kenntnisse und Praxiserfahrung mit relationalen Datenbanken, idealerweise Oracle</p>\n</li>\n<li><p>Erfahrung mit mindestens einer Programmier- oder Skriptsprache wie PL/SQL, Python, PowerShell oder Shell sowie die F\u00e4higkeit, bestehenden Code zu lesen und gezielt anzupassen</p>\n</li>\n<li><p>Routine in der technischen Fehleranalyse \u00fcber mehrere Anwendungen hinweg sowie Verst\u00e4ndnis f\u00fcr APIs, Schnittstellen, Systemintegrationen und Batch-Verarbeitung</p>\n</li>\n<li><p>Vertraut mit Incident-, Change- ",
+    "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/application-support-engineer-finance-it-sql-python-zurich-6376",
     "source": "Arbeitnow",
-    "posted_at": "2026-11-29T06:55:18+00:00",
+    "posted_at": "2026-11-30T11:31:00+00:00",
     "tags": [
-      "Engineering"
+      "Applications Administration"
     ],
     "match_score": 4,
     "matched_skills": [
       "Python",
-      "React"
+      "SQL"
     ]
   },
   {
-    "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
-    "company": "Luminovo GmbH",
-    "location": "\ud83c\uddea\ud83c\uddfa Europe (remote)",
-    "description": "<p style=\"min-height:1.5em\">From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation - and we\u2019re here to remove the bottlenecks that slow it down.</p><p style=\"min-height:1.5em\">Luminovo helps innovators to bring new electronic products to life - faster, cheaper, and more sustainably.<br /></p><p style=\"min-height:1.5em\">Join us and shape the future of technology!<br /></p><h1>\ud83d\ude80 Your opportunity</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Have you connected ERPs like SAP S/4HANA, Microsoft Dynamics, Infor, or proALPHA to other systems, through REST APIs, IDocs, database access, or file exports?</p></li><li><p style=\"min-height:1.5em\">Do you write Python, work comfortably with REST APIs, and want to build connectors on our API and MCP?</p></li><li><p style=\"min-height:1.5em\">Can you sit with a customer\u2019s IT team and their ERP consultant, map their part, stock, and price data field by field, and get everyone to agree on one plan?</p></li><li><p style=\"min-height:1.5em\">Do you want to spend your time helping customers with their ERP integrations and working on connector projects?</p></li><li><p style=\"min-height:1.5em\">Do you want to create measurable impact across a trillion-dollar industry?</p></li></ul><p style=\"min-height:1.5em\">Then this is your opportunity and we want you! \ud83e\udef5<br /></p><h1>\ud83c\udfaf Performance objectives</h1><p style=\"min-height:1.5em\">As Solutions Engineer: ERP Expert at Luminovo, you connect our customers\u2019 ERP systems to Luminovo and turn what you learn into connectors that work for many customers. About half your time goes to customer work in the Solutions team and half to connector work with Product.</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>ERP integration onboardings</strong>: Lead ERP integration onboardings from kickoff to go-live. Find out the customer\u2019s ERP, version, and deployment (on-prem or cloud), and how data can leave it: REST AP",
-    "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+    "title": "Working Student \u2013 Data Engineering",
+    "company": "Rewire",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "description": "<p><strong><em><span style=\"font-size:1.2em\"><span style=\"color:#7a7e8d\">Build AI that works in the real world</span></span></em></strong><span style=\"color:#000000\">&nbsp;</span></p><h4><strong><span style=\"color:#6B3DFF\">Who we are</span></strong></h4><p>Founded in 2006, Rewire is an applied AI company helping organizations reinvent how they work with data and AI.\u202fWe\u202fpartner with leading organizations across industries to create scalable business impact by solving complex challenges through data, AI, and technology. Our team of 100+ data scientists, engineers, and change agents\u202foperates\u202facross Europe from offices in the Netherlands and Germany. Strategic in intent and pragmatic in execution, we combine deep Data &amp; AI\u202fexpertise\u202fwith close, committed collaboration.\u202f</p><p>Collaboration, knowledge sharing, and continuous learning are at the heart of our culture. Through\u202ftopic\u202fcommunities, expert colleagues, and our internal academy, GAIN,\u202fyou'll\u202fhave plenty of opportunities to develop your skills in areas such as Agentic AI, Data Strategy, AI Product Development, and Technology Platforms, while helping clients achieve measurable results.\u202f</p><p>Join a team that loves learning, solving challenges together, and having fun along the way.\u202f<strong>Ready to join the ride?</strong>\u202f</p><h4><strong><span style=\"color:#6B3DFF\">Where you\u2019ll make a difference</span></strong></h4><ul><li><p style=\"text-align:start;\"><strong>Contribute</strong> to impactful data &amp; AI projects \u2013 by helping build the infrastructure, platforms, and applications that turn ideas into scalable, real-world solutions</p></li><li><p style=\"text-align:start;\"><strong>Enabling</strong> AI-powered solutions at scale \u2013 by working on data pipelines, cloud environments, or ML platforms</p></li><li><p style=\"text-align:start;\"><strong>Develop</strong> clean and scalable code \u2013 programming in languages such as Python, JavaScript, or Terraform</p></li><li><p style=\"text-align:start;\"><strong>Translate</str",
+    "url": "https://www.arbeitnow.nl/jobs/companies/rewire/working-student-data-engineering-amsterdam-378632",
     "source": "Arbeitnow",
-    "posted_at": "2026-11-28T18:40:19+00:00",
+    "posted_at": "2026-11-30T15:31:26+00:00",
     "tags": [
-      "Revenue"
+      "Data Engineering"
     ],
-    "match_score": 3,
+    "match_score": 4,
     "matched_skills": [
-      "Python"
+      "Python",
+      "JavaScript"
     ]
   },
   {
-    "title": "BI Development (m/w/d) mit Schwerpunkt KI-Enablement",
-    "company": "EXTERNUM UG (haftungsbeschr\u00e4nkt)",
-    "location": "Berlin",
-    "description": "<h2>WIR SUCHEN DICH</h2><p>Als externes Personalberatungsunternehmen suchen wir im Auftrag des renommierten Sicherheitsdienstleisters \u2013 <strong>W.I.S. Sicherheit + Service</strong> \u2013 eine(n) zuverl\u00e4ssige(n) <strong>Mitarbeiter*in (m/w/d) BI Development mit Schwerpunkt KI-Enablement f\u00fcr das zentrale Reporting.</strong></p><h2>DEIN NEUER ARBEITSPLATZ</h2><p>Die <strong>W.I.S. Sicherheit + Service</strong> bietet seit vielen Jahren zuverl\u00e4ssige und hochwertige Sicherheits- und Servicedienstleistungen in Deutschland und schafft dabei ein stabiles, wertsch\u00e4tzendes und zukunftssicheres Arbeitsumfeld. Mitarbeitende aus \u00fcber 70 Nationen tragen gemeinsam zum Unternehmenserfolg bei und f\u00f6rdern ein starkes, multikulturelles Miteinander. Im Tagesgesch\u00e4ft entstehen viele Daten zu Personal, Eins\u00e4tzen und Finanzen, die zentral in Qlik Sense ausgewertet werden. Du arbeitest eng mit dem BI-Manager und IT-Leiter zusammen und \u00fcbernimmst von Anfang an eigene Themen. Die Entscheidungswege sind kurz, und gute Ideen werden umgesetzt. KI setzt die <strong>W.I.S.</strong> dort ein, wo sie im Arbeitsalltag hilft. Dich erwartet ein sicherer und zukunftsweisender Arbeitsplatz in menschlich angenehmer Atmosph\u00e4re</p><h2>DEINE AUFGABEN</h2><ul><li><p><strong>Entwicklung und Pflege unserer Qlik Sense Apps</strong> und Datenmodelle</p></li><li><p><strong>Aufbau der Datenfl\u00fcsse aus MSSQL</strong> und den Fachsystemen ins Reporting</p></li><li><p>Gespr\u00e4che mit den Fachbereichen und <strong>Identifikation von KI-Potenzialen</strong></p></li><li><p>Entwicklung von Piloten gemeinsam mit der IT-Leitung und externen Beratern</p></li><li><p>Rollout erfolgreicher Piloten und Begleitung der Anwender im Alltag</p></li></ul><h2>DEINE QUALIFIKATION</h2><ul><li><p><strong>Studium oder Ausbildung im IT- oder Datenumfeld</strong> zwingend erforderlich</p></li><li><p><strong>Erfahrung mit einem BI-Tool</strong> (bspw. Qlik Sense, Power BI) w\u00fcnschenswert</p></li><li><p><strong>Sicherer Umgang mit SQL (bspw. MSSQL)</",
-    "url": "https://www.arbeitnow.com/jobs/companies/externum-ug-haftungsbeschrankt/bi-development-mit-schwerpunkt-ki-enablement-berlin-307907",
-    "source": "Arbeitnow",
-    "posted_at": "2026-11-28T10:30:51+00:00",
+    "title": "Data Analyst - Platform Migration",
+    "company": "Veremark",
+    "location": "UK Only",
+    "description": "<h3>Company Description</h3><p>Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster.</p><p>We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.</p><p>We have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.</p><p>But this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.</p><h3>Job Description</h3><p>We're hiring a Business &amp; Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&amp;A PMO, delivering analysis and data tasks against our established integration playbook.</p><p>Veremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.</p><p>You'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.</p><p>What you'll do</p><p>\u00c2\u00a0</p><p><strong>Profile and map</strong></p><ul><li><p>Profile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.</p></li><li><p>Build and maintain field-level mappings between the two data models, ",
+    "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
+    "source": "RemoteOK",
+    "posted_at": "2026-11-29T02:20:43+00:00",
     "tags": [
-      "Remote",
-      "Business Intelligence"
+      "programming"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -174,35 +175,35 @@
     ]
   },
   {
-    "title": "Regional Sales Director, Data Security - EMEA & APJ",
-    "company": "zscaler",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.&lt;/p&gt;\n&lt;p&gt;We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Role: &lt;/strong&gt;We are looking for a Regional Sales Director to join our Data Security sales team. This is a field based role covering EMEA &amp;amp; APJ, reporting to the GVP Speciality Sales. As the Regional Director you will be responsible for a team of 10 Data Security Specialist Account Executives across EMEA &amp;amp; APJ.&lt;/p&gt;\n&lt;p&gt;* Location is flexible to major EU cities *&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do (Role Expectations)&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;17,0,0&quot;&gt;&lt;strong data-path-to-node=&quot;17,0,0&quot; data-index-in-node=&quot;0&quot;&gt;Talent Leadership:&lt;/strong&gt; Recruit, hire, and develop world-class specialist sales talent in EMEA and APJ. B",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/zscaler/regional-sales-director-data-security-emea-apj-340868",
+    "title": "Frontend Engineer (m/f/x)",
+    "company": "Goegmbh",
+    "location": "Berlin",
+    "description": "&lt;p&gt;At go-e, we have been pursuing the development of our vision with passion and strength from the very beginning. We are moving in an area that is characterized by breakthroughs and growth and that requires a lot of personal responsibility and creative solution finding. On our journey towards the energy transition, the mixture of innovation and security, regional and international, self-realization and professionalism is the ideal fuel for our mutual growth.&lt;/p&gt;\n&lt;p&gt;Help build the Portal, a modern web platform for fleet managers and technicians. As a&lt;strong&gt; Frontend Engineer (m/f/x)&lt;/strong&gt;, you will turn product ideas into responsive, accessible interfaces using &lt;strong&gt;React and TypeScript.&lt;/strong&gt; Join a collaborative team that values autonomy, ownership, code quality, and learning, and deliver features with visible customer impact.&lt;/p&gt;\n&lt;p&gt;With your contribution, you will impact how people will charge their cars in the future. Come and join the team in Berlin (GER) that is building the future of innovative charger solutions for e-mobility!&lt;/p&gt;\n&lt;h3&gt;Your area of responsibility&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Build and deliver frontend features for the Portal using React and TypeScript.&lt;/li&gt;\n&lt;li&gt;Work with product, design, and backend specialists to translate requirements into user interfaces.&lt;/li&gt;\n&lt;li&gt;Integrate RESTful APIs and WebSocket communication, including asynchronous data, caching, and error handling.&lt;/li&gt;\n&lt;li&gt;Write clean, maintainable, performant code and unit and integration tests.&lt;/li&gt;\n&lt;li&gt;Contribute to code reviews, design discussions, and frontend architectural decisions.&lt;/li&gt;\n&lt;li&gt;Troubleshoot existing features, improve performance, and share knowledge with other engineers.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;Who we\u2019re looking for&lt;strong&gt;:&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Strong experience building web applica",
+    "url": "https://www.arbeitnow.com/jobs/companies/goegmbh/frontend-engineer-berlin-322695",
     "source": "Arbeitnow",
-    "posted_at": "2026-11-29T09:55:18+00:00",
+    "posted_at": "2026-11-30T15:55:17+00:00",
     "tags": [
-      "Global Specialty Sales"
+      "Development"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Agile"
+      "React"
     ]
   },
   {
-    "title": "AI Engineer (Perception) H/F",
-    "company": "Marsorobotics",
-    "location": "Paris",
-    "description": "<p style=\"min-height:1.5em\">At Marso, as an <strong>AI Engineer focused on perception</strong>, you will develop the models that let the Marso robot understand its environment: detecting, locating and tracking loads, obstacles and people in warehouses. You will own the full lifecycle of perception models from data quality and training to production reliability.</p><p style=\"min-height:1.5em\"></p><h1><strong>Responsibilities</strong></h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop, train and evaluate embedded perception models: object detection, segmentation, pose estimation and scene understanding.</p></li><li><p style=\"min-height:1.5em\">Fuse data from multiple sensors (cameras, depth sensors, lidar, IMU) to deliver robust perception in real operating conditions.</p></li><li><p style=\"min-height:1.5em\">Define and measure data quality for perception and automate dataset extraction and labeling from field logs.</p></li><li><p style=\"min-height:1.5em\">Make sure models stay reliable through every deployment stage from PoCs and field tests to production, including changes in lighting, loads and sites.</p></li><li><p style=\"min-height:1.5em\">Optimize models for embedded hardware to meet latency and compute constraints while maintaining the output quality.</p></li><li><p style=\"min-height:1.5em\">Set up standardized evaluation and regression testing so that every model release is measurably better.</p></li><li><p style=\"min-height:1.5em\">Build internal tools to visualize and debug sensor data, predictions and model performance.</p></li></ul><p style=\"min-height:1.5em\"></p><h1><strong>Profile</strong></h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">4 to 6 years of experience in AI/ML engineering focused on computer vision or 3D perception, ideally in robotics or autonomous systems.</p></li><li><p style=\"min-height:1.5em\">Strong command of Python and deep learning frameworks (PyTorch or equivalent).</p></li><li><p style=\"min-height:1.",
-    "url": "https://www.arbeitnow.fr/jobs/companies/marsorobotics/ai-engineer-perception-h-f-paris-480223",
+    "title": "Customer Success B2B + Performance-Marketing-Manager/in B2B (m/w/d) 20h/w",
+    "company": "uNaice GmbH",
+    "location": "Werther",
+    "description": "<p><strong>uNaice ist Pionier im Bereich der automatisierten Contentproduktion.</strong> Wir machen aus Rohdaten verkaufsf\u00e4hige Inhalte. Das geht durch KI-Automatisierung mit festen Regeln statt Prompt-Gl\u00fccksspiel. Unsere vier Produkte decken die ganze Kette ab:</p><ul><li><p><strong>DataNaicer</strong> bringt chaotische Lieferantendaten in eine saubere, ontologiebasierte Struktur und reichert diese, wie durch Zauberhand, an.</p></li><li><p><strong>axite</strong> schreibt daraus tausende individuelle Produkt- und Kategorietexte in \u00fcber 110 Sprachen, mit automatischem Faktencheck.</p></li><li><p><strong>News Stream</strong> macht aus Expertenwissen Blogartikel, Social Posts, Newsletter und Podcasts, die Wochen im Voraus geplant sind.</p></li><li><p><strong>Lead Stream</strong> l\u00e4sst KI-Agenten passende B2B-Kunden finden und pers\u00f6nlich anschreiben, bis der Vertrieb \u00fcbernimmt.</p></li></ul><p>Unseren Systemen vertrauen Marken wie <strong>Adidas, WAGO, TUI, Cordes & Graefe</strong> und <strong>C&A</strong>. Dazu kommen Hersteller, Gro\u00dfh\u00e4ndler, Verlage und Beratungen. Bei uns arbeitest du nicht an Demos, sondern an Software, die jeden Tag Millionen Datenpunkte verarbeitet und live auf gro\u00dfen Shops l\u00e4uft. Das Team ist klein und arbeitet remote und auf Augenh\u00f6he. Was du baust, ist schnell beim Kunden.</p><p>F\u00fcr unser Team suchen wir eine Person, die digitales Wachstum ganzheitlich versteht, Potenziale eigenst\u00e4ndig erkennt und Verantwortung f\u00fcr deren Umsetzung \u00fcbernimmt. Von der ersten Aufmerksamkeit \u00fcber die Conversion bis zur langfristigen Kundenbindung!</p><h2><strong>Deine Aufgaben</strong></h2><h3><strong>Growth & Performance Marketing</strong></h3><p>Entwicklung, Umsetzung und kontinuierliche Optimierung datengetriebener Marketingstrategien zur Steigerung von Reichweite, qualifiziertem Traffic und Conversions</p><p>Konzeption und Optimierung vollst\u00e4ndiger Marketing Funnels von der Leadgenerierung \u00fcber MQL und SQL bis zur Kundenkonversion und langfristigen Bindung</p><",
+    "url": "https://www.arbeitnow.com/jobs/companies/unaice-gmbh/customer-success-b2b-performance-marketing-manager-in-b2b-20h-w-werther-361481",
     "source": "Arbeitnow",
-    "posted_at": "2026-11-28T09:40:17+00:00",
+    "posted_at": "2026-11-30T14:47:45+00:00",
     "tags": [
-      "Intelligent Robotics"
+      "Online Marketing"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Python"
+      "SQL"
     ]
   }
 ]
