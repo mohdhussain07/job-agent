@@ -1,75 +1,18 @@
 [
   {
-    "title": "Sr Dynamics 365 App Developer (remote)",
-    "company": "Protective Life",
+    "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+    "company": "Luxury Presence",
     "location": "US Only",
-    "description": "<div><span>The work we do has an impact on millions of lives, and you can be a part of it.</span></div><div><span>We\u00c2\u00a0help protect our customers against life\u00e2\u0080\u0099s uncertainties.\u00c2\u00a0Regardless of\u00c2\u00a0where you work within the\u00c2\u00a0company, you\u00e2\u0080\u0099ll be\u00c2\u00a0helping provide protection and peace of mind when our customers need it most. </span></div><div>\n<p><strong>Job Summary and Objective of the Position</strong></p>\n<p><br />The Application Developer will work as part of the Enterprise Delivery team under the direction of the Director of Dynamics Application Development. The position relies on experience and judgment to build, enhance, and support Dynamics 365 solutions for multiple areas of the business, requiring a broad degree of independence, knowledge, and problem-solving skills.<br />The Application Developer will be responsible for designing and developing new Enterprise web components in Dynamics 365 using C#, SQL, .Net, JavaScript, CRM Plugins, Azure Functions, Power Automate, Power Apps, as well as extending and supporting existing applications.</p>\n<p>Additional responsibilities include designing and developing new applications and automations as well as extending and supporting existing solutions using the Power Platform including any of the following: Power Apps, Power Automate, Power Virtual Agents, Dataverse, Power FX, Azure Logic Apps, Azure Functions, Azure API Management Gateway, PCF Controls, and SQL Server.</p>\n<p>The ideal candidate will be a strong communicator, and self-starter working in an agile environment. They will require a high level of experience understanding business problems and coding technically sound solutions following industry best practices while exhibiting the ability to communicate in both a technical and non-technical or business manner, depending on the audience. \u00c2\u00a0They will be pivotal in adhering to standards for application development and implementation. A familiarity with other serverless microservices, automation, and low code platf",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
+    "description": "<div><span><strong>Luxury Presence </strong>is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over </span><span>30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business.</span></div><div>\n<h2><strong>The Opportunity</strong></h2>\n<p>Client Marketing is how Luxury Presence markets our agents: their social presence, search visibility, ads, lead nurture, and the content that connects all of it. We believe the best marketing for an agent is built from that agent's own brand, photos, stories, and preferences, not from generic templates. AI makes that possible at a scale no agency could match.</p>\n<p>We're hiring two <strong>Staff Product Engineers</strong> to make it real. You'll be paired with a product manager or designer and handed problems, not specs. Your job is to figure out what agents actually need, shape a solution with your partners, ship it, and keep improving it until it works. Strong platform engineers handle the heavy infrastructure alongside you, so your energy goes into the product.</p>\n<p>This role is for someone who measures their work by whether customers use it and love it, not by tickets closed.</p>\n<h2>What You'll Do</h2>\n<ul>\n<li>Shape the work with Product and Design. Join discovery, question assumptions, and help decide what's worth building before any code gets written.</li>\n<li>Own features end to end. Take ambiguous problems from idea to production, then track adoption and feedback and iterate until the feature earns its place.</li>\n<li>Build AI-driven experiences. Design the prompts, structured outputs, and agent workflows that turn an agent's brand into marketing that feels personal, with quality checks that show you it's working.</li>\n<li>Ship across the stack. Build in TypeScript, React, Node, and Postgres, ",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
     "source": "RemoteOK",
-    "posted_at": "2026-11-26T10:40:21+00:00",
+    "posted_at": "2026-12-01T01:40:34+00:00",
     "tags": [
       "programming"
     ],
-    "match_score": 6,
+    "match_score": 2,
     "matched_skills": [
-      "JavaScript",
-      "SQL",
-      "Agile",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Senior Software Developer",
-    "company": "Loopio Inc.",
-    "location": "Toronto",
-    "description": "<h1><strong>Take your career to new heights with Loopio! \u00f0\u009f\u009a\u0080\u00e2\u009c\u00a8</strong></h1><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Loopio is a workplace that unleashes learning &amp; growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and are eager to grow and build their careers. At Loopio, we genuinely support each other, because true success comes from working as #oneteam.</p><p style=\"min-height:1.5em\">Loopio is on the hunt for a <strong>Senior Software Developer </strong>with an AI engineering background who thrives on solving complex problems and is driven by curiosity. If you have taken LLM-based systems from idea to production and want your work to help leading organizations respond to RFPs faster and with more confidence, this is the role for you.</p><p style=\"min-height:1.5em\">You\u00e2\u0080\u0099ll join a team of Engineers, ML practitioners, Product Managers, and Designers to design and ship AI-powered features, from agentic workflows that reason over long and messy documents to the evaluation and monitoring that keep them reliable in production. At Loopio, we value clean code, evidence-driven decisions, continuous improvement, and knowledge sharing. From shaping technical direction to mentoring teammates, you\u00e2\u0080\u0099ll play a key role in scaling our systems and evolving our product.</p><p style=\"min-height:1.5em\">We\u00e2\u0080\u0099re deeply collaborative. Whether it\u00e2\u0080\u0099s pair programming, technical design reviews, error-analysis sessions, or whiteboarding ideas, we believe the best solutions are built together. If you\u00e2\u0080\u0099re excited by owning problems from zero, letting evidence drive your decisions, and leaving things better than you found them, let\u00e2\u0080\u0099s build the future together.<br /><br /><em>Note: This is an existing vacancy on the team</em></p><p style=\"min-height:1.5em\"></p><h2><strong>What You\u00e2\u0080\u0099ll Be Doing:</strong></h2><ul style=\"min-",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-    "source": "RemoteOK",
-    "posted_at": "2026-11-27T00:00:03+00:00",
-    "tags": [
-      "dev",
-      "design",
-      "amazon",
-      "react",
-      "hr",
-      "python",
-      "education",
-      "docker",
-      "technical",
-      "customer support",
-      "transcribing",
-      "testing",
-      "marketing",
-      "web dev",
-      "exec",
-      "virtual assistant",
-      "javascript",
-      "elasticsearch",
-      "java",
-      "serverless",
-      "cloud",
-      "php",
-      "sql",
-      "typescript",
-      "node",
-      "ads",
-      "api",
-      "content writing",
-      "senior",
-      "ops",
-      "legal",
-      "medical",
-      "engineer",
-      "recruiter",
-      "backend",
-      "digital nomad"
-    ],
-    "match_score": 5,
-    "matched_skills": [
-      "Python",
-      "JavaScript",
-      "React",
-      "SQL"
+      "React"
     ]
   },
   {
@@ -89,16 +32,31 @@
     ]
   },
   {
-    "title": "AI Solutions Consultant (w/m/d) \u2013 Software-Rollout & Customer Success",
-    "company": "aubex GmbH",
-    "location": "Hockenheim",
-    "description": "<p>Was sich automatisieren l\u00e4sst, sollte auch automatisiert sein. Seit \u00fcber 15 Jahren entwickeln wir digitale L\u00f6sungen f\u00fcr die Automobilbranche. Heute bauen wir KI-Mitarbeiter wie den orderBot, die in Autoh\u00e4usern Auftr\u00e4ge vorbereiten, Systeme verbinden und Serviceprozesse automatisieren.</p><p>Als AI Solutions Consultant bringst du unsere L\u00f6sungen zum Kunden \u2013 und zwar so, dass sie dort wirklich funktionieren. Daf\u00fcr f\u00fchrst du nicht nur das Projekt, sondern baust die L\u00f6sung selbst und entwickelst sie weiter.</p><h2>Aufgaben \u2013 Das wirst du rocken!</h2><ul><li><p>Du nimmst beim Kick-off die Abl\u00e4ufe im Autohaus auf und erkennst, wo KI den gr\u00f6\u00dften Hebel hat.</p></li><li><p>Die passenden Features und KI-Workflows baust du selbst: Prompts, Abl\u00e4ufe, Regeln und Tests \u2013 mit unseren Tools, Low-Code und KI-Assistenten.</p></li><li><p>Du steuerst das Projekt bis zum Go-live, stimmst dich mit Kunden und unseren Teams ab und schulst die Anwender.</p></li><li><p>Nach dem Go-live bleibst du als Ansprechpartner dran, misst, wie gut die Automatisierung l\u00e4uft, und optimierst sie, bis sie im Alltag zuverl\u00e4ssig tr\u00e4gt.</p></li><li><p>Was du beim Kunden lernst, nutzt du auch intern: Du automatisierst unsere eigenen Abl\u00e4ufe und machst unsere Prozesse besser.</p></li></ul><h2>Qualifikation \u2013 It's a match!</h2><ul><li><p>Du hast schon selbst L\u00f6sungen mit KI gebaut, die im Einsatz sind \u2013 einen Workflow, einen Agenten, eine Automatisierung, beruflich oder privat. Erz\u00e4hl uns, wie du dahin gekommen bist.</p></li><li><p>Du verstehst, wie LLMs ticken: Du schreibst und testest Prompts systematisch, erkennst, warum ein Modell danebenliegt, und wei\u00dft, wann KI die richtige L\u00f6sung ist \u2013 und wann nicht. Low-Code, APIs oder ein bisschen Python setzt du daf\u00fcr selbstverst\u00e4ndlich ein.</p></li><li><p>Abgeschlossenes Studium (z. B. BWL, Wirtschaftsinformatik) oder eine vergleichbare Ausbildung.</p></li><li><p>Du hast Erfahrung in Beratung, Projektmanagement, Customer Success oder Software-Rollouts \u2013 oder du st",
-    "url": "https://www.arbeitnow.com/jobs/companies/aubex-gmbh/ai-solutions-consultant-software-rollout-customer-success-hockenheim-161641",
+    "title": "Sales Account Executive  Enterprise- Expansion",
+    "company": "zscaler",
+    "location": "Remote",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.&lt;/p&gt;\n&lt;p&gt;We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;a style=&quot;display: block;  overflow: hidden; position: relative;&quot; href=&quot;https://share.synthesia.io/35a0c2a2-c772-4d2a-b571-808b7462c25f&quot; target=&quot;_blank&quot;&gt; &lt;img style=&quot;width: 100%;   display: block;  max-width: 100%;&quot; src=&quot;https://image.synthesia.io/35a0c2a2-c772-4d2a-b571-808b7462c25f/thumbnail.gif&quot; alt=&quot;Inside the Life of a Zscaler Enterprise Account Executive&quot;&gt; &lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Role&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;We are looking for an Account Executive, Enterprise Germany to join our team. This is a remote role, reporting to the Regional Director in the Enterprise department. In this role, you will drive the strategic expansion of an existing ",
+    "url": "https://www.arbeitnow.com/jobs/companies/zscaler/sales-account-executive-enterprise-expansion-407637",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-01T16:30:59+00:00",
+    "posted_at": "2026-12-03T03:55:20+00:00",
     "tags": [
-      "Consulting",
-      "Engineering"
+      "EMEA Field Sales"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Agile"
+    ]
+  },
+  {
+    "title": "Software Engineer - Robot Testing",
+    "company": "Flink",
+    "location": "Z\u00fcrich",
+    "description": "<p style=\"min-height:1.5em\"><strong>Flink Robotics</strong> is a fast-paced startup backed by world-class VCs, originating from the Computational Robotics Lab at ETH Zurich. We\u2019re building the next generation of plug-and-play robots, powered by a novel approach to make robots autonomous. Our robots are designed to revolutionize material handling, from stacking boxes to sorting parcels and unloading goods.</p><p style=\"min-height:1.5em\">We\u2019re looking for a <strong>Software Engineer - Robot Testing</strong> who loves debugging, stress-testing and is ready to push the boundaries of robots that move the world\u2019s parcels. In this role, you\u2019ll be at the heart of our product development process.</p><p style=\"min-height:1.5em\"><strong>The role.</strong> When a robot at a customer site misbehaves, you find out why from its logs and recordings, fix the site config or file a precise bug, and turn the failure into a test. You build the replay and hardware-in-the-loop tests that every release must pass before it reaches our robots. You find the limits and edge cases that make our robots fail and turn those into reproducible red/green tests.</p><p style=\"min-height:1.5em\"><strong>What you'll do</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build and own the testing harness in our lab.</p></li><li><p style=\"min-height:1.5em\">Debug deployed robots remotely and on site: logs, recordings, metrics.</p></li><li><p style=\"min-height:1.5em\">Turn field failures into replay and hardware-in-the-loop regression tests.</p></li><li><p style=\"min-height:1.5em\">Run the release gate that tests each new robot image on our workshop cells.</p></li><li><p style=\"min-height:1.5em\">Fix simple bugs in our C++/Python codebase.</p></li></ul><p style=\"min-height:1.5em\"><strong>What you bring</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Strong Linux debugging skills: SSH, systemd, logs.</p></li><li><p style=\"min-height:1.5em\">Working knowledge of C++ or ",
+    "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-03T00:40:29+00:00",
+    "tags": [
+      "Physical Reasoning"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -106,102 +64,35 @@
     ]
   },
   {
-    "title": "Softwareentwickler (m/w/d)",
-    "company": "DM Tree Technologies GmbH",
-    "location": "Giessen",
-    "description": "<h2>Softwareentwicklung bei DM Tree Technologies GmbH</h2><p>DM Tree entwickelt eine Softwareplattform f\u00fcr Ingenieur- und Planungsb\u00fcros in der technischen Geb\u00e4udeausr\u00fcstung und verbindet Projektarbeit, Fachwissen, Checklisten und KI-Unterst\u00fctzung. F\u00fcr die Weiterentwicklung suchen wir Verst\u00e4rkung mit fundiertem Architekturverst\u00e4ndnis und selbstst\u00e4ndiger Arbeitsweise</p><h2>Ihre Aufgaben</h2><ul><li><p>Du entwickelst unsere Webanwendung im Frontend und Backend weiter in TypeScript und React/Next.js sowie Go.</p></li><li><p>Du analysierst Architektur und Datenfl\u00fcsse und baust wartbare, skalierbare L\u00f6sungen.</p></li><li><p>Du bereitest technische Entscheidungen vor, setzt sie um und beh\u00e4ltst dabei Sicherheit, Zuverl\u00e4ssigkeit, Aufwand und Kosten im Blick.</p></li><li><p>Du entwickelst Datenmodelle, Schnittstellen und Berechtigungskonzepte weiter und behebst Fehler und Performanceprobleme.</p></li><li><p>Du k\u00fcmmerst dich um Code-Reviews, automatisierte Tests und technische Dokumentation.</p></li><li><p>Gemeinsam mit dem Fachteam machst du aus Anforderungen umsetzbare L\u00f6sungen.</p></li></ul><h2>Ihr Start bei uns</h2><ul><li><p>Sehr gute Kenntnisse in TypeScript und React/Next.js, Backend-Erfahrung, gern mit Go.</p></li><li><p>Sicher mit PostgreSQL, APIs, Authentifizierung und Berechtigungen in mandantenf\u00e4higen Anwendungen.</p></li><li><p>Erfahrung mit Cloud-Infrastruktur, Git, CI/CD und automatisierten Tests.</p></li><li><p>Mehrj\u00e4hrige Erfahrung mit produktiv betriebenen Web- oder SaaS-Anwendungen.</p></li><li><p>Fundierte Kenntnisse in Softwarearchitektur und Erfahrung mit eigenen technischen Entscheidungen.</p></li><li><p>Strukturierte, eigenst\u00e4ndige Arbeitsweise und gutes Deutsch, um Technik verst\u00e4ndlich zu erkl\u00e4ren.</p></li><li><p>Von Vorteil: Erfahrung mit KI-Integrationen, Dokumentenverarbeitung oder der Planungsbranche.</p></li></ul><p></p><p>Was wir bieten</p><ul><li><p>Viel Gestaltungsspielraum bei Architektur und Produkt.</p></li><li><p>Direkte Zusammenarbeit mit",
-    "url": "https://www.arbeitnow.com/jobs/companies/dm-tree-technologies-gmbh/softwareentwickler-giessen-478295",
+    "title": "Technical support mit UX Design Background",
+    "company": "PrivaSphere AG",
+    "location": "Z\u00fcrich",
+    "description": "<p>PrivaSphere Secure Messaging ist die innovative Schweizer Plattform f\u00fcr sichere E-Mail- und Online-Anwendungen. Um unsere Dienstleistungen und Technologie weiter auszubauen, suchen wir einen dynamischen <strong>Technical support mit User Experience Background.</strong></p><h2>Haupt-Aufgaben</h2><ul><li><p>Unterst\u00fctzung des Account Managers bei der Umsetzung von Kundenprojekten</p></li><li><p>Beratung von Kunden und technischen Partnern bei der Implementierung und Konfiguration von PrivaSphere Secure Messaging</p></li><li><p>Spezifikation von neuen Features zur Entwicklung - insbesondere im UX-Bereich</p></li><li><p>Mithilfe beim technischen Support f\u00fcr unsere Kunden</p></li><li><p>Wahrung der Kundeninteressen im internen Entwicklungsprozess</p></li><li><p>Mithilfe beim Testprozess f\u00fcr neue Komponenten</p></li><li><p>Unterst\u00fctzung der Vertriebsorganisation bei der technischen Beratung und Umsetzung von Kundenprojekten</p></li><li><p>Erledigung administrativer Aufgaben im Zusammenhang mit Kunden (Benutzerverwaltung, Rechnungsstellung etc.) und Lieferanten (Rechnungspr\u00fcfung, Bestellungen etc.)</p></li><li><p>Erheben und auswerten von Statistiken</p></li><li><p>Unterst\u00fctzung und Dokumentation von Produkten und Dienstleistungen</p></li><li><p>Interner Support (Technik und Betrieb)</p></li></ul><h2>Qualifikation</h2><ul><li><p>Mehrj\u00e4hrige Erfahrung in \u00e4hnlichem Umfeld</p></li><li><p>Flair f\u00fcr Security, Datenschutz, Open Source und gutes Verst\u00e4ndnis f\u00fcr Internet Technologien</p></li><li><p>Sehr gute PC-Anwenderkenntnisse im Umgang mit Betriebssystemen und Programmen, insbesondere MS Produkte (Anwendung und Konfiguration)</p></li><li><p>Verst\u00e4ndnis von Linux und SQL-DB als zus\u00e4tzlicher Vorteil und Entwicklungsm\u00f6glichkeit</p></li><li><p>Gute schriftliche und m\u00fcndliche Kommunikation in Deutsch, Italienisch und Englisch (Franz\u00f6sisch als zus\u00e4tzlicher Vorteil)</p></li><li><p>Selbst\u00e4ndige und proaktive Arbeitsweise</p></li></ul><h2>Benefits</h2><p>Ergreifen Sie die Chance die ",
+    "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/technical-support-mit-ux-design-background-zurich-386236",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-01T16:00:58+00:00",
+    "posted_at": "2026-12-02T17:00:58+00:00",
     "tags": [
-      "Software Development"
+      "Applications Administration"
     ],
     "match_score": 2,
     "matched_skills": [
-      "React"
+      "SQL"
     ]
   },
   {
-    "title": "Wirtschaftsinformatiker / Legal Engineer (m/w/d)",
-    "company": "helpcheck",
-    "location": "D\u00fcsseldorf",
-    "description": "<p>Stell Dir vor, Du tr\u00e4gst aktiv zum digitalen Umbruch in der Rechtsbranche bei \u2013 Du baust eine technologische Br\u00fccke, die es Tausenden von Menschen erm\u00f6glicht, ihr Recht gegen gro\u00dfe Konzerne durchzusetzen. Bei helpcheck nutzen wir ein modulares System aus Low-Code-Tools, ma\u00dfgeschneidertem Custom Code und k\u00fcnstlicher Intelligenz, das uns erlaubt, neue Rechtsprodukte in Rekordzeit an den Markt zu bringen. </p><p>Zur Umsetzung unserer ambitionierten Wachstumsziele suchen wir Dich als <strong>Wirtschaftsinformatiker / Legal Engineer</strong> (m/w/d) in D\u00fcsseldorf. Du bist technisch getrieben, baust gerne selbst und hast Lust, KI in echte Prozesse zu bringen. Juristische Vorkenntnisse brauchst Du nicht \u2013 die bringt unser erfahrener Legal Engineer mit, mit dem Du eng zusammenarbeitest.</p><h2>Aufgaben</h2><ul><li><p><strong>Kanzleisystem weiterentwickeln:</strong> Du setzt Features und Verbesserungen an unserer Kanzleisoftware iusta und den angebundenen Systemen (u.a. Zoho CRM) entlang unserer Roadmap um \u2013 von der kleinen Anpassung bis zum neuen Teilprozess</p></li><li><p><strong>Workflows und Automatisierung:</strong> Du modellierst und baust Prozesse in unserer Workflow-Engine Camunda (BPMN) und in weiteren Low-Code-Tools und schreibst bei Bedarf kleine Skripte dahinter (z.B. JavaScript)</p></li><li><p><strong>KI-Anwendungen entwickeln:</strong> Du entwickelst gemeinsam mit uns KI-Funktionen, etwa zur Klassifizierung und Auswertung von Dokumenten, zur Datenextraktion und zur automatischen Erstellung von Schrifts\u00e4tzen, und bringst sie in den produktiven Kanzleibetrieb</p></li><li><p><strong>Qualit\u00e4t sichern:</strong> Du testest neue Features, reproduzierst Bugs und dokumentierst Prozesse so, dass das Team sie versteht und warten kann</p></li><li><p><strong>Zusammenarbeit:</strong> Du arbeitest eng mit unserem Legal Engineer, dem IT-Team, dem Produktmanagement, der Partnerkanzlei und dem Kundenservice zusammen und bringst eigene Ideen f\u00fcr die Roadmap ein</p></li></ul><h",
-    "url": "https://www.arbeitnow.com/jobs/companies/helpcheck/wirtschaftsinformatiker-legal-engineer-dusseldorf-289262",
+    "title": "Software Engineer (Java/Angular/Kubernetes)",
+    "company": "PrivaSphere AG",
+    "location": "Z\u00fcrich",
+    "description": "<p><strong>PrivaSphere</strong> is a Swiss technology company building a secure, scalable platform for encrypted email and online applications. To support our international growth, we are looking for a technically ambitious <strong>Full-Stack Software Engineer</strong> who enjoys building reliable, secure, user-focused systems end to end.</p>\n<h2>Tasks</h2>\n<ul>\n<li>Development of the PrivaSphere Technology and Platform (Front- and Backend), in particular<br>- Enable and execute the scaling of the current mid-sized special service to a<br>mass-calibrated, commercial global service (\u201cSingle Page\u201d)<br>- Add new features and eventually new product lines</li>\n<li>Maintenance of a world-class automated security testing framework for quality assurance and efficient regression testing</li>\n<li>Documentation of the technology for a growing development organization and<br>due-diligence/audits</li>\n<li>Project Management<br>- Assist Sales in Offering new functionality to customers<br>- Support COO in all technical matters<br>- Advance DevOps, continuous deployment, hardening</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Software development skills: Java / RDBMS / JavaScript + TypeScript / Angular / CSS / Docker / Kubernetes</li>\n<li>Solid knowledge of Java-related frameworks and technologies (e.g. Tomcat/JSP, JDBC, JavaMail)</li>\n<li>Team Player, Team Leader</li>\n<li>Ready to settle in the Z\u00fcrich area with a long-term commitment</li>\n<li>Capable of conceptual advancement of the technology</li>\n<li>Self-starter, relentless personality fitting into a growth environment, motivated for highest performance in particular in the area of security, end-user focus.</li>\n</ul>\n<p><strong>Nice to haves</strong></p>\n<ul>\n<li>Background in IT security and cryptography (JSSE/JCE, openssl, gnupg, BouncyCastle)</li>\n<li>Experience with automated testing frameworks (e.g. JUnit, Cypress)</li>\n<li>Understanding of messaging topics (basic experience with MTAs such as Postfix advantageous) and operati",
+    "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-01T15:30:54+00:00",
+    "posted_at": "2026-12-02T17:00:57+00:00",
     "tags": [
       "Software Development"
     ],
     "match_score": 2,
     "matched_skills": [
       "JavaScript"
-    ]
-  },
-  {
-    "title": "Python Software Engineer (m/w/d)",
-    "company": "Smart Systems Hub GmbH",
-    "location": "Dresden",
-    "description": "<p><strong>Aus Daten werden L\u00f6sungen. Aus Ideen werden Prototypen.</strong></p>\n<p>Du m\u00f6chtest nicht nur bestehende Software weiterentwickeln, sondern aus realen industriellen Herausforderungen neue technische L\u00f6sungen entstehen lassen? Du verbindest sehr gute Python- und Backend-Kenntnisse mit Erfahrung in Data Engineering, Data Science und k\u00fcnstlicher Intelligenz? </p>\n<p>Dann entwickle mit uns datenbasierte Anwendungen, Prototypen und Demonstratoren \u2013 gemeinsam mit Industrieunternehmen, Technologiepartnern, Start-ups und Forschungseinrichtungen. </p>\n<p><strong>\u00dcber den Smart Systems Hub</strong></p>\n<p>Der Smart Systems Hub in Dresden ist ein Innovationszentrum f\u00fcr die digitale und vernetzte Industrie. Wir bringen unterschiedliche technologische und fachliche Kompetenzen zusammen, um aus Ideen praktisch erprobbare L\u00f6sungen zu entwickeln. </p>\n<p>In Co-Innovationsprojekten, Design Sprints, Hackathons und Rapid-Prototyping-Formaten arbeiten wir an konkreten Herausforderungen aus Produktion und Industrie. Dabei verbinden wir Softwareentwicklung, Daten, k\u00fcnstliche Intelligenz, Sensorik, Hardware und Cloud-Technologien zu funktionierenden Gesamtl\u00f6sungen.</p>\n<h2>Aufgaben</h2>\n<p><strong>Deine Rolle</strong></p>\n<p>Als Python Software Engineer entwickelst du die technische Grundlage unserer datenbasierten und KI-gest\u00fctzten L\u00f6sungen. Dein Schwerpunkt liegt auf Python, Backend-Entwicklung, Data Engineering und Data Science. </p>\n<p>Du begleitest Projekte von der ersten technischen Einordnung \u00fcber die Architektur und Implementierung bis zum funktionsf\u00e4higen Prototyp. Dabei arbeitest du nicht in einem dauerhaft festgelegten Produktkontext, sondern an wechselnden industriellen Fragestellungen mit unterschiedlichen Partnern, Datenquellen und technischen Rahmenbedingungen. </p>\n<p>Du bewertest, was technisch machbar und sinnvoll ist, triffst pragmatische Architekturentscheidungen und sorgst daf\u00fcr, dass auch schnell entwickelte L\u00f6sungen auf einer professionellen Softwarebasis",
-    "url": "https://www.arbeitnow.com/jobs/companies/smart-systems-hub-gmbh/python-software-engineer-dresden-62682",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-01T15:00:45+00:00",
-    "tags": [
-      "Data Scientist"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Storage Engineer, AI Cluster Commissioning",
-    "company": "Firmus",
-    "location": "Sydney, Australia",
-    "description": "&lt;h1 id=&quot;storage-engineer-ai-cluster-commissioning&quot; data-line=&quot;1&quot;&gt;Storage Engineer, AI Cluster Commissioning&lt;/h1&gt;\n&lt;p&gt;&lt;em&gt;Role is open for candidates with existing Australian working rights.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;To be successful for the role you need to have:&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ol data-editing-info=&quot;{&amp;quot;applyListStyleFromLevel&amp;quot;:false,&amp;quot;orderedStyleType&amp;quot;:3}&quot;&gt;\n&lt;li&gt;\n&lt;div class=&quot;elementToProof&quot;&gt;Hands-on experience deploying, configuring, testing, managing High-Performance &amp;amp; Scale-Out Storage Systems&lt;/div&gt;\n&lt;div class=&quot;elementToProof&quot;&gt;(e.g. VAST Data, Weka, IBM Storage Scale (GPFS), PowerScale, Ceph, Lustre, and/or other high performance block and object storage solutions)&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;div class=&quot;elementToProof&quot;&gt;Experience designing/planning/executing benchmarks and acceptance tests.&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;div class=&quot;elementToProof&quot;&gt;Experience toubleshooting Linux-based storage environments, investigating filesystem, networking, and storage performance issues, analyzing system logs and diagnostics, resolving operational issues across storage servers and client systems&lt;/div&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;div class=&quot;elementToProof&quot;&gt;Experience automating storage deployment and configuration, implementing Infrastructure as Code practices, developing monitoring and alerting solutions (e.g. Ansible, Python, git, Prometheus, Grafana, Zabbix, etc. - the more the better)&lt;/div&gt;\n&lt;/li&gt;\n&lt;/ol&gt;\n&lt;h3 class=&quot;p1&quot;&gt;&lt;strong&gt;Firmus Technologies&lt;/strong&gt;&lt;/h3&gt;\n&lt;p class=&quot;p1&quot;&gt;Firmus Technologies is a global leader pioneering the development and operation of efficient AI infrastructure across Asia Pacific.&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;Foun",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/storage-engineer-ai-cluster-commissioning-sydney-australia-472763",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-01T18:55:34+00:00",
-    "tags": [
-      "AI Cluster Commissioning"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Customer Support, GPU Infrastructure",
-    "company": "Lyceum",
-    "location": "Z\u00fcrich",
-    "description": "<p style=\"min-height:1.5em\"><strong>Level:</strong> Mid \u00b7 <strong>Location:</strong> Z\u00fcrich or Berlin</p><h2><strong>Your mission</strong></h2><p style=\"min-height:1.5em\">You will be the first technical point of contact for customers running on Lyceum's GPU infrastructure. When a machine goes down or a workload misbehaves, you find out why, fix what you can, coordinate the rest with our engineers and data-centre partners, and keep the customer informed until it is solved.</p><h2><strong>Your focus</strong></h2><p style=\"min-height:1.5em\"><strong>Customer support:</strong> Answer technical questions and incidents from GPU and VM customers, mainly via chat, during European business hours.</p><p style=\"min-height:1.5em\"><strong>Troubleshooting:</strong> Investigate issues using logs, SSH and monitoring, and identify root causes.</p><p style=\"min-height:1.5em\"><strong>Coordination:</strong> Escalate to engineering or data-centre staff when needed and own the communication with the customer.</p><p style=\"min-height:1.5em\"><strong>Monitoring:</strong> Keep an eye on fleet health and react to alerts before customers notice.</p><p style=\"min-height:1.5em\"><strong>Runbooks:</strong> Document recurring issues and turn them into runbooks and improvements.</p><h2><strong>Your KPIs</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">First response time and time to resolution</p></li><li><p style=\"min-height:1.5em\">Share of tickets solved without engineering escalation</p></li><li><p style=\"min-height:1.5em\">Customer satisfaction with support</p></li><li><p style=\"min-height:1.5em\">Automations and runbooks created for recurring issues</p></li></ul><h2><strong>Your profile</strong></h2><p style=\"min-height:1.5em\">We consider candidates from diverse backgrounds, with a deep love for technical challenges and the desire to take on ownership beyond what's reasonably expected.</p><p style=\"min-height:1.5em\"><strong>Requirements</strong></p><ul style=\"min-height:1.",
-    "url": "https://www.arbeitnow.ch/jobs/companies/lyceum/customer-support-gpu-infrastructure-zurich-187256",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-01T15:40:17+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
-    "company": "Interactivated Solutions",
-    "location": "Groningen",
-    "description": "<p>We are looking for a Senior Full-Stack Developer with strong C# / .NET and React experience who already works AI-native and uses their own agentic development stack every day.</p><p>At Interactivated, our developers work for big US clients across various industries, such as healthcare, insurance, SaaS and e-commerce, from startups and scale-ups to enterprises. You join the client's team and work in their tools (Slack, Jira, GitHub), and you start contributing within days. We work with the industry's leading agentic tools (Claude Code, Cursor, Codex and the tools around them), and we use each one the way it is meant to be used. You will be one of these developers: a senior engineer who owns the work from the first commit to launch and uses AI to ship faster without lowering quality.</p><p>You will work closely with the client's team every day, so you need C1-level English, spoken and written, and you need to be able to partly cover US Eastern Time (EST) business hours. For some of these opportunities, flexible working hours with even more overlap with US business hours are a plus.</p><p><strong>Tasks</strong></p><ul><li><p>Develop, test and maintain scalable backend services with C# and ASP.NET Core / .NET</p></li><li><p>Build intuitive, responsive user interfaces with React and TypeScript (Angular on some projects)</p></li><li><p>Work with relational databases (PostgreSQL / SQL Server) and design clean data models</p></li><li><p>Use your agentic workflow (e.g. Claude Code, Cursor, Codex, JetBrains AI/Junie with Rider) to plan, generate, refactor and test code, while staying fully accountable for what you merge</p></li><li><p>Review, test and harden AI-generated code before it reaches production</p></li><li><p>Containerise and deploy applications to cloud infrastructure (Docker, AWS/Azure)</p></li><li><p>Take part in architecture discussions, estimates and sprint planning</p></li><li><p>Work directly with client developers, product owners and stakeholders in their",
-    "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-02T00:00:29+00:00",
-    "tags": [
-      "Remote",
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React",
-      "SQL",
-      "Azure"
     ]
   }
 ]
