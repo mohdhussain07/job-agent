@@ -1,5 +1,56 @@
 [
   {
+    "title": "Working Student Data Engineering & Analytics - Energy Operations (m/f/d)",
+    "company": "1KOMMA5\u02da",
+    "location": "Berlin",
+    "description": "<h2>1KOMMA5\u00b0</h2>\n<p>We are looking for you to join our tech team in Berlin, Munich, or Hamburg. 1KOMMA5\u00b0 is creating Germany's largest one-stop-shop for the sale, installation, and servicing of solar panels, heat pumps, electricity solutions, and charging infrastructure. And the best part? They are all interconnected!<br>Become a part of our mission and learn about our Product & Tech team!</p>\n<h2>Deine Position</h2>\n<p>We are looking for an enthusiastic and curious <strong>Working Student (15-20 hours/week)</strong> to join our journey. This is a unique opportunity for someone eager to learn how a modern analytics platform is built, scaled, and applied to business processes. You will be an integral part of the Energy Operations team, contributing to real projects and learning the practical side of data engineering, reporting and analysis.<br>You will \u2026  </p>\n<ul>\n<li>\u2026 own and maintain data pipelines for our energy operations from smart meter installation to the connection to the energy market.</li>\n<li>\u2026 create and maintain reports in Looker to get insights on everything related to smart meters, energy delivery and optimization, as well as billing our customers for the Dynamic Pulse service.</li>\n<li>\u2026 assist the team in maintaining the integrity and availability of our core operational data sets.</li>\n<li>\u2026 contribute to our codebase (primarily in Python) to automate routine operational analysis and improve data quality.</li>\n</ul>\n<h2>Dein Profil</h2>\n<ul>\n<li>Bachelor's or Master's program in Computer Science, Data Science, Engineering, Business Informatics, or a related field</li>\n<li>Comfortable writing SQL queries to select, join, and transform operational data</li>\n<li>Hands-on experience writing code from university projects or personal projects; experience with Python is a strong plus</li>\n<li>Experience with Looker or similar tool (PowerBI, Tableau) is a strong plus</li>\n<li>Fluency in German & English</li>\n<li>Part-time (15-20 hours/week)</li>\n</ul>\n<h",
+    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/working-student-data-engineering-analytics-energy-operations-berlin-238747",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-04T12:30:59+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Full Stack Software Engineer \u2013 Produktentwicklung & Kundenbetreuung (m/w/d)",
+    "company": "BlitzSimple SA",
+    "location": "Berlin",
+    "description": "<p><strong>100 % \u00b7 Remote (Europa) \u00b7 Deutsch C1/C2 \u00b7 KI-gest\u00fctzte Softwareentwicklung</strong></p><p>Entwickle Software. Verstehe unsere Kunden. \u00dcbernimm Verantwortung.</p><p>Wir sind ein kleines Schweizer Softwareunternehmen, das digitale L\u00f6sungen f\u00fcr Zeitungsverlage entwickelt. Unsere Produkte unterst\u00fctzen Verlage bei der digitalen Ver\u00f6ffentlichung ihrer Inhalte \u2013 von Websites und E-Paper \u00fcber mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.</p><p>Wir haben kurze Entscheidungswege, langj\u00e4hrige Kundenbeziehungen und viele Ideen f\u00fcr neue Produkte.</p><p>Wir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern <strong>Verantwortung f\u00fcr unsere Produkte und die t\u00e4gliche Zusammenarbeit mit unseren Kunden \u00fcbernimmt</strong>.</p><p>Du verstehst die Anliegen unserer Verlage, findest passende L\u00f6sungen und setzt diese selbstst\u00e4ndig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.</p><p>Dabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. F\u00fcr uns z\u00e4hlt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und l\u00f6st.</p><h2>Deine Aufgaben</h2><p><strong>Software entwickeln und verbessern</strong></p><ul><li><p>Du entwickelst unsere Websites, CMS-Funktionen und digitalen Publishing-Produkte weiter.</p></li><li><p>Du konzipierst und realisierst neue Funktionen und Produkte, beispielsweise Newsletter-Auswertungen, moderne Website-Designs oder L\u00f6sungen f\u00fcr redaktionelle Abl\u00e4ufe.</p></li><li><p>Du arbeitest mit PHP, JavaScript, HTML, CSS und SQL.</p></li><li><p>Du analysierst und behebst Fehler in Datenbanken, Schnittstellen und bestehenden Anwendungen.</p></li><li><p>Du betreust unsere iOS- und Android-Apps und arbeitest bei komplexeren Aufgaben mit erfahrenen Entwicklern zusammen.</p></li><li><p>Du nutzt KI-Entwicklungswerkzeuge f\u00fcr die Analyse, Entwicklung und Qualit\u00e4tssicherung.</p></li></ul",
+    "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-03T14:48:27+00:00",
+    "tags": [
+      "Remote",
+      "Software Development"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "JavaScript",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Staff Technical Account Manager",
+    "company": "Twilio",
+    "location": "US Only",
+    "description": "<div><p><strong>Who we are\u00c2\u00a0</strong></p>\n<p>At Twilio, we\u00e2\u0080\u0099re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a href=\"https://customers.twilio.com/\">\u00c2\u00a0hundreds of thousands of businesses\u00c2\u00a0</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>\n<p>Our dedication to <a href=\"https://www.twilio.com/en-us/blog/open-work\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you\u00e2\u0080\u0099re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u00e2\u0080\u0099re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br /><span>.</span></p>\n<p><strong>Hiring and how we work</strong></p>\n<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\u00c2\u00a0</p>\n<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br /><span>.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p>\n<p>Join the team as our next Technical Account Manager on Twilio\u00e2\u0080\u0099s Personalized Support team.</p>\n<p><strong>About the job</strong></p>\n<p>This position is filled by a passionate engineer with customer facing experience and passion in Twilio\u00e2\u0080\u0099s Comms products, and who has a desire to support our largest and most strategic customers.</p>\n<p>This individual also loves helping people, solving problems, and wants to be a major factor in the success of our customers. This position is for someone who is technical, but also wants to stay close to customers. Daily, you\u00e2\u0080\u0099re likely to interact with multiple languages, web frameworks, APIs, data warehouses, SQL queries, and more. Most customer interactions happen wi",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-technical-account-manager-twilio-1138463",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-02T16:20:21+00:00",
+    "tags": [
+      "customer support"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
     "title": "Staff Product Engineer, Client Marketing - US (Remote)",
     "company": "Luxury Presence",
     "location": "US Only",
@@ -16,83 +67,19 @@
     ]
   },
   {
-    "title": "Data Analyst - Platform Migration",
-    "company": "Veremark",
-    "location": "UK Only",
-    "description": "<h3>Company Description</h3><p>Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster.</p><p>We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates instant verification by enabling candidates to own, manage, and share their securely-held and verified career credentials.</p><p>We have recently launched our second product - a Whistleblowing platform with end-to-end encryption enabling employees to report issues safely and anonymously.</p><p>But this is just the beginning. Join us and become part of the journey using technology to help the world trust faster.</p><h3>Job Description</h3><p>We're hiring a Business &amp; Data Analyst to support the consolidation of acquired screening and adjacent HR tech businesses into Veremark. You'll work under the direction of our M&amp;A PMO, delivering analysis and data tasks against our established integration playbook.</p><p>Veremark is a background screening and workforce trust technology company. Employers use us to run pre-employment checks, to verify criminal records, right to work, references, identity, credit and more, through our platform and integrate us with their ATS and HR systems.</p><p>You'll sit in the PMO's lean core team, taking direction from the Program Director and supporting the operations, HR and finance leads, product and engineering. Your job is the data: understanding what each acquired platform holds, getting it into Veremark correctly, and showing it's right. You'll also make each integration quicker than the last, by building reusable mappings, queries and checks.</p><p>What you'll do</p><p>\u00c2\u00a0</p><p><strong>Profile and map</strong></p><ul><li><p>Profile each acquired platform's data with SQL: volumes, client usage, active vs dormant accounts, data quality and the edge cases the documentation misses.</p></li><li><p>Build and maintain field-level mappings between the two data models, ",
-    "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
-    "source": "RemoteOK",
-    "posted_at": "2026-11-29T02:20:43+00:00",
-    "tags": [
-      "programming"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "Sales Account Executive  Enterprise- Expansion",
-    "company": "zscaler",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.&lt;/p&gt;\n&lt;p&gt;We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;a style=&quot;display: block;  overflow: hidden; position: relative;&quot; href=&quot;https://share.synthesia.io/35a0c2a2-c772-4d2a-b571-808b7462c25f&quot; target=&quot;_blank&quot;&gt; &lt;img style=&quot;width: 100%;   display: block;  max-width: 100%;&quot; src=&quot;https://image.synthesia.io/35a0c2a2-c772-4d2a-b571-808b7462c25f/thumbnail.gif&quot; alt=&quot;Inside the Life of a Zscaler Enterprise Account Executive&quot;&gt; &lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Role&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;We are looking for an Account Executive, Enterprise Germany to join our team. This is a remote role, reporting to the Regional Director in the Enterprise department. In this role, you will drive the strategic expansion of an existing ",
-    "url": "https://www.arbeitnow.com/jobs/companies/zscaler/sales-account-executive-enterprise-expansion-407637",
+    "title": "Software Engineer | C#, C++ & Python | Verkeerstechniek | Bodegraven",
+    "company": "VDK Groep B.V.",
+    "location": "Bodegraven, Utrecht, Nederland",
+    "description": "<p><em>This is a Dutch vacancy. You have te be fluent in Dutch to apply.</em> </p><p style=\"min-height: 1.7em;\"></p><p>Software ontwikkelen waarvan je het resultaat daadwerkelijk op straat terugziet? Bij HIG Traffic Systems in Bodegraven ontwikkel je slimme softwareoplossingen die bijdragen aan de verkeersveiligheid en mobiliteit in Nederland.</p><p>Als Software Engineer werk je aan de ontwikkeling van verkeerssystemen, technische automatiseringssystemen en IoT-oplossingen. Van het eerste ontwerp en de prototypeontwikkeling tot het testen en implementeren van software.</p><p>Je werkt binnen een compact, technisch sterk team van software- en hardware-engineers. Je krijgt veel vrijheid om zelfstandig technische oplossingen te bedenken, initiatief te nemen en invloed uit te oefenen op de ontwikkeling van onze producten en systemen.</p><p style=\"min-height: 1.7em;\"></p><h3>Wat we je bieden:</h3><ul><li><p>Een goed basissalaris, gewaardeerd op jouw kennis, achtergrond en ervaring.</p></li><li><p>Alle basisvoorwaarden die je nodig hebt om jouw werk succesvol te kunnen uitvoeren. Denk hierbij aan een laptop, telefoon en een auto van de zaak;</p></li><li><p>Arbeidsvoorwaarden en pensioen volgens cao Metaal &amp; Techniek (Technische installaties), pensioenopbouw bij PMT.</p></li><li><p>Vast contract bij het voldoen aan functie-eisen, anders jaarcontract met omzetting naar vast</p></li><li><p>25 vakantiedagen en 13 ADV-dagen bij fulltime dienstverband</p></li><li><p>Ontwikkelingsmogelijkheden binnen HIG Traffic Systems en de VDK Groep.</p></li><li><p>Toegang tot VDKnaken-voordelen via de Alleo app met kortingen op verzekeringen, brandstof, attracties, bekende merken, corporate benefits en nog veel meer</p></li><li><p>Inspirerende teamuitjes, bedrijfsevenementen en jaarlijkse VDK-familiefeesten zoals <span style=\"color:#212121\">Phantasialand</span>!</p></li></ul><p class=\"MsoNormal\" style=\"min-height: 1.7em;\"></p><h3>Wat ga je doen?</h3><ul><li><p>Ontwerpen, ontwikkelen en op",
+    "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/software-engineer-c-c-python-verkeerstechniek-bodegraven-27276",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-03T03:55:20+00:00",
+    "posted_at": "2026-12-04T03:31:51+00:00",
     "tags": [
-      "EMEA Field Sales"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Agile"
-    ]
-  },
-  {
-    "title": "Software Engineer - Robot Testing",
-    "company": "Flink",
-    "location": "Z\u00fcrich",
-    "description": "<p style=\"min-height:1.5em\"><strong>Flink Robotics</strong> is a fast-paced startup backed by world-class VCs, originating from the Computational Robotics Lab at ETH Zurich. We\u2019re building the next generation of plug-and-play robots, powered by a novel approach to make robots autonomous. Our robots are designed to revolutionize material handling, from stacking boxes to sorting parcels and unloading goods.</p><p style=\"min-height:1.5em\">We\u2019re looking for a <strong>Software Engineer - Robot Testing</strong> who loves debugging, stress-testing and is ready to push the boundaries of robots that move the world\u2019s parcels. In this role, you\u2019ll be at the heart of our product development process.</p><p style=\"min-height:1.5em\"><strong>The role.</strong> When a robot at a customer site misbehaves, you find out why from its logs and recordings, fix the site config or file a precise bug, and turn the failure into a test. You build the replay and hardware-in-the-loop tests that every release must pass before it reaches our robots. You find the limits and edge cases that make our robots fail and turn those into reproducible red/green tests.</p><p style=\"min-height:1.5em\"><strong>What you'll do</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build and own the testing harness in our lab.</p></li><li><p style=\"min-height:1.5em\">Debug deployed robots remotely and on site: logs, recordings, metrics.</p></li><li><p style=\"min-height:1.5em\">Turn field failures into replay and hardware-in-the-loop regression tests.</p></li><li><p style=\"min-height:1.5em\">Run the release gate that tests each new robot image on our workshop cells.</p></li><li><p style=\"min-height:1.5em\">Fix simple bugs in our C++/Python codebase.</p></li></ul><p style=\"min-height:1.5em\"><strong>What you bring</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Strong Linux debugging skills: SSH, systemd, logs.</p></li><li><p style=\"min-height:1.5em\">Working knowledge of C++ or ",
-    "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-03T00:40:29+00:00",
-    "tags": [
-      "Physical Reasoning"
+      "IT & Data"
     ],
     "match_score": 2,
     "matched_skills": [
       "Python"
-    ]
-  },
-  {
-    "title": "Technical support mit UX Design Background",
-    "company": "PrivaSphere AG",
-    "location": "Z\u00fcrich",
-    "description": "<p>PrivaSphere Secure Messaging ist die innovative Schweizer Plattform f\u00fcr sichere E-Mail- und Online-Anwendungen. Um unsere Dienstleistungen und Technologie weiter auszubauen, suchen wir einen dynamischen <strong>Technical support mit User Experience Background.</strong></p><h2>Haupt-Aufgaben</h2><ul><li><p>Unterst\u00fctzung des Account Managers bei der Umsetzung von Kundenprojekten</p></li><li><p>Beratung von Kunden und technischen Partnern bei der Implementierung und Konfiguration von PrivaSphere Secure Messaging</p></li><li><p>Spezifikation von neuen Features zur Entwicklung - insbesondere im UX-Bereich</p></li><li><p>Mithilfe beim technischen Support f\u00fcr unsere Kunden</p></li><li><p>Wahrung der Kundeninteressen im internen Entwicklungsprozess</p></li><li><p>Mithilfe beim Testprozess f\u00fcr neue Komponenten</p></li><li><p>Unterst\u00fctzung der Vertriebsorganisation bei der technischen Beratung und Umsetzung von Kundenprojekten</p></li><li><p>Erledigung administrativer Aufgaben im Zusammenhang mit Kunden (Benutzerverwaltung, Rechnungsstellung etc.) und Lieferanten (Rechnungspr\u00fcfung, Bestellungen etc.)</p></li><li><p>Erheben und auswerten von Statistiken</p></li><li><p>Unterst\u00fctzung und Dokumentation von Produkten und Dienstleistungen</p></li><li><p>Interner Support (Technik und Betrieb)</p></li></ul><h2>Qualifikation</h2><ul><li><p>Mehrj\u00e4hrige Erfahrung in \u00e4hnlichem Umfeld</p></li><li><p>Flair f\u00fcr Security, Datenschutz, Open Source und gutes Verst\u00e4ndnis f\u00fcr Internet Technologien</p></li><li><p>Sehr gute PC-Anwenderkenntnisse im Umgang mit Betriebssystemen und Programmen, insbesondere MS Produkte (Anwendung und Konfiguration)</p></li><li><p>Verst\u00e4ndnis von Linux und SQL-DB als zus\u00e4tzlicher Vorteil und Entwicklungsm\u00f6glichkeit</p></li><li><p>Gute schriftliche und m\u00fcndliche Kommunikation in Deutsch, Italienisch und Englisch (Franz\u00f6sisch als zus\u00e4tzlicher Vorteil)</p></li><li><p>Selbst\u00e4ndige und proaktive Arbeitsweise</p></li></ul><h2>Benefits</h2><p>Ergreifen Sie die Chance die ",
-    "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/technical-support-mit-ux-design-background-zurich-386236",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-02T17:00:58+00:00",
-    "tags": [
-      "Applications Administration"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "Software Engineer (Java/Angular/Kubernetes)",
-    "company": "PrivaSphere AG",
-    "location": "Z\u00fcrich",
-    "description": "<p><strong>PrivaSphere</strong> is a Swiss technology company building a secure, scalable platform for encrypted email and online applications. To support our international growth, we are looking for a technically ambitious <strong>Full-Stack Software Engineer</strong> who enjoys building reliable, secure, user-focused systems end to end.</p>\n<h2>Tasks</h2>\n<ul>\n<li>Development of the PrivaSphere Technology and Platform (Front- and Backend), in particular<br>- Enable and execute the scaling of the current mid-sized special service to a<br>mass-calibrated, commercial global service (\u201cSingle Page\u201d)<br>- Add new features and eventually new product lines</li>\n<li>Maintenance of a world-class automated security testing framework for quality assurance and efficient regression testing</li>\n<li>Documentation of the technology for a growing development organization and<br>due-diligence/audits</li>\n<li>Project Management<br>- Assist Sales in Offering new functionality to customers<br>- Support COO in all technical matters<br>- Advance DevOps, continuous deployment, hardening</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Software development skills: Java / RDBMS / JavaScript + TypeScript / Angular / CSS / Docker / Kubernetes</li>\n<li>Solid knowledge of Java-related frameworks and technologies (e.g. Tomcat/JSP, JDBC, JavaMail)</li>\n<li>Team Player, Team Leader</li>\n<li>Ready to settle in the Z\u00fcrich area with a long-term commitment</li>\n<li>Capable of conceptual advancement of the technology</li>\n<li>Self-starter, relentless personality fitting into a growth environment, motivated for highest performance in particular in the area of security, end-user focus.</li>\n</ul>\n<p><strong>Nice to haves</strong></p>\n<ul>\n<li>Background in IT security and cryptography (JSSE/JCE, openssl, gnupg, BouncyCastle)</li>\n<li>Experience with automated testing frameworks (e.g. JUnit, Cypress)</li>\n<li>Understanding of messaging topics (basic experience with MTAs such as Postfix advantageous) and operati",
-    "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-02T17:00:57+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "JavaScript"
     ]
   }
 ]
