@@ -1,40 +1,5 @@
 [
   {
-    "title": "Working Student Data Engineering & Analytics - Energy Operations (m/f/d)",
-    "company": "1KOMMA5\u02da",
-    "location": "Berlin",
-    "description": "<h2>1KOMMA5\u00b0</h2>\n<p>We are looking for you to join our tech team in Berlin, Munich, or Hamburg. 1KOMMA5\u00b0 is creating Germany's largest one-stop-shop for the sale, installation, and servicing of solar panels, heat pumps, electricity solutions, and charging infrastructure. And the best part? They are all interconnected!<br>Become a part of our mission and learn about our Product & Tech team!</p>\n<h2>Deine Position</h2>\n<p>We are looking for an enthusiastic and curious <strong>Working Student (15-20 hours/week)</strong> to join our journey. This is a unique opportunity for someone eager to learn how a modern analytics platform is built, scaled, and applied to business processes. You will be an integral part of the Energy Operations team, contributing to real projects and learning the practical side of data engineering, reporting and analysis.<br>You will \u2026  </p>\n<ul>\n<li>\u2026 own and maintain data pipelines for our energy operations from smart meter installation to the connection to the energy market.</li>\n<li>\u2026 create and maintain reports in Looker to get insights on everything related to smart meters, energy delivery and optimization, as well as billing our customers for the Dynamic Pulse service.</li>\n<li>\u2026 assist the team in maintaining the integrity and availability of our core operational data sets.</li>\n<li>\u2026 contribute to our codebase (primarily in Python) to automate routine operational analysis and improve data quality.</li>\n</ul>\n<h2>Dein Profil</h2>\n<ul>\n<li>Bachelor's or Master's program in Computer Science, Data Science, Engineering, Business Informatics, or a related field</li>\n<li>Comfortable writing SQL queries to select, join, and transform operational data</li>\n<li>Hands-on experience writing code from university projects or personal projects; experience with Python is a strong plus</li>\n<li>Experience with Looker or similar tool (PowerBI, Tableau) is a strong plus</li>\n<li>Fluency in German & English</li>\n<li>Part-time (15-20 hours/week)</li>\n</ul>\n<h",
-    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/working-student-data-engineering-analytics-energy-operations-berlin-238747",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-04T12:30:59+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "SQL"
-    ]
-  },
-  {
-    "title": "Full Stack Software Engineer \u2013 Produktentwicklung & Kundenbetreuung (m/w/d)",
-    "company": "BlitzSimple SA",
-    "location": "Berlin",
-    "description": "<p><strong>100 % \u00b7 Remote (Europa) \u00b7 Deutsch C1/C2 \u00b7 KI-gest\u00fctzte Softwareentwicklung</strong></p><p>Entwickle Software. Verstehe unsere Kunden. \u00dcbernimm Verantwortung.</p><p>Wir sind ein kleines Schweizer Softwareunternehmen, das digitale L\u00f6sungen f\u00fcr Zeitungsverlage entwickelt. Unsere Produkte unterst\u00fctzen Verlage bei der digitalen Ver\u00f6ffentlichung ihrer Inhalte \u2013 von Websites und E-Paper \u00fcber mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.</p><p>Wir haben kurze Entscheidungswege, langj\u00e4hrige Kundenbeziehungen und viele Ideen f\u00fcr neue Produkte.</p><p>Wir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern <strong>Verantwortung f\u00fcr unsere Produkte und die t\u00e4gliche Zusammenarbeit mit unseren Kunden \u00fcbernimmt</strong>.</p><p>Du verstehst die Anliegen unserer Verlage, findest passende L\u00f6sungen und setzt diese selbstst\u00e4ndig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.</p><p>Dabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. F\u00fcr uns z\u00e4hlt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und l\u00f6st.</p><h2>Deine Aufgaben</h2><p><strong>Software entwickeln und verbessern</strong></p><ul><li><p>Du entwickelst unsere Websites, CMS-Funktionen und digitalen Publishing-Produkte weiter.</p></li><li><p>Du konzipierst und realisierst neue Funktionen und Produkte, beispielsweise Newsletter-Auswertungen, moderne Website-Designs oder L\u00f6sungen f\u00fcr redaktionelle Abl\u00e4ufe.</p></li><li><p>Du arbeitest mit PHP, JavaScript, HTML, CSS und SQL.</p></li><li><p>Du analysierst und behebst Fehler in Datenbanken, Schnittstellen und bestehenden Anwendungen.</p></li><li><p>Du betreust unsere iOS- und Android-Apps und arbeitest bei komplexeren Aufgaben mit erfahrenen Entwicklern zusammen.</p></li><li><p>Du nutzt KI-Entwicklungswerkzeuge f\u00fcr die Analyse, Entwicklung und Qualit\u00e4tssicherung.</p></li></ul",
-    "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-03T14:48:27+00:00",
-    "tags": [
-      "Remote",
-      "Software Development"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "JavaScript",
-      "SQL"
-    ]
-  },
-  {
     "title": "Staff Technical Account Manager",
     "company": "Twilio",
     "location": "US Only",
@@ -51,15 +16,31 @@
     ]
   },
   {
-    "title": "Staff Product Engineer, Client Marketing - US (Remote)",
-    "company": "Luxury Presence",
-    "location": "US Only",
-    "description": "<div><span><strong>Luxury Presence </strong>is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over </span><span>30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business.</span></div><div>\n<h2><strong>The Opportunity</strong></h2>\n<p>Client Marketing is how Luxury Presence markets our agents: their social presence, search visibility, ads, lead nurture, and the content that connects all of it. We believe the best marketing for an agent is built from that agent's own brand, photos, stories, and preferences, not from generic templates. AI makes that possible at a scale no agency could match.</p>\n<p>We're hiring two <strong>Staff Product Engineers</strong> to make it real. You'll be paired with a product manager or designer and handed problems, not specs. Your job is to figure out what agents actually need, shape a solution with your partners, ship it, and keep improving it until it works. Strong platform engineers handle the heavy infrastructure alongside you, so your energy goes into the product.</p>\n<p>This role is for someone who measures their work by whether customers use it and love it, not by tickets closed.</p>\n<h2>What You'll Do</h2>\n<ul>\n<li>Shape the work with Product and Design. Join discovery, question assumptions, and help decide what's worth building before any code gets written.</li>\n<li>Own features end to end. Take ambiguous problems from idea to production, then track adoption and feedback and iterate until the feature earns its place.</li>\n<li>Build AI-driven experiences. Design the prompts, structured outputs, and agent workflows that turn an agent's brand into marketing that feels personal, with quality checks that show you it's working.</li>\n<li>Ship across the stack. Build in TypeScript, React, Node, and Postgres, ",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-01T01:40:34+00:00",
+    "title": "Graduate Recruitment Analyst",
+    "company": "Canonical_Managed_Posts",
+    "location": "Munich",
+    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
+    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-munich-126360",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T09:55:20+00:00",
     "tags": [
-      "programming"
+      "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "Frontend Engineer - Agentic AI",
+    "company": "Hawk",
+    "location": "Munich",
+    "description": "<p style=\"min-height:1.5em\"><strong>About Us</strong>\u00a0</p><p style=\"min-height:1.5em\">Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, we are playing a vital role in the global fight against Money Laundering, Fraud, or the financing of terrorism. We offer a culture of mutual trust, support and passion \u2013 while providing individuals with opportunities to grow professionally and make a difference in the world.\u00a0</p><p style=\"min-height:1.5em\"></p><h2><strong>Your Mission</strong></h2><p style=\"min-height:1.5em\">As a Frontend Engineer at Hawk, you will build and maintain the user interface of our agentic AI Investigation Agent. This is the product where compliance analysts configure AI workflows, watch autonomous investigations run, and review, question and act on what the agent concludes.</p><p style=\"min-height:1.5em\">The frontend is a modern TypeScript monorepo made of a host application and a growing set of independently deployable microfrontends. These remotes are designed to be built once and used in two places: our new shadcn/ui-based Investigation Agent and our existing Material UI-based Case Manager. Your job is to understand this codebase deeply, keep it healthy, and ship new features with care, from the component level all the way to how it is built and deployed.</p><p style=\"min-height:1.5em\"></p><h2><strong>What You'll Work On:</strong></h2><p style=\"min-height:1.5em\"></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Features: </strong>Build product features end to end in React and TypeScript, such as workflow graph editors, investigation timelines, data-heavy tables and dashboards that make agentic A",
+    "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T06:40:11+00:00",
+    "tags": [
+      "Engineering & Development"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -67,19 +48,116 @@
     ]
   },
   {
-    "title": "Software Engineer | C#, C++ & Python | Verkeerstechniek | Bodegraven",
-    "company": "VDK Groep B.V.",
-    "location": "Bodegraven, Utrecht, Nederland",
-    "description": "<p><em>This is a Dutch vacancy. You have te be fluent in Dutch to apply.</em> </p><p style=\"min-height: 1.7em;\"></p><p>Software ontwikkelen waarvan je het resultaat daadwerkelijk op straat terugziet? Bij HIG Traffic Systems in Bodegraven ontwikkel je slimme softwareoplossingen die bijdragen aan de verkeersveiligheid en mobiliteit in Nederland.</p><p>Als Software Engineer werk je aan de ontwikkeling van verkeerssystemen, technische automatiseringssystemen en IoT-oplossingen. Van het eerste ontwerp en de prototypeontwikkeling tot het testen en implementeren van software.</p><p>Je werkt binnen een compact, technisch sterk team van software- en hardware-engineers. Je krijgt veel vrijheid om zelfstandig technische oplossingen te bedenken, initiatief te nemen en invloed uit te oefenen op de ontwikkeling van onze producten en systemen.</p><p style=\"min-height: 1.7em;\"></p><h3>Wat we je bieden:</h3><ul><li><p>Een goed basissalaris, gewaardeerd op jouw kennis, achtergrond en ervaring.</p></li><li><p>Alle basisvoorwaarden die je nodig hebt om jouw werk succesvol te kunnen uitvoeren. Denk hierbij aan een laptop, telefoon en een auto van de zaak;</p></li><li><p>Arbeidsvoorwaarden en pensioen volgens cao Metaal &amp; Techniek (Technische installaties), pensioenopbouw bij PMT.</p></li><li><p>Vast contract bij het voldoen aan functie-eisen, anders jaarcontract met omzetting naar vast</p></li><li><p>25 vakantiedagen en 13 ADV-dagen bij fulltime dienstverband</p></li><li><p>Ontwikkelingsmogelijkheden binnen HIG Traffic Systems en de VDK Groep.</p></li><li><p>Toegang tot VDKnaken-voordelen via de Alleo app met kortingen op verzekeringen, brandstof, attracties, bekende merken, corporate benefits en nog veel meer</p></li><li><p>Inspirerende teamuitjes, bedrijfsevenementen en jaarlijkse VDK-familiefeesten zoals <span style=\"color:#212121\">Phantasialand</span>!</p></li></ul><p class=\"MsoNormal\" style=\"min-height: 1.7em;\"></p><h3>Wat ga je doen?</h3><ul><li><p>Ontwerpen, ontwikkelen en op",
-    "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/software-engineer-c-c-python-verkeerstechniek-bodegraven-27276",
+    "title": "Softwarearchitekt Embedded Systems (m/w/d) Dresden",
+    "company": "MY Humancapital GmbH",
+    "location": "Dresden",
+    "description": "<p>Im Auftrag unseres Partnerunternehmens in Dresden suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>\u201eSoftwarearchitekt Embedded Systems (m/w/d)\u201c.</strong> </p><h3>Aufgaben</h3><ul><li>Als Softwarearchitekt Embedded Systems (m/w/d) entwickeln und bewerten Sie Softwarearchitekturen f\u00fcr komplexe Embedded- und Kommunikationssysteme</li><li>Zudem analysieren Sie bestehende Systemlandschaften und entwickeln zukunftsf\u00e4hige Architekturkonzepte f\u00fcr vernetzte Systeme</li><li>Dar\u00fcber hinaus konzipieren Sie hardwarenahe Softwarel\u00f6sungen und ber\u00fccksichtigen dabei Anforderungen an Leistung, Ressourcen und Echtzeitf\u00e4higkeit</li><li>Zus\u00e4tzlich entwickeln Sie wiederverwendbare Softwarekomponenten, Plattformen und Schnittstellen f\u00fcr skalierbare und langfristig einsetzbare Systeml\u00f6sungen</li><li>Dabei bringen Sie Ihre technische Expertise in Forschungs- und Entwicklungsprojekte ein und arbeiten eng mit interdisziplin\u00e4ren Teams und Projektpartnern zusammen</li></ul><h3>Anforderungen</h3><ul><li>Grundlage bildet ein Studium der Informatik, Informationssystemtechnik oder Elektrotechnik beziehungsweise einer vergleichbaren technischen Fachrichtung</li><li>Besonders passend ist Berufserfahrung als Softwarearchitekt (m/w/d), Embedded-Software-Entwickler (m/w/d) oder Entwicklungsingenieur Software (m/w/d), idealerweise im Bereich Embedded Systems</li><li>Sie verf\u00fcgen \u00fcber sehr gute Kenntnisse in C/C++ und Python sowie ein gutes Verst\u00e4ndnis f\u00fcr hardwarenahe Softwareentwicklung und Embedded-Systeme</li><li>Vorteilhaft sind Kenntnisse in vernetzten Systemen, Echtzeitanwendungen sowie g\u00e4ngigen Betriebssystemen und Hardwareplattformen</li><li>Zus\u00e4tzlich bringen Sie sichere Deutsch- und gute Englischkenntnisse, analytisches Denken sowie eine strukturierte, selbstst\u00e4ndige und teamorientierte Arbeitsweise mit</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-M\u00f6glichkeit</li><li><strong>Sicherheit",
+    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwarearchitekt-embedded-systems-dresden-334904",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-04T03:31:51+00:00",
+    "posted_at": "2026-12-05T05:31:14+00:00",
     "tags": [
-      "IT & Data"
+      "Software Development"
     ],
     "match_score": 2,
     "matched_skills": [
       "Python"
+    ]
+  },
+  {
+    "title": "Teza 2027 \"Quantitative Research\" Internship",
+    "company": "Teza Technologies",
+    "location": "London",
+    "description": "<p style=\"min-height:1.5em\"><strong>We ask you to choose one of the following streams for your trading idea and research.</strong></p><p style=\"min-height:1.5em\"><br /><strong>Futures Team <br />Location: London, Yerevan</strong><br /><br /><strong>What you will do:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Market microstructure and order book dynamics</p></li><li><p style=\"min-height:1.5em\">High-frequency and intraday trading</p></li><li><p style=\"min-height:1.5em\">Execution, transaction costs and market impact</p></li><li><p style=\"min-height:1.5em\">Statistical modeling of market behavior</p></li></ul><p style=\"min-height:1.5em\"><strong>Requirements:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, or Information Technologies or a related quantitative discipline.</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of statistics, linear algebra, algorithms, and optimization</p></li><li><p style=\"min-height:1.5em\">Ability to write production-level code in python, java &amp; c++ is viewed as an advantage</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Crypto Team <br />Location: Yerevan</strong><br /><br /><strong>What you will do:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Research across digital asset markets</p></li><li><p style=\"min-height:1.5em\">Signal research &amp; optimization</p></li><li><p style=\"min-height:1.5em\">Infrastructure research</p></li><li><p style=\"min-height:1.5em\">Statistical modeling of market behavior</p></li></ul><p style=\"min-height:1.5em\"><strong>Requirements:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Undergrad in Mathematics, Computer Science, or other technical discipline</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of statistics, linear algebra, algorithms, and optimization</p></li><li><p st",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/teza-technologies/teza-2027-quantitative-research-internship-london-482802",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T12:40:14+00:00",
+    "tags": [
+      "Research"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Graduate Recruitment Analyst",
+    "company": "Canonical_Managed_Posts",
+    "location": "Manchester",
+    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-manchester-390426",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T09:55:21+00:00",
+    "tags": [
+      "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "Graduate Recruitment Analyst",
+    "company": "Canonical_Managed_Posts",
+    "location": "Lyon",
+    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
+    "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-lyon-485663",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T09:55:22+00:00",
+    "tags": [
+      "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "Graduate Recruitment Analyst",
+    "company": "Canonical_Managed_Posts",
+    "location": "Zurich",
+    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
+    "url": "https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-zurich-98754",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T09:55:22+00:00",
+    "tags": [
+      "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "Software Test Engineer",
+    "company": "SwissPeak Partners GmbH",
+    "location": "Remote job",
+    "description": "<p style=\"text-align:start;\">Wir rekrutieren einen Software Test Engineer (m/w/d) f\u00fcr ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.</p><p style=\"text-align:start;\">Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualit\u00e4tsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt \u00fcberwiegend auf manuellem Testing, mit der M\u00f6glichkeit, sp\u00e4ter in die Automatisierung hineinzuwachsen.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Must-have Anforderungen</strong></p><ul><li><p>Mehrj\u00e4hrige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten</p></li><li><p>Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray</p></li><li><p>Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform</p></li><li><p>Sehr gutes Deutsch und fliessendes Englisch</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Nice-to-have Anforderungen</strong></p><ul><li><p>ISTQB Zertifizierung</p></li><li><p>Kenntnisse in Power Platform oder Azure</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Das erwartet dich</strong></p><ul><li><p>Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im B\u00fcro arbeitest</p></li><li><p>Flache Hierarchien</p></li><li><p>Grossz\u00fcgige Weiterbildungsf\u00f6rderung</p></li><li><p>Halbtax, Gesundheitsangebote, gemeinsame Anl\u00e4sse</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\">Interessiert an weiteren Informationen? Melde dich gerne unter <a rel=\"noopener\" target=\"_blank\" ---------- oder bewirb dich direkt!</p><p style=\"min-height: 1.7em;\"></p> <br> <p>Find",
+    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T06:31:40+00:00",
+    "tags": [
+      "Software Engineering",
+      "Remote"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Azure"
+    ]
+  },
+  {
+    "title": "Graduate Recruitment Analyst",
+    "company": "Canonical_Managed_Posts",
+    "location": "Rotterdam",
+    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
+    "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-rotterdam-437813",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-05T09:55:22+00:00",
+    "tags": [
+      "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
     ]
   }
 ]
