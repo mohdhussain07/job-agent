@@ -1,14 +1,48 @@
 [
   {
-    "title": "Staff Technical Account Manager",
-    "company": "Twilio",
-    "location": "US Only",
-    "description": "<div><p><strong>Who we are\u00c2\u00a0</strong></p>\n<p>At Twilio, we\u00e2\u0080\u0099re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a href=\"https://customers.twilio.com/\">\u00c2\u00a0hundreds of thousands of businesses\u00c2\u00a0</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>\n<p>Our dedication to <a href=\"https://www.twilio.com/en-us/blog/open-work\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you\u00e2\u0080\u0099re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u00e2\u0080\u0099re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br /><span>.</span></p>\n<p><strong>Hiring and how we work</strong></p>\n<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\u00c2\u00a0</p>\n<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br /><span>.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p>\n<p>Join the team as our next Technical Account Manager on Twilio\u00e2\u0080\u0099s Personalized Support team.</p>\n<p><strong>About the job</strong></p>\n<p>This position is filled by a passionate engineer with customer facing experience and passion in Twilio\u00e2\u0080\u0099s Comms products, and who has a desire to support our largest and most strategic customers.</p>\n<p>This individual also loves helping people, solving problems, and wants to be a major factor in the success of our customers. This position is for someone who is technical, but also wants to stay close to customers. Daily, you\u00e2\u0080\u0099re likely to interact with multiple languages, web frameworks, APIs, data warehouses, SQL queries, and more. Most customer interactions happen wi",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-technical-account-manager-twilio-1138463",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-02T16:20:21+00:00",
+    "title": "Lead DevOps Engineer",
+    "company": "nice",
+    "location": "Remote",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don\u2019t limit our challenges. We challenge our limits. Always. We\u2019re ambitious. We\u2019re game changers. And we play to win. We set the highest standards and execute beyond them. And if you\u2019re like us, we can offer you the ultimate career opportunity that will light a fire within you.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;So, what\u2019s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a &lt;strong&gt;Lead software engineer &lt;/strong&gt;who is passionate about solving infrastructure challenges through software engineering and automation. In this role, you will design, develop, and maintain scalable automation frameworks that streamline cloud infrastructure provisioning, configuration management, and operational processes.&lt;/p&gt;\n&lt;p&gt;You will build programmatic infrastructure solutions using&amp;nbsp;&lt;strong&gt;Python&lt;/strong&gt;,&amp;nbsp;&lt;strong&gt;Jinja2&lt;/strong&gt;, and&amp;nbsp;&lt;strong&gt;Terraform&lt;/strong&gt;, generating and managing Infrastructure as Code (IaC) at scale. You will also leverage&amp;nbsp;&lt;strong&gt;Puppet&lt;/strong&gt;&amp;nbsp;for configuration management and develop&amp;nbsp;&lt;strong&gt;PowerShell-based automation&lt;/strong&gt;&amp;nbsp;to support and optimize Windows environments.&lt;/p&gt;\n&lt;p&gt;This is a highly technical, coding-focused position. The ideal candidate is a software-minded engineer who writes clean, maintainable, and testable code every day\u2014not just ad hoc scripts. You should be comfortable designing reusable automation components, applying software development best practices, and driving operational excellence through automation across complex cloud and hybrid environments.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;How Will You Make an Impact?&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive infrastructure standardization and operational excellence by designing and developing scalable automation frameworks in Pyt",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-devops-engineer-83484",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-06T09:55:15+00:00",
     "tags": [
-      "customer support"
+      "CX - Platform Operations"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Full Stack Tech Lead",
+    "company": "Payter B.V.",
+    "location": "Rotterdam, Zuid-Holland, Nederland",
+    "description": "<p><span style=\"color:#000000\">We are growing rapidly and constantly expanding our global contactless payment ecosystem. We are looking for a leader who is hands-on enough to dive into the code, yet visionary enough to shape our architecture, drive our engineering culture, and deliver robust, cloud-native solutions. Instead of maintaining the status quo, you will drive the technical direction of cross-functional squads, mentor talented engineers, and build the scalable technology that powers Payter\u2019s global payment platform.&nbsp;</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Responsibilities&nbsp;</span></strong></p><ul><li><p><span style=\"color:#000000\">Lead the technical direction of cross-functional squads, owning architectural decisions (ADRs) and defining coding standards and agile best practices.</span></p></li><li><p><span style=\"color:#000000\">Design and build high-performance microservices (Go, Java) and responsive, AI-driven web interfaces (Angular) using clean architecture principles.</span></p></li><li><p><span style=\"color:#000000\">Architect and manage secure, cloud-native infrastructure (GCP, Kubernetes) and drive Infrastructure-as-Code and CI/CD pipelines.</span></p></li><li><p><span style=\"color:#000000\">Optimize system performance across SQL/NoSQL databases and ensure platform reliability through comprehensive testing, observability, and zero-trust security.</span></p></li><li><p><span style=\"color:#000000\">Mentor and coach engineers at all levels, while partnering closely with Product Managers to translate business requirements into scalable technical solutions.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">About Payter</span></strong></p><p><span style=\"color:#000000\">At Payter, we are innovators, pioneers, and leaders in the dynamic realm of unattended/self-service contactless and cashless payment technology in a wide range of markets such as Electrical Vehicle C",
+    "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/full-stack-tech-lead-rotterdam-396200",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-06T06:32:05+00:00",
+    "tags": [
+      "IT"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "SQL",
+      "Agile"
+    ]
+  },
+  {
+    "title": "CRM & Lifecycle Marketing Manager (m/w/d)",
+    "company": "Alteos GmbH",
+    "location": "Berlin",
+    "description": "<h2>Diese Aufgaben warten auf Dich</h2>\n<ul>\n<li>Skalierbare Lifecycle-Flows in HubSpot entstehen unter deiner Hand \u2013 von Partner-Onboarding bis Churn-Pr\u00e4vention, erweitert um den B2C-Lifecycle unserer Endkund:innen in Whitelabel-Partnerschaften.</li>\n<li>Aus Reportings und Dashboards (Metabase, HubSpot) wird echte Steuerung: Du treibst den Wandel von Cost-per-Lead hin zu Cost-per-Revenue voran.</li>\n<li>Partner-Segmente entstehen nicht nach Bauchgef\u00fchl, sondern nach klarer Logik, damit Retention- und Growth-Ma\u00dfnahmen gezielt statt pauschal laufen.</li>\n<li>Als Sparringspartner:in f\u00fcr Digital Product bringst du Website, Portale und Shop-Flows zusammen und sorgst daf\u00fcr, dass bei Produkt-Go-Lives alle Marketing-Deliverables bereitstehen.</li>\n<li>Gemeinsam mit RevOps stellst du sicher, dass Datenfl\u00fcsse, Attribution und CRM-Datenqualit\u00e4t eine verl\u00e4ssliche Entscheidungsgrundlage bilden.</li>\n<li>Die Alteos-Website (Webflow) liegt end-to-end in deiner Verantwortung, inklusive technischer SEO/AEO-Struktur.</li>\n<li>Du unterst\u00fctzt bei der Planung partnerbezogener Kommunikation und wirkst an der Budgetplanung mit.</li>\n</ul>\n<h2>Das bringst Du mit</h2>\n<ul>\n<li>Mindestens 5 Jahre Erfahrung in Retention, Akquise und Lifecycle-Marketing an der Schnittstelle B2B und B2C, mit Hintergrund in CRM, SEO/AEO, Strategie und Start-ups.</li>\n<li>Du hast selbst schon Lifecycle-/CRM-Flows in HubSpot oder einem vergleichbaren Tool aufgebaut und skaliert, idealerweise in einem Partnerschaftsgesch\u00e4ft.</li>\n<li>Starke Datenaffinit\u00e4t: Du baust und liest Dashboards, definierst KPIs und triffst Entscheidungen auf Basis von Daten (Excel, SQL, Google Analytics; Metabase ist ein Plus).</li>\n<li>Erfahrung in der eigenst\u00e4ndigen Betreuung einer Website beziehungsweise CMS (idealerweise Webflow) sowie im Verantworten eines Marketing- oder CRM-Budgets.</li>\n<li>Erfahrung mit Asana oder einem vergleichbaren Projektmanagement-Tool zur Steuerung von Initiativen mit mehreren Stakeholdern.</li>\n<li>Du kommu",
+    "url": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/crm-lifecycle-marketing-manager-berlin-74341",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-06T04:31:11+00:00",
+    "tags": [
+      "CRM",
+      "Direct Marketing"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -16,31 +50,16 @@
     ]
   },
   {
-    "title": "Graduate Recruitment Analyst",
-    "company": "Canonical_Managed_Posts",
-    "location": "Munich",
-    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
-    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-munich-126360",
+    "title": "SEO Manager (m/f/d)",
+    "company": "We Love X GmbH",
+    "location": "Berlin",
+    "description": "<h2>About the Job</h2>\n<p>We're looking for an SEO Manager to get hands-on with our affiliate portfolio and grow it. You'll work directly with some of the biggest publishers in the world, and your work will show up in the numbers \u2014 fast.</p>\n<p>You'll work across two areas: driving more revenue out of affiliate sites that are already live, and helping take brand-new sites from a blank page to go-live \u2014 keyword clustering, content structure, stakeholder coordination, the whole build. Every Google update, every new market, every publisher conversation is something you'll get your hands on.</p>\n<p>At WLX, SEO isn't a support function \u2014 it's a driving force. We have the resources, the management backing, and the hands-on expertise to make things happen. And unlike an agency, everything we build is ours: our own projects, run in close collaboration with the world's biggest publishers. That means real ownership, real impact, and no client briefs.</p>\n<h2>This is what you'll do</h2>\n<ul>\n<li>Drive revenue growth on existing affiliate sites: Develop and implement long-term SEO strategies, and own the on-page and off-page work that moves the needle.</li>\n<li>Improve and maintain rankings on key money pages: Run content audits, apply intent mapping, and improve CTR and SERP feature capture on your highest-value pages.</li>\n<li>Lead backlink campaigns: Build and execute link-building strategies across multiple affiliate sites, working with agencies, forums, and outreach partners to strengthen domain authority.</li>\n<li>Help take new affiliate sites live: Own keyword clustering, topic mapping, and content structure based on market and competitor research, and coordinate with stakeholders to get new sites launched from scratch.</li>\n<li>React fast when the landscape shifts: Assess the impact of Google algorithm updates, figure out what happened and why, and put a clear plan in place to recover traffic \u2014 without getting stuck in the noise.</li>\n</ul>\n<h2>This is what you\u2019ve got</",
+    "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-474258",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T09:55:20+00:00",
+    "posted_at": "2026-12-06T04:31:05+00:00",
     "tags": [
-      "People"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "Frontend Engineer - Agentic AI",
-    "company": "Hawk",
-    "location": "Munich",
-    "description": "<p style=\"min-height:1.5em\"><strong>About Us</strong>\u00a0</p><p style=\"min-height:1.5em\">Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, we are playing a vital role in the global fight against Money Laundering, Fraud, or the financing of terrorism. We offer a culture of mutual trust, support and passion \u2013 while providing individuals with opportunities to grow professionally and make a difference in the world.\u00a0</p><p style=\"min-height:1.5em\"></p><h2><strong>Your Mission</strong></h2><p style=\"min-height:1.5em\">As a Frontend Engineer at Hawk, you will build and maintain the user interface of our agentic AI Investigation Agent. This is the product where compliance analysts configure AI workflows, watch autonomous investigations run, and review, question and act on what the agent concludes.</p><p style=\"min-height:1.5em\">The frontend is a modern TypeScript monorepo made of a host application and a growing set of independently deployable microfrontends. These remotes are designed to be built once and used in two places: our new shadcn/ui-based Investigation Agent and our existing Material UI-based Case Manager. Your job is to understand this codebase deeply, keep it healthy, and ship new features with care, from the component level all the way to how it is built and deployed.</p><p style=\"min-height:1.5em\"></p><h2><strong>What You'll Work On:</strong></h2><p style=\"min-height:1.5em\"></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Features: </strong>Build product features end to end in React and TypeScript, such as workflow graph editors, investigation timelines, data-heavy tables and dashboards that make agentic A",
-    "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-05T06:40:11+00:00",
-    "tags": [
-      "Engineering & Development"
+      "Remote",
+      "Online Marketing"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -48,47 +67,15 @@
     ]
   },
   {
-    "title": "Softwarearchitekt Embedded Systems (m/w/d) Dresden",
-    "company": "MY Humancapital GmbH",
-    "location": "Dresden",
-    "description": "<p>Im Auftrag unseres Partnerunternehmens in Dresden suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>\u201eSoftwarearchitekt Embedded Systems (m/w/d)\u201c.</strong> </p><h3>Aufgaben</h3><ul><li>Als Softwarearchitekt Embedded Systems (m/w/d) entwickeln und bewerten Sie Softwarearchitekturen f\u00fcr komplexe Embedded- und Kommunikationssysteme</li><li>Zudem analysieren Sie bestehende Systemlandschaften und entwickeln zukunftsf\u00e4hige Architekturkonzepte f\u00fcr vernetzte Systeme</li><li>Dar\u00fcber hinaus konzipieren Sie hardwarenahe Softwarel\u00f6sungen und ber\u00fccksichtigen dabei Anforderungen an Leistung, Ressourcen und Echtzeitf\u00e4higkeit</li><li>Zus\u00e4tzlich entwickeln Sie wiederverwendbare Softwarekomponenten, Plattformen und Schnittstellen f\u00fcr skalierbare und langfristig einsetzbare Systeml\u00f6sungen</li><li>Dabei bringen Sie Ihre technische Expertise in Forschungs- und Entwicklungsprojekte ein und arbeiten eng mit interdisziplin\u00e4ren Teams und Projektpartnern zusammen</li></ul><h3>Anforderungen</h3><ul><li>Grundlage bildet ein Studium der Informatik, Informationssystemtechnik oder Elektrotechnik beziehungsweise einer vergleichbaren technischen Fachrichtung</li><li>Besonders passend ist Berufserfahrung als Softwarearchitekt (m/w/d), Embedded-Software-Entwickler (m/w/d) oder Entwicklungsingenieur Software (m/w/d), idealerweise im Bereich Embedded Systems</li><li>Sie verf\u00fcgen \u00fcber sehr gute Kenntnisse in C/C++ und Python sowie ein gutes Verst\u00e4ndnis f\u00fcr hardwarenahe Softwareentwicklung und Embedded-Systeme</li><li>Vorteilhaft sind Kenntnisse in vernetzten Systemen, Echtzeitanwendungen sowie g\u00e4ngigen Betriebssystemen und Hardwareplattformen</li><li>Zus\u00e4tzlich bringen Sie sichere Deutsch- und gute Englischkenntnisse, analytisches Denken sowie eine strukturierte, selbstst\u00e4ndige und teamorientierte Arbeitsweise mit</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-M\u00f6glichkeit</li><li><strong>Sicherheit",
-    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwarearchitekt-embedded-systems-dresden-334904",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-05T05:31:14+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Teza 2027 \"Quantitative Research\" Internship",
-    "company": "Teza Technologies",
+    "title": "Data Analyst",
+    "company": "Clearscoretechnologylimited",
     "location": "London",
-    "description": "<p style=\"min-height:1.5em\"><strong>We ask you to choose one of the following streams for your trading idea and research.</strong></p><p style=\"min-height:1.5em\"><br /><strong>Futures Team <br />Location: London, Yerevan</strong><br /><br /><strong>What you will do:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Market microstructure and order book dynamics</p></li><li><p style=\"min-height:1.5em\">High-frequency and intraday trading</p></li><li><p style=\"min-height:1.5em\">Execution, transaction costs and market impact</p></li><li><p style=\"min-height:1.5em\">Statistical modeling of market behavior</p></li></ul><p style=\"min-height:1.5em\"><strong>Requirements:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, or Information Technologies or a related quantitative discipline.</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of statistics, linear algebra, algorithms, and optimization</p></li><li><p style=\"min-height:1.5em\">Ability to write production-level code in python, java &amp; c++ is viewed as an advantage</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Crypto Team <br />Location: Yerevan</strong><br /><br /><strong>What you will do:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Research across digital asset markets</p></li><li><p style=\"min-height:1.5em\">Signal research &amp; optimization</p></li><li><p style=\"min-height:1.5em\">Infrastructure research</p></li><li><p style=\"min-height:1.5em\">Statistical modeling of market behavior</p></li></ul><p style=\"min-height:1.5em\"><strong>Requirements:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Undergrad in Mathematics, Computer Science, or other technical discipline</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of statistics, linear algebra, algorithms, and optimization</p></li><li><p st",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/teza-technologies/teza-2027-quantitative-research-internship-london-482802",
+    "description": "&lt;p&gt;&lt;strong&gt;Data Analyst &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We\u2019re looking for a Data Analyst to join our team here at ClearScore in London. Analysts play a key role within ClearScore, driving strategy and key decision-making, which ultimately benefits our users, partners, and other teams within the business. We\u2019re seeking an adaptable, curious, and challenge-loving individual to join our growing Global Targeting team.&lt;/p&gt;\n&lt;p&gt;ClearScore has an amazing analytical community which includes Data Analysts, Scientists and Engineers. The community works collaboratively to ensure a landscape in which team members can develop their full potential and deliver maximum business impact.&lt;/p&gt;\n&lt;p&gt;ClearScore is both a free credit score and report service and the UK\u2019s leading consumer credit marketplace. As a part of the Global Targeting team, you will play a key role in monitoring and reporting on the effectiveness of our Targeting strategy for our users, playing a key part in the formulation, execution and analysis of our experiments, and providing recommendations to drive improvements that drive a better experience for our users.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you will be doing:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborate closely with your Targeting squad members, providing insights into the performance of our various user segments.&lt;/li&gt;\n&lt;li&gt;Deliver data informed and backed recommendations for improvements to our Targeting strategy.&lt;/li&gt;\n&lt;li&gt;Conduct detailed analysis of A/B tests to drive better outcomes for our users across user journeys.&lt;/li&gt;\n&lt;li&gt;Lead in-depth analytics projects, leveraging data to uncover opportunities and address complex business challenges.&lt;/li&gt;\n&lt;li&gt;Develop efficient and effective monitoring and reporting dashboards using SQL, Databricks, and Domo.&lt;/li&gt;\n&lt;li&gt;Leverage advanced AI to automate and scale existing and new analytics processes&lt;/li&gt;",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/data-analyst-london-84027",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T12:40:14+00:00",
+    "posted_at": "2026-12-06T09:55:17+00:00",
     "tags": [
-      "Research"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Graduate Recruitment Analyst",
-    "company": "Canonical_Managed_Posts",
-    "location": "Manchester",
-    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-manchester-390426",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-05T09:55:21+00:00",
-    "tags": [
-      "People"
+      "Analytics"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -105,6 +92,22 @@
     "posted_at": "2026-12-05T09:55:22+00:00",
     "tags": [
       "People"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "AI Applied Engineer",
+    "company": "Artefactjobs",
+    "location": "Lausanne, Vaud",
+    "description": "&lt;h2&gt;Who is Artefact?&lt;/h2&gt;\n&lt;p&gt;Artefact is a next-generation strategy and data consulting firm that transforms organizations through data and AI. With 1,800+ consultants, data scientists, and engineers across 23 countries, we work with global leaders. From our Lausanne and Zurich offices, we help leading Swiss and international companies turn data and AI into measurable results, working with the leading data platforms, including Looker and Google Cloud.&lt;/p&gt;\n&lt;h2&gt;Main Responsibilities&lt;/h2&gt;\n&lt;p&gt;You will design and deliver the semantic layers and analytics platforms our clients run their business and their AI on, combining hands-on engineering with client advisory.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Build modern analytics platforms:&lt;/strong&gt; End-to-end Looker solutions on BigQuery and other cloud data warehouses, built for reliability, performance, and cost.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Engineer the semantic layer:&lt;/strong&gt; LookML models, Explores, and derived tables with SQL, with data quality built in.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Deliver analytics people use:&lt;/strong&gt; Dashboards, self-service exploration, and embedded analytics designed around business decisions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Migrate and modernize:&lt;/strong&gt; Move legacy BI and reporting to Looker, from assessment to cut-over.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Make data ready for AI:&lt;/strong&gt; Governed metrics in LookML that Conversational Analytics and AI agents can rely on.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Run it properly:&lt;/strong&gt; Access control, data governance, Git workflows, CI/CD, monitoring, and cost control.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Advise and support:&lt;/strong&gt; Translate business needs into roadmaps, coach junior engineers, and support proposals.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Candidate Profile&lt;/h2&gt;\n&lt;p&gt;Engineer first, consultant second, with a track record of sh",
+    "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-06T00:55:25+00:00",
+    "tags": [
+      "AI Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
