@@ -1,111 +1,125 @@
 [
   {
-    "title": "Lead DevOps Engineer",
-    "company": "nice",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don\u2019t limit our challenges. We challenge our limits. Always. We\u2019re ambitious. We\u2019re game changers. And we play to win. We set the highest standards and execute beyond them. And if you\u2019re like us, we can offer you the ultimate career opportunity that will light a fire within you.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;So, what\u2019s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a &lt;strong&gt;Lead software engineer &lt;/strong&gt;who is passionate about solving infrastructure challenges through software engineering and automation. In this role, you will design, develop, and maintain scalable automation frameworks that streamline cloud infrastructure provisioning, configuration management, and operational processes.&lt;/p&gt;\n&lt;p&gt;You will build programmatic infrastructure solutions using&amp;nbsp;&lt;strong&gt;Python&lt;/strong&gt;,&amp;nbsp;&lt;strong&gt;Jinja2&lt;/strong&gt;, and&amp;nbsp;&lt;strong&gt;Terraform&lt;/strong&gt;, generating and managing Infrastructure as Code (IaC) at scale. You will also leverage&amp;nbsp;&lt;strong&gt;Puppet&lt;/strong&gt;&amp;nbsp;for configuration management and develop&amp;nbsp;&lt;strong&gt;PowerShell-based automation&lt;/strong&gt;&amp;nbsp;to support and optimize Windows environments.&lt;/p&gt;\n&lt;p&gt;This is a highly technical, coding-focused position. The ideal candidate is a software-minded engineer who writes clean, maintainable, and testable code every day\u2014not just ad hoc scripts. You should be comfortable designing reusable automation components, applying software development best practices, and driving operational excellence through automation across complex cloud and hybrid environments.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;How Will You Make an Impact?&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive infrastructure standardization and operational excellence by designing and developing scalable automation frameworks in Pyt",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-devops-engineer-83484",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-06T09:55:15+00:00",
+    "title": "Software Engineer",
+    "company": "BHG Financial",
+    "location": "Remote, Florida",
+    "description": "<p>Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp;</p>\n<p>&nbsp;</p>\n<p>In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly \u00e2\u0080\u00a8on serving those in the medical industry. With healthcare in our heritage, we soon expanded \u00e2\u0080\u00a8to serve high-earning professionals in many \u00e2\u0080\u00a8other industries, providing all with leading-edge financial solutions, including our extensive network of community banks.</p>\n<p>&nbsp;</p>\n<p>Today, BHG Financial has firmly established \u00e2\u0080\u00a8its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service.</p>\n<p>&nbsp;</p>\n<p>Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial aspirations. Today's professionals have multiple sources of income, not just their paycheck. Therefore, it is essential to factor those in when making responsible lending decisions. Our continued focus on data, analytics, and proprietary modeling has enabled faster funding for our customers.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p>From business to personal loans to relationships with community banks, the country\u00e2\u0080\u0099s top professionals and business owners rely on us for our exceptional financial solutions and concierge service to continue their success and legacy.&nbsp; &nbsp;&nbsp;</p>\n<p>&nbsp;</p><p><br></p><p>\n</p><p><strong>Who You Are</strong><br>You are a motivated Software Development professional passionate to help develop and support homegrown applications",
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-06T16:00:20+00:00",
     "tags": [
-      "CX - Platform Operations"
+      "dev",
+      "design",
+      "c sharp",
+      "react",
+      "redis",
+      "front end",
+      "education",
+      "full stack",
+      "docker",
+      "technical",
+      "customer support",
+      "testing",
+      "marketing",
+      "web dev",
+      "quality assurance",
+      "finance",
+      "c",
+      "git",
+      "typescript",
+      "api",
+      "microsoft",
+      "exec",
+      "ops",
+      "excel",
+      "stats",
+      "medical",
+      "engineer",
+      "recruiter",
+      "backend",
+      "digital nomad"
     ],
     "match_score": 3,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Full Stack Tech Lead",
-    "company": "Payter B.V.",
-    "location": "Rotterdam, Zuid-Holland, Nederland",
-    "description": "<p><span style=\"color:#000000\">We are growing rapidly and constantly expanding our global contactless payment ecosystem. We are looking for a leader who is hands-on enough to dive into the code, yet visionary enough to shape our architecture, drive our engineering culture, and deliver robust, cloud-native solutions. Instead of maintaining the status quo, you will drive the technical direction of cross-functional squads, mentor talented engineers, and build the scalable technology that powers Payter\u2019s global payment platform.&nbsp;</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">Responsibilities&nbsp;</span></strong></p><ul><li><p><span style=\"color:#000000\">Lead the technical direction of cross-functional squads, owning architectural decisions (ADRs) and defining coding standards and agile best practices.</span></p></li><li><p><span style=\"color:#000000\">Design and build high-performance microservices (Go, Java) and responsive, AI-driven web interfaces (Angular) using clean architecture principles.</span></p></li><li><p><span style=\"color:#000000\">Architect and manage secure, cloud-native infrastructure (GCP, Kubernetes) and drive Infrastructure-as-Code and CI/CD pipelines.</span></p></li><li><p><span style=\"color:#000000\">Optimize system performance across SQL/NoSQL databases and ensure platform reliability through comprehensive testing, observability, and zero-trust security.</span></p></li><li><p><span style=\"color:#000000\">Mentor and coach engineers at all levels, while partnering closely with Product Managers to translate business requirements into scalable technical solutions.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#000000\">About Payter</span></strong></p><p><span style=\"color:#000000\">At Payter, we are innovators, pioneers, and leaders in the dynamic realm of unattended/self-service contactless and cashless payment technology in a wide range of markets such as Electrical Vehicle C",
-    "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/full-stack-tech-lead-rotterdam-396200",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-06T06:32:05+00:00",
-    "tags": [
-      "IT"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "SQL",
-      "Agile"
-    ]
-  },
-  {
-    "title": "CRM & Lifecycle Marketing Manager (m/w/d)",
-    "company": "Alteos GmbH",
-    "location": "Berlin",
-    "description": "<h2>Diese Aufgaben warten auf Dich</h2>\n<ul>\n<li>Skalierbare Lifecycle-Flows in HubSpot entstehen unter deiner Hand \u2013 von Partner-Onboarding bis Churn-Pr\u00e4vention, erweitert um den B2C-Lifecycle unserer Endkund:innen in Whitelabel-Partnerschaften.</li>\n<li>Aus Reportings und Dashboards (Metabase, HubSpot) wird echte Steuerung: Du treibst den Wandel von Cost-per-Lead hin zu Cost-per-Revenue voran.</li>\n<li>Partner-Segmente entstehen nicht nach Bauchgef\u00fchl, sondern nach klarer Logik, damit Retention- und Growth-Ma\u00dfnahmen gezielt statt pauschal laufen.</li>\n<li>Als Sparringspartner:in f\u00fcr Digital Product bringst du Website, Portale und Shop-Flows zusammen und sorgst daf\u00fcr, dass bei Produkt-Go-Lives alle Marketing-Deliverables bereitstehen.</li>\n<li>Gemeinsam mit RevOps stellst du sicher, dass Datenfl\u00fcsse, Attribution und CRM-Datenqualit\u00e4t eine verl\u00e4ssliche Entscheidungsgrundlage bilden.</li>\n<li>Die Alteos-Website (Webflow) liegt end-to-end in deiner Verantwortung, inklusive technischer SEO/AEO-Struktur.</li>\n<li>Du unterst\u00fctzt bei der Planung partnerbezogener Kommunikation und wirkst an der Budgetplanung mit.</li>\n</ul>\n<h2>Das bringst Du mit</h2>\n<ul>\n<li>Mindestens 5 Jahre Erfahrung in Retention, Akquise und Lifecycle-Marketing an der Schnittstelle B2B und B2C, mit Hintergrund in CRM, SEO/AEO, Strategie und Start-ups.</li>\n<li>Du hast selbst schon Lifecycle-/CRM-Flows in HubSpot oder einem vergleichbaren Tool aufgebaut und skaliert, idealerweise in einem Partnerschaftsgesch\u00e4ft.</li>\n<li>Starke Datenaffinit\u00e4t: Du baust und liest Dashboards, definierst KPIs und triffst Entscheidungen auf Basis von Daten (Excel, SQL, Google Analytics; Metabase ist ein Plus).</li>\n<li>Erfahrung in der eigenst\u00e4ndigen Betreuung einer Website beziehungsweise CMS (idealerweise Webflow) sowie im Verantworten eines Marketing- oder CRM-Budgets.</li>\n<li>Erfahrung mit Asana oder einem vergleichbaren Projektmanagement-Tool zur Steuerung von Initiativen mit mehreren Stakeholdern.</li>\n<li>Du kommu",
-    "url": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/crm-lifecycle-marketing-manager-berlin-74341",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-06T04:31:11+00:00",
-    "tags": [
-      "CRM",
-      "Direct Marketing"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "SEO Manager (m/f/d)",
-    "company": "We Love X GmbH",
-    "location": "Berlin",
-    "description": "<h2>About the Job</h2>\n<p>We're looking for an SEO Manager to get hands-on with our affiliate portfolio and grow it. You'll work directly with some of the biggest publishers in the world, and your work will show up in the numbers \u2014 fast.</p>\n<p>You'll work across two areas: driving more revenue out of affiliate sites that are already live, and helping take brand-new sites from a blank page to go-live \u2014 keyword clustering, content structure, stakeholder coordination, the whole build. Every Google update, every new market, every publisher conversation is something you'll get your hands on.</p>\n<p>At WLX, SEO isn't a support function \u2014 it's a driving force. We have the resources, the management backing, and the hands-on expertise to make things happen. And unlike an agency, everything we build is ours: our own projects, run in close collaboration with the world's biggest publishers. That means real ownership, real impact, and no client briefs.</p>\n<h2>This is what you'll do</h2>\n<ul>\n<li>Drive revenue growth on existing affiliate sites: Develop and implement long-term SEO strategies, and own the on-page and off-page work that moves the needle.</li>\n<li>Improve and maintain rankings on key money pages: Run content audits, apply intent mapping, and improve CTR and SERP feature capture on your highest-value pages.</li>\n<li>Lead backlink campaigns: Build and execute link-building strategies across multiple affiliate sites, working with agencies, forums, and outreach partners to strengthen domain authority.</li>\n<li>Help take new affiliate sites live: Own keyword clustering, topic mapping, and content structure based on market and competitor research, and coordinate with stakeholders to get new sites launched from scratch.</li>\n<li>React fast when the landscape shifts: Assess the impact of Google algorithm updates, figure out what happened and why, and put a clear plan in place to recover traffic \u2014 without getting stuck in the noise.</li>\n</ul>\n<h2>This is what you\u2019ve got</",
-    "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-474258",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-06T04:31:05+00:00",
-    "tags": [
-      "Remote",
-      "Online Marketing"
-    ],
-    "match_score": 2,
     "matched_skills": [
       "React"
     ]
   },
   {
-    "title": "Data Analyst",
-    "company": "Clearscoretechnologylimited",
-    "location": "London",
-    "description": "&lt;p&gt;&lt;strong&gt;Data Analyst &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We\u2019re looking for a Data Analyst to join our team here at ClearScore in London. Analysts play a key role within ClearScore, driving strategy and key decision-making, which ultimately benefits our users, partners, and other teams within the business. We\u2019re seeking an adaptable, curious, and challenge-loving individual to join our growing Global Targeting team.&lt;/p&gt;\n&lt;p&gt;ClearScore has an amazing analytical community which includes Data Analysts, Scientists and Engineers. The community works collaboratively to ensure a landscape in which team members can develop their full potential and deliver maximum business impact.&lt;/p&gt;\n&lt;p&gt;ClearScore is both a free credit score and report service and the UK\u2019s leading consumer credit marketplace. As a part of the Global Targeting team, you will play a key role in monitoring and reporting on the effectiveness of our Targeting strategy for our users, playing a key part in the formulation, execution and analysis of our experiments, and providing recommendations to drive improvements that drive a better experience for our users.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you will be doing:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborate closely with your Targeting squad members, providing insights into the performance of our various user segments.&lt;/li&gt;\n&lt;li&gt;Deliver data informed and backed recommendations for improvements to our Targeting strategy.&lt;/li&gt;\n&lt;li&gt;Conduct detailed analysis of A/B tests to drive better outcomes for our users across user journeys.&lt;/li&gt;\n&lt;li&gt;Lead in-depth analytics projects, leveraging data to uncover opportunities and address complex business challenges.&lt;/li&gt;\n&lt;li&gt;Develop efficient and effective monitoring and reporting dashboards using SQL, Databricks, and Domo.&lt;/li&gt;\n&lt;li&gt;Leverage advanced AI to automate and scale existing and new analytics processes&lt;/li&gt;",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/data-analyst-london-84027",
+    "title": "Senior Software Engineer / Software Architect \u2013 AI & Cloud (m/w/d)",
+    "company": "ProcuVia AG",
+    "location": "D\u00fcsseldorf",
+    "description": "<p>Die ProcuVia AG entwickelt praxisnahe Softwarel\u00f6sungen f\u00fcr Einkauf, Supply Chain und angrenzende Unternehmensprozesse. Unsere St\u00e4rke liegt in der Verbindung aus Fachlichkeit, Digitalisierung und KI. Wir arbeiten eng an realen Anwendungsf\u00e4llen unserer Kunden und entwickeln daraus Software, die operativ echten Mehrwert schafft.</p><p>Daf\u00fcr suchen wir einen Senior Full-Stack-Entwickler (m/w/d), der aus fachlichen Anforderungen, Analysen und bestehenden Prototypen stabile, wartbare und weiterentwickelbare Produktsoftware macht.</p><h2>Deine Aufgaben</h2><ul><li>Du \u00fcberf\u00fchrst fachliche Anforderungen, Analysen und vorhandene Prototypen in produktionsreife Software</li><li>Du entwickelst moderne Webanwendungen im Frontend mit React und TypeScript</li><li>Du entwickelst performante Backends und APIs mit Python und FastAPI</li><li>Du arbeitest mit SQL, NoSQL-Datenbanken, Integrationen und bestehenden Systemlandschaften</li><li>Du nutzt GitLab, CI/CD, Docker im Entwicklungs- und Deploymentprozess</li><li>Du bringst L\u00f6sungen auf AWS in Betrieb</li><li>Du sorgst f\u00fcr hohe Code-Qualit\u00e4t durch Tests, Reviews, Dokumentation und saubere Architektur</li><li>Du setzt KI-Tools in der Entwicklung sinnvoll ein, ohne Kompromisse bei Qualit\u00e4t und Wartbarkeit zu machen</li></ul><h2>Das bringst du mit</h2><ul><li>Erfahrung als Senior Full-Stack-Entwickler</li><li>Sehr gute Kenntnisse in Python, FastAPI, React, TypeScript und SQL</li><li>Sehr gute praktische Erfahrung mit GitLab, CI/CD, Docker und AWS</li><li>Architekturverst\u00e4ndnis und die F\u00e4higkeit, aus Prototypen saubere Produktsoftware zu entwickeln</li><li>Erfahrung mit API-Design, Systemintegration und produktionsnaher Entwicklung</li><li>Hohes Qualit\u00e4tsbewusstsein in Bezug auf Wartbarkeit, Testbarkeit und Weiterentwickelbarkeit</li><li>Interesse an moderner KI-gest\u00fctzter Softwareentwicklung</li><li>Gute Deutsch- und Englischkenntnisse</li><li>Lust auf enge Zusammenarbeit in einem teamorientierten, pragmatischen Umfeld</li></ul><h3>Da",
+    "url": "https://www.arbeitnow.com/jobs/companies/procuvia-ag/senior-software-engineer-software-architect-ai-cloud-dusseldorf-33110",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-06T09:55:17+00:00",
+    "posted_at": "2026-12-07T16:00:55+00:00",
     "tags": [
-      "Analytics"
+      "Software Development"
     ],
-    "match_score": 2,
+    "match_score": 3,
     "matched_skills": [
+      "Python",
+      "React",
       "SQL"
     ]
   },
   {
-    "title": "Graduate Recruitment Analyst",
-    "company": "Canonical_Managed_Posts",
-    "location": "Lyon",
-    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
-    "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-lyon-485663",
+    "title": "Cloud Consultant-Architect",
+    "company": "ITQ",
+    "location": "Remote job",
+    "description": "<p><strong>Are you ready to put your expertise to work and transform traditional infrastructures into modern, agile cloud environments?</strong><br>As a Cloud Consultant/Architect with us, you\u2019ll have the opportunity to collaborate with leading organizations and leverage cutting-edge technologies to optimize their data centers.</p><p style=\"min-height: 1.7em;\"></p><p><strong>This is your chance:</strong> At ITQ, we offer you an environment where you can learn and grow\u2014together with colleagues who maintain high standards of quality. We are passionate about our customers, but equally passionate about developing our people with new skills and ways of working.</p><p style=\"min-height: 1.7em;\"></p><h3>Your Role at ITQ:</h3><p>As a Cloud Consultant/Architect, you will support our clients in transforming their traditional data centers into modern, flexible, and efficient software-defined environments. Working closely with customers, you\u2019ll understand their business requirements and develop tailored solutions using the latest technologies. You\u2019ll be there to save the day\u2014by simplifying complex data center infrastructures or cloud environments, reducing costs, and increasing overall performance.</p><p style=\"min-height: 1.7em;\"></p><h3>The Benefits at ITQ:</h3><p><strong>Integration:</strong></p><ul><li><p>A comprehensive onboarding process, followed by an informal lunch or dinner with your \u201cbuddy.\u201d<br></p></li></ul><p><strong>ITQ:</strong></p><ul><li><p>A friendly atmosphere with a strong corporate culture.</p></li><li><p>Regular team events (team building, after-work events, partner/publisher conferences).</p></li><li><p>Flexible working hours and the option for remote work.<br></p></li></ul><p><strong>Excellence:</strong></p><ul><li><p>Collaboration with top experts in their field, participation in regular trade fairs and events, as well as global networking opportunities.</p></li><li><p>Involvement in innovative and large-scale projects.</p></li><li><p>Continuous trainin",
+    "url": "https://www.arbeitnow.com/jobs/companies/itq/remote-cloud-consultant-architect-dusseldorf-11901",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T09:55:22+00:00",
+    "posted_at": "2026-12-07T12:31:39+00:00",
     "tags": [
-      "People"
+      "DE - SDDC",
+      "Remote"
     ],
     "match_score": 2,
     "matched_skills": [
-      "SQL"
+      "Agile"
+    ]
+  },
+  {
+    "title": "Software Developer - Fokus Secure Software Development (m/w/d)",
+    "company": "isento GmbH",
+    "location": "Nuremberg",
+    "description": "<p><strong>Deine Rolle</strong></p>\n<p>Sicherheit ist f\u00fcr uns bei isento ein fester Bestandteil exzellenter Software-Architektur: Wir entwickeln gesch\u00e4ftskritische Web- und Cloudanwendungen, die im Alltag zuverl\u00e4ssig funktionieren und von Grund auf gesch\u00fctzt sind.</p>\n<p>Als Software Developer mit Fokus Secure Software Development entwickelst Du in unseren Projekten aktiv mit Java, Spring Boot, Python oder Angular. Gleichzeitig \u00fcbernimmst Du eine tragende Rolle f\u00fcr den internen Wissensaufbau: Du besch\u00e4ftigst Dich mit modernen Sicherheitsaspekten, teilst Best Practices mit Kolleginnen und Kollegen und wirkst an zukunftsweisenden Themen wie der sicheren Entwicklung und dem Schutz von KI-Systemen und LLMs mit.</p>\n<p>Dich erwarten eingespielte isento-Teams, flache Hierarchien und der Freiraum, eigene Ideen einzubringen und das Thema Software-Sicherheit im gesamten Unternehmen aktiv mitzugestalten.</p>\n<h2>Aufgaben</h2>\n<p><strong>Deine Aufgaben bei isento</strong></p>\n<ul>\n<li>Du konzipierst und entwickelst im Team moderne und sichere Softwarel\u00f6sungen im Cloud- und Webumfeld auf Basis von Java, Spring Boot und Angular</li>\n<li>Verst\u00e4ndlicher Code, automatisierte Tests, gegenseitige Code Reviews und Pair Programming geh\u00f6ren dabei genauso zu Deinem Alltag wie das gemeinsame Finden der besten technischen L\u00f6sung</li>\n<li>In Deinem Team bist Du Ansprechpartner f\u00fcr sichere Softwarel\u00f6sungen und unterst\u00fctzt auch andere Teams bei Fragen rund um Secure Coding und Sicherheitsanalysen</li>\n<li>Du bringst Dein Know-how aktiv bei isento ein: Du gestaltest interne Tech-Sessions, sensibilisierst f\u00fcr aktuelle Bedrohungen und etablierst Best Practices im AlltagDu besch\u00e4ftigst Dich mit modernen Trends rund um Application Security, DevSecOps sowie dem sicheren und datenschutzkonformen Einsatz von KI-Systemen</li>\n</ul>\n<h2>Qualifikation</h2>\n<p><strong>Das bringst Du mit</strong></p>\n<ul>\n<li>Mehrj\u00e4hrige Praxiserfahrung in der Softwareentwicklung mit Java sowie ein gutes Verst\u00e4ndnis f\u00fcr m",
+    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-fokus-secure-software-development-nuremberg-440734",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-07T12:31:16+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Java & Python & Edgecomputing/embedded Engineer im Bahnumfeld (76084)",
+    "company": "IQ Plus AG",
+    "location": "Winterthur",
+    "description": "<p>Wir suchen einen erfahrenen Java & Python Engineer im Bahnumfeld. Das Projekt FISpro verfolgt das Ziel, eine moderne und zukunftsf\u00e4hige zentrale und fahrzeugseitige Plattform f\u00fcr die Fahrgastinformation aufzubauen. Dazu z\u00e4hlen einheitliche und konsistente Informationen \u00fcber die diversen Kan\u00e4le, die Nutzung von Echtzeitdaten, schnelle Reaktionsf\u00e4higkeit im St\u00f6rungsfall sowie offene und standardisierte Schnittstellen. Die L\u00f6sung soll technologische Abh\u00e4ngigkeiten reduzieren und eine bessere Integration mit/f\u00fcr Partnerbahnen erm\u00f6glichen. Der Einsatz umfasst die folgenden Aufgaben: Im vollst\u00e4ndigen Entwicklungszyklus mitarbeiten \u2013 beginnend beim Refinement der Anforderungen bis zur Produktivsetzung inkl. Testing und Betrieb; Planung und Refinement von Stories und Tasks im Rahmen der agilen Zeremonien im Team; Probleme analysieren, \u00fcberwachen, verfolgen und l\u00f6sen; Zwingende Vorgaben die von der Leistungserbringerin best\u00e4tigt werden m\u00fcssen</p>\n<ul>\n<li>Erfolgreichen Mitarbeit in Entwicklungsprojekten im Schweizer Bahnumfeld (optimalerweise mit Kundeninformations-Applikationen) mit Java und Python.</li>\n<li>Erfahrungen im Edgecomputing/embedded-Bereich</li>\n<li>Erfahrung mit Security-Konzepten und deren korrekten Anwendung - beispielsweise bei REST APIs usw.</li>\n<li>Erfahrung mit Performance Herausforderungen in industriellen Netzwerken.</li>\n<li>Mehrj\u00e4hrige Erfahrung in der Entwicklung mit Java (sowie Quarkus oder Spring Boot)</li>\n<li>Mehrj\u00e4hrige Erfahrung in der Entwicklung mit Python (mit modularer Programmierung).</li>\n<li>Erfahrung mit Event-basierter Kommunikation (MQTT, Kafka z.B.)</li>\n<li>Erfahrung mit Container und OpenShift oder Kubernetes</li>\n<li>Kenntnisse die Richtlinie \u00abCybersicherheit Eisenbahn RL CySec-Rail\u00bb vom Bundesamt f\u00fcr Verkehr BAV</li>\n<li>Erfahrung in der Softwareentwicklung nach EN 50716</li>\n<li>Erfahrung mit modernen Testkonzepten und Erfahrungen mit Code-nahen automatischen Testverfahren.</li>\n</ul><p>Find <a href=\"https://www.arbeitnow.c",
+    "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-07T17:47:40+00:00",
+    "tags": [
+      "Remote",
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
     ]
   },
   {
     "title": "AI Applied Engineer",
-    "company": "Artefactjobs",
+    "company": "Artefactlinkedin",
     "location": "Lausanne, Vaud",
     "description": "&lt;h2&gt;Who is Artefact?&lt;/h2&gt;\n&lt;p&gt;Artefact is a next-generation strategy and data consulting firm that transforms organizations through data and AI. With 1,800+ consultants, data scientists, and engineers across 23 countries, we work with global leaders. From our Lausanne and Zurich offices, we help leading Swiss and international companies turn data and AI into measurable results, working with the leading data platforms, including Looker and Google Cloud.&lt;/p&gt;\n&lt;h2&gt;Main Responsibilities&lt;/h2&gt;\n&lt;p&gt;You will design and deliver the semantic layers and analytics platforms our clients run their business and their AI on, combining hands-on engineering with client advisory.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Build modern analytics platforms:&lt;/strong&gt; End-to-end Looker solutions on BigQuery and other cloud data warehouses, built for reliability, performance, and cost.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Engineer the semantic layer:&lt;/strong&gt; LookML models, Explores, and derived tables with SQL, with data quality built in.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Deliver analytics people use:&lt;/strong&gt; Dashboards, self-service exploration, and embedded analytics designed around business decisions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Migrate and modernize:&lt;/strong&gt; Move legacy BI and reporting to Looker, from assessment to cut-over.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Make data ready for AI:&lt;/strong&gt; Governed metrics in LookML that Conversational Analytics and AI agents can rely on.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Run it properly:&lt;/strong&gt; Access control, data governance, Git workflows, CI/CD, monitoring, and cost control.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Advise and support:&lt;/strong&gt; Translate business needs into roadmaps, coach junior engineers, and support proposals.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Candidate Profile&lt;/h2&gt;\n&lt;p&gt;Engineer first, consultant second, with a track record of sh",
-    "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
+    "url": "https://www.arbeitnow.ch/jobs/companies/artefactlinkedin/ai-applied-engineer-lausanne-vaud-16173",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-06T00:55:25+00:00",
+    "posted_at": "2026-12-07T09:55:15+00:00",
     "tags": [
       "AI Engineering"
     ],
@@ -115,15 +129,15 @@
     ]
   },
   {
-    "title": "Graduate Recruitment Analyst",
-    "company": "Canonical_Managed_Posts",
-    "location": "Zurich",
-    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
-    "url": "https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-zurich-98754",
+    "title": "AI Applied Engineer",
+    "company": "Artefact",
+    "location": "Lausanne, Vaud",
+    "description": "&lt;h2&gt;Who is Artefact?&lt;/h2&gt;\n&lt;p&gt;Artefact is a next-generation strategy and data consulting firm that transforms organizations through data and AI. With 1,800+ consultants, data scientists, and engineers across 23 countries, we work with global leaders. From our Lausanne and Zurich offices, we help leading Swiss and international companies turn data and AI into measurable results, working with the leading data platforms, including Looker and Google Cloud.&lt;/p&gt;\n&lt;h2&gt;Main Responsibilities&lt;/h2&gt;\n&lt;p&gt;You will design and deliver the semantic layers and analytics platforms our clients run their business and their AI on, combining hands-on engineering with client advisory.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Build modern analytics platforms:&lt;/strong&gt; End-to-end Looker solutions on BigQuery and other cloud data warehouses, built for reliability, performance, and cost.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Engineer the semantic layer:&lt;/strong&gt; LookML models, Explores, and derived tables with SQL, with data quality built in.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Deliver analytics people use:&lt;/strong&gt; Dashboards, self-service exploration, and embedded analytics designed around business decisions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Migrate and modernize:&lt;/strong&gt; Move legacy BI and reporting to Looker, from assessment to cut-over.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Make data ready for AI:&lt;/strong&gt; Governed metrics in LookML that Conversational Analytics and AI agents can rely on.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Run it properly:&lt;/strong&gt; Access control, data governance, Git workflows, CI/CD, monitoring, and cost control.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Advise and support:&lt;/strong&gt; Translate business needs into roadmaps, coach junior engineers, and support proposals.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Candidate Profile&lt;/h2&gt;\n&lt;p&gt;Engineer first, consultant second, with a track record of sh",
+    "url": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-lausanne-vaud-277902",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T09:55:22+00:00",
+    "posted_at": "2026-12-07T06:55:34+00:00",
     "tags": [
-      "People"
+      "AI Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -131,36 +145,35 @@
     ]
   },
   {
-    "title": "Software Test Engineer",
-    "company": "SwissPeak Partners GmbH",
-    "location": "Remote job",
-    "description": "<p style=\"text-align:start;\">Wir rekrutieren einen Software Test Engineer (m/w/d) f\u00fcr ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.</p><p style=\"text-align:start;\">Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualit\u00e4tsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt \u00fcberwiegend auf manuellem Testing, mit der M\u00f6glichkeit, sp\u00e4ter in die Automatisierung hineinzuwachsen.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Must-have Anforderungen</strong></p><ul><li><p>Mehrj\u00e4hrige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten</p></li><li><p>Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray</p></li><li><p>Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform</p></li><li><p>Sehr gutes Deutsch und fliessendes Englisch</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Nice-to-have Anforderungen</strong></p><ul><li><p>ISTQB Zertifizierung</p></li><li><p>Kenntnisse in Power Platform oder Azure</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Das erwartet dich</strong></p><ul><li><p>Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im B\u00fcro arbeitest</p></li><li><p>Flache Hierarchien</p></li><li><p>Grossz\u00fcgige Weiterbildungsf\u00f6rderung</p></li><li><p>Halbtax, Gesundheitsangebote, gemeinsame Anl\u00e4sse</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\">Interessiert an weiteren Informationen? Melde dich gerne unter <a rel=\"noopener\" target=\"_blank\" ---------- oder bewirb dich direkt!</p><p style=\"min-height: 1.7em;\"></p> <br> <p>Find",
-    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+    "title": "Data Engineer",
+    "company": "Prijsvrij Vakanties",
+    "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+    "description": "<p><strong>Krijg jij energie van data die gewoon klopt, processen die soepel draaien en code die je zelf schrijft? Als Data Engineer zorg je dat de datastromen achter Prijsvrij Vakanties en D-reizen elke dag betrouwbaar hun werk doen. Je beheert en verbetert onze databases, pipelines en koppelingen, bouwt nieuwe oplossingen en werkt mee aan de doorontwikkeling van ons datalandschap, onder andere met Microsoft Fabric en AI. Zo help jij het hele bedrijf slimmere keuzes te maken, waar uiteindelijk elke klant van profiteert. \u2708\ufe0f</strong></p><p class=\"MsoNormal\" style=\"min-height: 1.7em;\"></p><p><strong>Wat ga je precies doen?</strong></p><ul><li><p>Je beheert en verbetert onze bestaande datastromen, stored procedures en jobs;</p></li><li><p>Je bouwt nieuwe pipelines van bron tot bestemming;</p></li><li><p>Je schrijft en optimaliseert complexe SQL-queries voor analyses, rapportages en databeheer;</p></li><li><p>Je waarborgt de kwaliteit, betrouwbaarheid en beschikbaarheid van data binnen onze systemen;</p></li><li><p>Je denkt actief mee over verbeteringen in onze data- en BI-architectuur en werkwijze;</p></li><li><p>Je werkt samen met teamleden aan automatiseringen en andere technische en analytische projecten;</p></li><li><p>Je zet AI in waar het waarde toevoegt, bijvoorbeeld voor geautomatiseerde analyses en monitoring van onze processen;</p></li><li><p>Je ontwikkelt mee aan koppelingen en tools, ook in andere programmeertalen zoals Go.</p></li></ul><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\"><strong>Dit krijg jij</strong>: <br>De allerbeste deal! De reis van jouw leven met een positie in een informele organisatie, waar harde werkers het verschil maken voor onze klanten. De mogelijkheid om je intern te ontwikkelen en door te groeien. Wij ontvangen je met open armen in een hecht en gezellig team, waar je samen met je collega\u2019s bijdraagt aan onze missie: een zorgeloze reis voor de beste prijs!</p><p class=\"MsoNormal\">&nbsp;</p><ul><li><p>Een salaris dat past bi",
+    "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/data-engineer-s-hertogenbosch-123336",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T06:31:40+00:00",
+    "posted_at": "2026-12-07T12:31:44+00:00",
     "tags": [
-      "Software Engineering",
-      "Remote"
+      "Data & Analytics"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Azure"
+      "SQL"
     ]
   },
   {
-    "title": "Graduate Recruitment Analyst",
-    "company": "Canonical_Managed_Posts",
+    "title": "Frontend Engineer",
+    "company": "Mendix",
     "location": "Rotterdam",
-    "description": "&lt;p&gt;We are hiring a Graduate Recruitment Analyst, known to us as a Graduate Talent Scientist to enable our business to make the best decisions when selecting talent. This is an entry level role in our People team and suitable for a recent graduate with a Psychology based degree and a passion for science and technology.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;EMEA (fully remote)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About our team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have a high bar for talent selection. We have created an objective, scientifically rigorous and efficient process to select exceptional new colleagues regardless of location, culture or background.&lt;/p&gt;\n&lt;p&gt;Our unique hiring process empowers our business-based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes can identify exceptional talent efficiently and effectively.&lt;/p&gt;\n&lt;p&gt;In this role you will learn to apply your existing analysis skills to our hiring practices. You will develop a strong sense of what makes people effective at work, and understand how to connect these indicators to hiring strategies. This is not a recruiter position; it&#39;s about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to join a team that is changing the landscape on how an organisation selects talent against business objectives and performance outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive talent analytics to provide real-time insights using SQL, ensuring the business displays exceptional decision-making in hiring.&lt;/li&gt;\n&lt;li&gt;Devel",
-    "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-rotterdam-437813",
+    "description": "<h3><strong>About Us:&nbsp;</strong></h3>\n<div>Mendix part of the Siemens Intelligence Center X (ICX) portfolio is the leading agentic application development platform.</div>\n<div>One platform to build the workflows, agents and applications your hybrid workforce runs on. Modernize what you already run, build what\u2019s next and put AI to work inside governed processes.</div>\n<div>&nbsp;</div>\n<div>We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation\u2014 helping innovative global manufacturers design better products, faster!</div>\n<div>&nbsp;</div>\n<div>With the resources of a large company, and the energy of a software start-up, we have fun together while creating a world class software portfolio. Our culture encourages creativity, welcomes fresh thinking, and focuses on growth, so our people, our business, and our customers can achieve their full potential.</div><br><strong>What You'll Do:</strong><br><div>\n\n<li>Create intuitive and engaging UX that will improve our customers productivity.</li>\n<li>Engage in short feedback cycles to break down complex challenges and develop practical, effective solutions.</li>\n<li>Take ownership of your work and give to team success.</li>\n<li>Closely collaborate with UX Designers and PM to find the best way to bring value to our customers.</li>\n\n</div><br><strong>What You'll Bring: </strong><br><div>\n\n<li>Proficiency in building web applications using TypeScript and React Experience with a Backend-for-Frontend architecture.</li>\n<li>Curious or has worked on other frontend stacks like Vue or Angular.</li>\n<li>You enjoy learning new technologies, using feedback to improve your work, and sharing knowledge with colleagues.</li>\n<li>Familiarity with AI-assisted development tools and a keen interest in employing them to improve efficiency.</li>\n<li>Thrive in a cross-functional environment, actively participating in discussions and knowledge sharing.</li>\n\n</div><p><strong>Why Us?</",
+    "url": "https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-05T09:55:22+00:00",
+    "posted_at": "2026-12-07T03:07:12+00:00",
     "tags": [
-      "People"
+      "R&D"
     ],
     "match_score": 2,
     "matched_skills": [
-      "SQL"
+      "React"
     ]
   }
 ]
