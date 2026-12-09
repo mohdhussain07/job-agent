@@ -1,5 +1,73 @@
 [
   {
+    "title": "Full-Stack AI Developer (m/w/d)",
+    "company": "SCAILE TECHNOLOGIES GmbH",
+    "location": "Munich",
+    "description": "<p>scaile \u2013 AI Visibility for Enterprise \u2013 ist der Execution Layer f\u00fcr GEO. Wir recherchieren, schreiben, ver\u00f6ffentlichen und optimieren die Inhalte, durch die Marken in ChatGPT, Google AI Overviews, Gemini und Perplexity gefunden und zitiert werden. TUM Venture Labs, NCA VC und Axel Springer unterst\u00fctzen uns, und mit der TUM haben wir eine Forschungspartnerschaft. Wir sind bereits bei Kunden wie Unicredit, Axel Springer, Beurer, Lyceum Technologies und 50 weiteren Unternehmen live.</p><p>Wir sind gerade in einer Phase schnellen Wachstums. Deshalb suchen wir einen Full-Stack AI Developer (m/w/d), der/die uns hilft, die Systeme hinter unserer Content Engine zu skalieren. Du arbeitest End-to-End und Seite an Seite mit dem Gr\u00fcnderteam in M\u00fcnchen (Schwabing).</p><h2>Deine Aufgaben</h2><ul><li><p>Du bist f\u00fcr Usability und Performance verantwortlich: Du findest heraus, wo das Produkt unsere Kunden ausbremst und behebst es - vom Frontend bis zur Datenbank</p></li><li><p>Du konzipierst, entwickelst und wartest Frontend- und Backend-Features autonom</p></li><li><p>Du baust KI-Workflows mit hohem Durchsatz auf</p></li><li><p>Du bringst Features schnell live und iterierst gemeinsam mit dem Team</p></li><li><p>Du machst die Plattform sicherer und verbesserst unser internes Tooling</p></li></ul><h2>Dein Profil</h2><ul><li><p>Flie\u00dfendes Deutsch</p></li><li><p>Wohnsitz in M\u00fcnchen oder Umgebung und g\u00fcltige Arbeitserlaubnis</p></li><li><p>Mindestens 1 Jahr Berufserfahrung in der Softwareentwicklung</p></li><li><p>Praktische Erfahrung mit Sprachen wie Python, Typescript, etc.</p></li><li><p>Kenntnisse in Datenbanktechnologien wie SQL, MongoDB o. \u00c4.</p></li><li><p>Wenig Ego, viel Ownership: Dir geht es um gute Ergebnisse und nicht darum, recht zu haben</p></li><li><p>Bachelor- oder Masterabschluss in Informatik oder einem verwandten technischen Fach</p></li><li><p>Erfahrung im Deployment von Anwendungen mit Containerisierungs- und Orchestrierungstools (z. B. Docker)</p></li></ul><h2>W",
+    "url": "https://www.arbeitnow.com/jobs/companies/scaile-technologies-gmbh/full-stack-ai-developer-munich-66170",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-09T15:30:59+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "title": "D\u00e9veloppeur Full-Stack IA (H/F)",
+    "company": "Meteoria",
+    "location": "Paris, \u00cele-de-France, France",
+    "description": "<p>Demande \u00e0 ChatGPT quel outil choisir pour ton prochain projet. Sa r\u00e9ponse cite certaines marques, en oublie d'autres, et s'appuie sur des sources bien pr\u00e9cises.</p><p>C'est exactement ce que Meteoria fait : analyser chaque jour plus de 10 millions de prompts pour montrer aux marques ce que les IA disent d'elles.</p><p>Tu veux construire, de bout en bout, la plateforme qui aide les marques \u00e0 comprendre et \u00e0 influencer les r\u00e9ponses des IA ?</p><p>Meteoria recrute son D\u00e9veloppeur Full-Stack IA H/F en CDI \u00e0 Paris.</p><p><strong>Meteoria, c'est quoi ?</strong></p><p>Chez Meteoria, nous aidons les marques \u00e0 mesurer et \u00e0 optimiser leur pr\u00e9sence dans les r\u00e9ponses des IA. Notre plateforme est utilis\u00e9e par des PME, des agences, des scale-ups et de grands groupes internationaux. Elle couvre de nombreux usages : suivi des prompts, r\u00e9putation, sources, concurrents, recommandations, contenus et rapports. Apr\u00e8s la France, nous nous lan\u00e7ons en Europe et en Am\u00e9rique Latine.</p><p><strong>Concr\u00e8tement, je ferai quoi ?</strong></p><ul><li><p>D\u00e9velopper des fonctionnalit\u00e9s produit de bout en bout, du sch\u00e9ma Prisma au composant React, pour faire avancer la plateforme utilis\u00e9e par nos clients</p></li><li><p>Partir du besoin utilisateur avec le Product pour proposer la solution la plus simple qui r\u00e8gle le vrai probl\u00e8me</p></li><li><p>Int\u00e9grer et industrialiser nos briques LLM (OpenAI, Anthropic), notre serveur MCP et notre connecteur Looker Studio, en gardant la main sur les co\u00fbts, la latence et la qualit\u00e9 des r\u00e9ponses</p></li><li><p>Faire tourner nos pipelines Python d'analyse (jobs cron, traitements batch, int\u00e9grations externes) de fa\u00e7on fiable</p></li><li><p>Construire nos agents IA internes et les relier \u00e0 nos sources (CRM, appels, Notion) pour que les \u00e9quipes ops et sales s'en servent au quotidien</p></li><li><p>Livrer un code test\u00e9, relu et monitor\u00e9, pour que ce qui part en production y reste sans incident</p></li><li><p>Prendre en charge un domaine fonctionnel et contribuer aux ",
+    "url": "https://www.arbeitnow.fr/jobs/companies/meteoria/developpeur-full-stack-ia-h-f-paris-420989",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-09T15:31:29+00:00",
+    "tags": [
+      "P\u00f4le Tech"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "React"
+    ]
+  },
+  {
+    "title": "Finance AI & Automation Analyst",
+    "company": "bunq",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "description": "<p style=\"text-align:start;\">At bunq, we're on a mission to Make Life Easy for our users by creating the most user-centric banking experience out there. The savings rates our users see depend on getting our numbers right, and on getting them fast. That's why our Finance team runs AI-first.</p><p style=\"text-align:start;\">That's where you come in. As our&nbsp;<strong>Finance AI &amp; Automation Analyst</strong>&nbsp;specialist, you'll own the model behind our net interest income (NII), turn rate decisions into clear numbers for Product and management, and automate how Finance works. AI does a lot of the work here, but setting the assumptions and making sure it never uses the wrong numbers is your job.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Take Ownership \ud83d\ude80</strong></p><p style=\"text-align:start;\">You'll own the numbers behind our savings rates, and the automation that produces them. Here's how you'll do it:</p><ul><li><p>Own our NII model, deliver the weekly budget vs. actual analysis and the monthly forecast, and explain the numbers so Product and management can act on them.</p></li><li><p>Turn savings rate scenarios into their effect on income, deposits and the leverage ratio, and give Finance's sign-off on unit economics proposals.</p></li><li><p>Build and maintain Finance's AI and automation, from the NII model's code to our Finance MCP server, and check every number it produces. </p></li></ul> <br> <ul><li><p>You have a strong grasp of finance, and can judge the commercial trade-offs behind rate decisions.</p></li><li><p>You build models and automations in code yourself (e.g. Python, SQL, Claude Code), and you never take AI output at face value.</p></li><li><p>You pick up new concepts fast, from new AI tools to new treasury topics.</p></li><li><p>You explain numbers and model logic in plain words to colleagues outside Finance.</p></li><li><p>You're based in Amsterdam, with the rest of the FP&amp;A team.</p></li><li><p>Bonus: SQ",
+    "url": "https://www.arbeitnow.nl/jobs/companies/bunq/finance-ai-automation-analyst-amsterdam-389536",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-09T15:31:26+00:00",
+    "tags": [
+      "Finance & Treasury"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Data & AI Engineer",
+    "company": "My Jewellery",
+    "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+    "description": "<p>Als Data &amp; AI Engineer bouw je mee aan het dataplatform van My Jewellery. Collega\u2019s stellen nu al vragen aan AI-assistenten, die onze semantische modellen gebruiken om te begrijpen wat de data betekent. Jij bouwt die laag verder uit, zodat collega\u2019s op betrouwbare antwoorden kunnen vertrouwen en er direct mee aan de slag kunnen.</p><p style=\"min-height: 1.7em;\"></p><p>Samen met E-commerce, Retail en Marketing ontdek je waar AI tijd en handwerk kan besparen. Je bouwt zelf agents en automatiseringen en bent verantwoordelijk van het eerste idee tot de ingebruikname. Werkt een oplossing goed voor \u00e9\u00e9n team? Dan maak je die ook bruikbaar voor andere teams.</p><p style=\"min-height: 1.7em;\"></p><p>Je werkt in het kleine Data &amp; AI-team binnen Tech. Samen ontwikkelen en onderhouden jullie het dataplatform. Je pakt problemen op en zorgt dat het platform betrouwbaar blijft. We werken met Snowflake en dbt, bouwen in SQL en Python en maken onze data via MCP beschikbaar voor AI. Ervaring met een andere datastack is ook welkom.</p><p style=\"min-height: 1.7em;\"></p><h2><span style=\"color:#121317\">Jouw taken</span></h2><ul><li><p>Je ontwikkelt semantische modellen, ontologie\u00ebn en knowledge graphs, zodat collega\u2019s en AI dezelfde definities gebruiken.</p></li><li><p>Je bouwt AI-agents en automatiseringen die collega\u2019s helpen om op basis van data te handelen.</p></li><li><p>Je maakt oplossingen herbruikbaar, zodat meerdere teams ermee kunnen werken.</p></li><li><p>Je gebruikt evals om te meten hoe betrouwbaar de antwoorden en acties van je agents zijn en verbetert ze op basis van de resultaten.</p></li><li><p>Je ontwikkelt en onderhoudt het dataplatform met je team en bewaakt de datakwaliteit, governance en documentatie.</p></li><li><p>Je onderzoekt met collega\u2019s waar AI waarde toevoegt en neemt initiatief om kansrijke idee\u00ebn uit te werken.</p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#121317\">Dit doe je natuurlijk niet alleen. Benieuwd met wie je stra",
+    "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/data-ai-engineer-s-hertogenbosch-32626",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-09T00:51:30+00:00",
+    "tags": [
+      "Tech"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
     "title": "Software Engineer",
     "company": "BHG Financial",
     "location": "Remote, Florida",
@@ -45,79 +113,62 @@
     ]
   },
   {
-    "title": "Technical Customer Support Engineer, UK",
-    "company": "Hercules",
-    "location": "Remote - UK",
-    "description": "<p style=\"min-height:1.5em\"><strong>What are we looking for?</strong></p><p style=\"min-height:1.5em\">We\u2019re hiring a <strong>Technical Support Engineer</strong> to help our top customers successful build and scale their apps.</p><h2></h2><p style=\"min-height:1.5em\"><strong>What will you do?</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Help resolve issues with customer apps:</strong> Our customers are non-technical. When  Hercules' AI agent fails them, they are stuck. Your job is to help fully resolve issues for  customers in the app whether it is fixing bugs, advising on architecture, helping with integrations and more</p></li><li><p style=\"min-height:1.5em\"><strong>Improve our product/platform</strong>: Every time we fix a customer app, you will update our underlying platform or AI agent to make sure the issue never happens again </p></li><li><p style=\"min-height:1.5em\"><strong>Maintain our knowledge base</strong>: Keep our public and internal documents up to date, including any known issues </p></li><li><p style=\"min-height:1.5em\"><strong>Build automations</strong>: Automate your support workflow so you can theoretically help hundreds of customers a day </p></li><li><p style=\"min-height:1.5em\"><strong>Help handle/resolve platform incidents</strong>: Be the first point of call for platform incidents during your working hours. Manage public status and customer communication. </p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What skills will you have?</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Strong <strong>TypeScript and react background</strong></p></li><li><p style=\"min-height:1.5em\">Modern <strong>web app fundamentals</strong> (HTTP, APIs, auth, databases)</p></li><li><p style=\"min-height:1.5em\">Proven ability to <strong>debug production issues</strong> (logs, traces, repros, minimal test cases)</p></li><li><p style=\"min-height:1.5em\">Strong systems/architecture thin",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hercules/remote-technical-customer-support-engineer-uk-386361",
+    "title": "Software Engineer",
+    "company": "My Jewellery",
+    "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+    "description": "<p>Als Software Engineer bij My Jewellery bouw je slimme technische oplossingen die direct impact hebben op onze organisatie. Je ontwikkelt en optimaliseert microservices in de cloud en zorgt voor naadloze integraties tussen onze webshop, ERP-, kassa-, marketplace- en warehousesystemen. Samen met ons gedreven Tech Team werk je aan een toekomstbestendige architectuur waarin innovatie, kwaliteit en samenwerking centraal staan.</p><p style=\"min-height: 1.7em;\"></p><h2>Jouw taken </h2><ul><li><p>Je ontwikkelt en onderhoudt schaalbare Python-applicaties en microservices;</p></li><li><p>Je bouwt en verbetert integraties tussen onze ERP-, kassa-, marketplace- en warehousesystemen;</p></li><li><p>Je draagt bij aan de verdere ontwikkeling van onze cloudarchitectuur en CI/CD-pipelines;</p></li><li><p>Je schrijft heldere, goed onderhoudbare code, geautomatiseerde tests en technische documentatie;</p></li><li><p>Je neemt deel aan codereviews, agile-overleggen en technische discussies;</p></li><li><p>Je verkent nieuwe technologie\u00ebn en denkt mee over verbeteringen aan ons platform en onze ontwikkelprocessen.</p></li></ul> <br> <ul><li><p>Een afgeronde, relevante hbo-opleiding;</p></li><li><p>2\u20135 jaar ervaring als Python Developer, Software Engineer of in een vergelijkbare rol;</p></li><li><p>Gedegen ervaring met Python en het ontwikkelen van RESTful API\u2019s;</p></li><li><p>Ervaring met testframeworks, CI/CD en het schrijven van technische documentatie;</p></li><li><p>Een proactieve, nieuwsgierige houding en het vermogen om goed samen te werken binnen een team.</p></li></ul><p style=\"min-height: 1.7em;\"></p><h2><strong>Over My Jewellery</strong></h2><p>My Jewellery is een van de snelst groeiende merken en e-commerce bedrijven van Nederland met internationale bekendheid. We ontwikkelen collecties en campagnes die het leven van vrouwen een beetje mooier maken. Met meer dan 1.000 collega\u2019s bouwen we elke dag aan een merk vol ambitie en creativiteit. Onze cultuur? Persoonlijk, betrokken",
+    "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/software-engineer-s-hertogenbosch-349855",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-08T15:40:27+00:00",
+    "posted_at": "2026-12-09T00:51:30+00:00",
     "tags": [
-      "Customer Support"
+      "Tech"
     ],
     "match_score": 3,
+    "matched_skills": [
+      "Python",
+      "Agile"
+    ]
+  },
+  {
+    "title": "FX Artist",
+    "company": "Pitch Black Creative",
+    "location": "Canada Only",
+    "description": "<h3>Company Description</h3><p>We don\u00e2\u0080\u0099t just build worlds. We build the teams that build better worlds.</p><p>From Montreal to Mumbai, London to Los Angeles,\u00c2\u00a0we unite diverse talent and experience\u00c2\u00a0across 10 global studios, delivering stronger, simpler, smarter VFX for episodic television and feature films.<br />\n<br />\nFor well over a decade, FOLKS artists have come together to create ambitious work\u00c2\u00a0with human-focused collaboration. As part of the Pitch Black network, our teams contribute their distinct creative strengths to a broader community of talent, technology, and expertise around the world.</p><p>Join us and find your FOLKS.</p><p><u><em><strong>This position will be supporting our studio RISING SUN PICTURES in Australia.</strong></em></u></p><h3>Job Description</h3><ul><li>Create advanced FX simulations including fire, explosions, destruction, volumetrics, fluids, oceans, lava, and environmental effects</li><li>Deliver hero-level FX work across complex multi-element sequences</li><li>Develop reusable Houdini templates and procedural workflows for production teams</li><li>Build and maintain tools that improve simulation efficiency and artist workflows</li><li>Collaborate with Supervisors, HoDs, and global teams to solve technical and creative challenges</li><li>Help establish quality benchmarks and maintain consistency across sequences</li><li>Support workflow improvements through scripting and technical problem-solving</li><li>Participate in dailies, communicate progress clearly, and respond constructively to feedback</li><li>Mentor and support other artists through knowledge sharing and technical guidance</li></ul><h3>Qualifications</h3><ul><li>Significant experience in a professional VFX production environment with a strong focus on FX</li><li>Expert-level Houdini experience</li><li>Strong understanding of particle systems, destruction, volumetrics, and fluid simulations</li><li>Strong scripting skills in VEX, Python, and MEL</li><li>Advanced Maya kn",
+    "url": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-08T16:00:22+00:00",
+    "tags": [
+      "other"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Full Stack Java Engineer",
+    "company": "Miratech",
+    "location": "US Only",
+    "description": "<h3>Company Description</h3><p>Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven\u00c2\u00a0organization\u00c2\u00a0and our culture of Relentless Performance has enabled over 99% of\u00c2\u00a0Miratech's\u00c2\u00a0engagements to succeed by meeting or exceeding our scope, schedule, and/or budget\u00c2\u00a0objectives\u00c2\u00a0since our\u00c2\u00a0inception\u00c2\u00a0in 1989.\u00c2\u00a0<br />\nMiratech has coverage across 5 continents and\u00c2\u00a0operates\u00c2\u00a0in over 25 countries around the world. Miratech retains\u00c2\u00a0nearly 1000\u00c2\u00a0full-time professionals, and our annual growth rate exceeds 25%.</p><h3>Job Description</h3><p>We are looking for a <strong>Full Stack Engineer</strong> to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend services, React with TypeScript to create responsive user experiences, and Node.js where appropriate for supporting components. The role suits a hands-on engineer with strong software development fundamentals who can take features from technical design through implementation, testing, deployment, and production support. Experience with Workforce Management (WFM), Customer Experience (CX), or contact center solutions is an advantage</p><p><strong>Responsibilities:</strong></p><ul><li>Design, develop, test, and maintain scalable backend services using Java, Spring Boot, and established software engineering practices.</li><li>Build modern web applications using React, TypeScript, reusable components, responsive layouts, and accessible interaction pattern",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-07T19:20:08+00:00",
+    "tags": [
+      "programming"
+    ],
+    "match_score": 2,
     "matched_skills": [
       "React"
     ]
   },
   {
-    "title": "Data Engineer",
-    "company": "Univ\u00e9",
-    "location": "Zwolle, Overijssel, Nederland",
-    "description": "<p class=\"MsoNormal\">Wil jij bouwen aan betrouwbare dataproducten die door heel Univ\u00e9 worden gebruikt? Binnen het Data &amp; AI Office werk je met Snowflake, dbt, Azure, Git en CI/CD. Je maakt van beschikbare brondata goed gemodelleerde, geteste en beheersbare dataproducten voor analyses, rapportages, self-service en AI-toepassingen.</p><p class=\"MsoNormal\">We zoeken een Data Engineer die data engineering combineert met software-engineering. Iemand die verantwoordelijkheid neemt voor wat hij of zij bouwt, nieuwe technologie praktisch inzet en samen met collega\u2019s het dataplatform en onze werkwijze verder ontwikkelt.</p><p style=\"min-height: 1.7em;\"></p><h2>Wie ben jij</h2><p class=\"MsoNormal\">Jij bent een Data Engineer die technische kwaliteit belangrijk vindt en verantwoordelijkheid neemt voor wat je bouwt. Je zoekt actief naar manieren om ontwikkeling slimmer, beter en beter beheersbaar te maken en gebruikt nieuwe technologie wanneer die aantoonbaar waarde toevoegt.</p><p class=\"MsoNormal\">Je schrijft begrijpelijke en onderhoudbare code en automatiseert waar dat helpt. Voor jou is een dataproduct pas klaar wanneer het betrouwbaar, getest, gedocumenteerd en beheersbaar in productie staat.</p><p class=\"MsoNormal\">Je werkt graag samen en kunt technische keuzes helder uitleggen. Je deelt kennis, staat open voor feedback en begrijpt dat een goede technische oplossing ook bruikbaar en begrijpelijk moet zijn voor de organisatie.</p><p style=\"min-height: 1.7em;\"></p><h4><strong>Wat neem je mee?</strong></h4><ul><li><p>hbo- of wo-werk- en denkniveau, bij voorkeur met een opleiding in Informatica, Data Engineering, Software Engineering of een vergelijkbare richting;</p></li><li><p>meerdere jaren relevante ervaring als Data Engineer, Analytics Engineer, BI Developer of in een vergelijkbare technische datafunctie;</p></li><li><p>sterke kennis van SQL en datamodellering;</p></li><li><p>ervaring met Snowflake en dbt of vergelijkbare cloud- en transformatietechnologie;</p></li><l",
-    "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594",
+    "title": "Forward Deployed Engineer",
+    "company": "Auterion",
+    "location": "Munich",
+    "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion\u2019s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart is that your work isn\u2019t finished when the code is merged; it\u2019s finished when the system flies.&lt;/p&gt;\n&lt;p&gt;You will join a forward deployed team dedicated to a single customer program, which owns the outcome from first requirement to deployed system. You will work directly with partners and customers, as well as with Auterion\u2019s core platform, hardware and flight test teams. Between trips, you will work from our Munich office, both at your desk and on the bench.&lt;/p&gt;\n&lt;p&gt;No drone experience is required. If you have integrated software on cars, robots, industrial machines or other embedded systems, you already have the right foundation, and we will teach you the drone side.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities and Duties&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Design and implement software for customer programs on AuterionOS and Skynode, including features, integrations, payload and sensor drivers, and tooling.&lt;/li&gt;\n&lt;li&gt;Bring up complete systems on real hardware, including compute, sensors, payloads and radios, and get them working end to end.&lt;/li&gt;\n&lt;li&gt;Debug across the full stack, determining whether an issue stems from software, configuration, hardware or RF, and then resolving it.&lt;/li&gt;\n&lt;li&gt;",
+    "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-127022",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-08T12:31:47+00:00",
-    "tags": [
-      "IT & Data"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Business Analyst",
-    "company": "Ideasoft",
-    "location": "Remote",
-    "description": "<h1>About IdeaSoft</h1><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions.</em></p><p style=\"min-height:1.5em\"><em>Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with a strong understanding of business needs to deliver impactful digital products.</em></p><p style=\"min-height:1.5em\"><em>Our capabilities span blockchain infrastructure, wallet development, decentralized systems, enterprise integrations, and end-to-end Web3 product development. We help startups, enterprises, and technology innovators unlock the full potential of ADI Chain, building and implementing ADI-powered solutions that drive adoption, create tangible value, and deliver lasting business impact.</em></p><p style=\"min-height:1.5em\"><em>With a globally distributed team and offices in Lisbon, Warsaw, Prague, New York, Toronto, and Abu Dhabi, IdeaSoft brings together international talent, technical excellence, and a global perspective to shape the future of blockchain technology.</em></p><p style=\"min-height:1.5em\"></p><h1>Business Analyst \u2013 Web3</h1><h2>About the Project</h2><p style=\"min-height:1.5em\">IdeaSoft is seeking a skilled and motivated Business Analyst / Product Owner to join our delivery team on a new Web3 project. You will be pivotal in leading product discovery, defining the product vision and MVP, gathering and managing requirements, and ensuring alignment between business objectives, compliance requirements, and technical execution throughout the SDLC.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">Our ideal candidate has robust experience in Web3 ecosystems, excels at client communication, and thrives in fast-paced, dynamic environments, especially where inputs may be incomplete or evolving.</p><div style=\"min-height:1.2em;margin-to",
-    "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-business-analyst-440521",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T12:40:18+00:00",
-    "tags": [
-      "BA / Product Management"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SDLC"
-    ]
-  },
-  {
-    "title": "Frontend Engineer",
-    "company": "Ideasoft",
-    "location": "Remote",
-    "description": "<h1>About IdeaSoft</h1><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions.</em></p><p style=\"min-height:1.5em\"><em>Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with a strong understanding of business needs to deliver impactful digital products.</em></p><p style=\"min-height:1.5em\"><em>Our capabilities span blockchain infrastructure, wallet development, decentralized systems, enterprise integrations, and end-to-end Web3 product development. We help startups, enterprises, and technology innovators unlock the full potential of ADI Chain, building and implementing ADI-powered solutions that drive adoption, create tangible value, and deliver lasting business impact.</em></p><p style=\"min-height:1.5em\"><em>With a globally distributed team and offices in Lisbon, Warsaw, Prague, New York, Toronto, and Abu Dhabi, IdeaSoft brings together international talent, technical excellence, and a global perspective to shape the future of blockchain technology.</em></p><p style=\"min-height:1.5em\"></p><h1>About the Project</h1><p style=\"min-height:1.5em\">Join an ambitious and innovative project at the intersection of cutting-edge Web3 technologies and modern frontend engineering. Our project focuses on building high-performance, user-friendly web applications, leveraging the latest advancements in blockchain integration, real-time data, and scalable architecture.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><h1>Requirements</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">5+ years of experience with JavaScript and TypeScript</p></li><li><p style=\"min-height:1.5em\">Strong skills in HTML5, CSS, and modern CSS frameworks (Tailwind CSS)</p></li><li><p style=\"min-height:1.5em\">Essential hands-on experience with React, Zustand, and React Query</p>",
-    "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T12:40:18+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "JavaScript",
-      "React"
-    ]
-  },
-  {
-    "title": "Growth Engineer",
-    "company": "Artificial Societies",
-    "location": "London",
-    "description": "<p style=\"min-height:1.5em\">Artificial Societies helps organisations understand how real-world audiences think, feel, and respond, without the cost, delay, or limitations of traditional research. We build large-scale simulated populations grounded in real-world data, enabling clients to test messages, strategies, and concepts. Our clients love the ability to receive insights backed by thousands of responses in hours rather than months, and to access previously inaccessible audiences (e.g. investors, CEOs, opinion leaders).</p><p style=\"min-height:1.5em\">We\u2019re backed by Y Combinator, Point72 Ventures, and Kindred Capital, plus investors from DeepMind and Sequoia Scout, and work with leading organisations across technology, financial services, communications, and public affairs.</p><p style=\"min-height:1.5em\">We\u2019re a lean and highly effective team. We move fast, hold a high bar, and trust each other to own outcomes end-to-end. The culture is collaborative but low-ego: ideas win on merit, not seniority.</p><p style=\"min-height:1.5em\"></p><h2>About the role</h2><p style=\"min-height:1.5em\">Most people have never seen a simulated society at work. The fastest way to make them understand it is to put one in front of them. Some things we want to build, to give you the register:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">A simulation of the Roman Senate, with a live Fox News feed piped in as the day\u2019s events. What would Cato make of the news cycle?</p></li><li><p style=\"min-height:1.5em\">Simulated prediction markets. Take live Polymarket topics, run them through different scenarios, and watch what shapes the opinions that shape the world.</p></li><li><p style=\"min-height:1.5em\">Whatever you come up with that\u2019s better than both.</p></li></ul><p style=\"min-height:1.5em\">You\u2019ll work directly with James, our CEO. You\u2019ll live in Claude Code and Python notebooks, find datasets nobody has thought to use, wire them into our simulation engine, and ship a front end",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/artificial-societies/growth-engineer-london-38053",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T15:40:27+00:00",
+    "posted_at": "2026-12-09T18:55:23+00:00",
     "tags": [
       "Engineering"
     ],
@@ -127,65 +178,15 @@
     ]
   },
   {
-    "title": "D\u00e9veloppeur BI & Data F/H/X - CDI 39h Copier",
-    "company": "VOLCOM",
-    "location": "Anglet",
-    "description": "Le Sud-Ouest pour ancrage, la glisse pour terrain de jeu, la passion comme ADN partag\u00e9. OneTurn vit et respire la culture outdoor et les sports d'action en portant des marques embl\u00e9matiques comme Volcom, Spyder, Aspen, Etnies, \u00e9S et Emerica et pour certaines depuis plus de 30 ans.<br><br>Nos \u00e9quipes \u0153uvrent chaque jour pour amener des produits authentiques, techniques et cr\u00e9atifs entre les mains de ceux qui vivent pour rider. Ces produits sont le reflet de notre culture. Nos \u00e9quipes sont avant tout des passionn\u00e9s de montagne, d'oc\u00e9an, de glisse et de grand air. Des femmes et des hommes qui connaissent ces univers de l'int\u00e9rieur, qui les vivent au quotidien et mettent toute leur \u00e9nergie pour les incarner avec ambition.<br><br>Bienvenue chez OneTurn, OneTeam, Onthrills !<br><br><strong>DESCRIPTION DU POSTE \u2013 Missions : Votre futur terrain de jeu !</strong><br><br>Sous la responsabilit\u00e9 du Responsable Syst\u00e8mes d\u2019Information & Projets F/H/X, le D\u00e9veloppeur Data & BI F/H/X con\u00e7oit, maintient et fait \u00e9voluer le data warehouse, les interfaces entre les syst\u00e8mes et les rapports Power BI du groupe. Il contribue au sein de la DSI, \u00e0 la trajectoire data du groupe.<br><br>\u00c0 ce titre, ses missions principales sont les suivantes :<br><br><strong>Data & Syst\u00e8mes d\u2019information</strong><br><br><ul><li> Maintenir et faire \u00e9voluer le data warehouse SQL Server.</li><li>Extraire et exploiter les donn\u00e9es issues des applications m\u00e9tier (ERP, PLM, PIM, CMS, e-com, B2B, POS).</li><li>Superviser l\u2019ex\u00e9cution des flux (monitoring, alerting), traiter les incidents et documenter chaque flux (source, cible, d\u00e9clencheur, proc\u00e9dure de reprise).</li><li>Contr\u00f4ler et fiabiliser la qualit\u00e9 et la coh\u00e9rence des donn\u00e9es ; participer \u00e0 la gouvernance et \u00e0 la structuration des donn\u00e9es.</li></ul><br><br><strong>D\u00e9veloppement, automatisation & int\u00e9gration</strong><br><br><ul><li>Concevoir et maintenir les automatisations et int\u00e9grations entre le SI et les syst\u00e8mes tiers (T-SQL, API REST / JSON, n8n, packages",
-    "url": "https://www.arbeitnow.fr/jobs/companies/volcom/developpeur-bi-data-cdi-39h-copier-anglet-152605",
+    "title": "Founding Engineer",
+    "company": "Elvera",
+    "location": "Munich",
+    "description": "<h2>About Elvera</h2><p>Elvera is a Munich-based startup that enables property owners to run their building equipment on autopilot. We work with owners of commercial and industrial real estate across the DACH region. Elvera is funded by the German Federal Ministry for Economic Affairs and Energy through the EXIST program and is part of TUM Venture Labs Built Environment.</p><h2>Why this role exists</h2><p>Owners of commercial and industrial buildings are responsible for thousands of technical assets, from heating and ventilation to fire safety equipment. They are legally required to maintain and inspect every one of them. In practice, the information they need is spread across maintenance protocols, inspection reports, floor plans and decades-old legacy software. As a result, duties are missed and risks stay hidden until something fails.</p><p>Elvera solves this with AI. Our platform turns unstructured building documents into a reliable asset register, and our agents use it to run daily operations. We already serve our first paying customers and process about 10,000 documents per month.</p><h2>What you will do</h2><p>You will own the technical execution of upcoming product iterations, working in close collaboration with our product lead. This includes the document extraction pipeline, the AI agents that track inspection duties and coordinate service providers, and the integrations into our customers' CAFM software, including where no API exists. You will set the engineering standards for the company and help us build our information security management towards ISO 27001. You will work closely with customers and with the founders to decide what we build next.</p><h2>Who we are looking for</h2><ul><li><p>Ownership mindset, self-driven initiative and a passion to innovate</p></li><li><p>At least one year of part-time or full-time experience building and running production software, ideally in a B2B or data-heavy product</p></li><li><p>Strong skills in Python and hands-",
+    "url": "https://www.arbeitnow.com/jobs/companies/elvera/founding-engineer-munich-230531",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-08T15:01:08+00:00",
+    "posted_at": "2026-12-09T18:00:49+00:00",
     "tags": [
-      "Business Intelligence"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "R&D Computer Vision Intern",
-    "company": "Inbolt.com",
-    "location": "Paris, FR",
-    "description": "<p style=\"min-height:1.5em\">As an R&amp;D Computer Vision intern, you will be part of the R&amp;D Team to improve Inbolt's tracking algorithms (accuracy, reliability, frame rate, etc.).</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><h2>\ud83c\udfaf Responsibilities</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Explore various state-of-the-art computer vision techniques (Machine Learning, Deep Learning, Odometry, etc.) and assess their relevance to our industrial constraints (real-time, robustness, embedded compute)</p></li><li><p style=\"min-height:1.5em\">Design, develop and implement state-of-the-art positioning algorithms, from prototype to production-grade code</p></li><li><p style=\"min-height:1.5em\">Benchmark and validate your algorithms against real robotic setups and industrial use cases, iterating based on measured accuracy and latency</p></li><li><p style=\"min-height:1.5em\">Collaborate closely with the R&amp;D and engineering teams to integrate your work into Inbolt Studio</p></li><li><p style=\"min-height:1.5em\">Stay on the bleeding edge of research and participate actively in the community (scientific papers, patents)</p></li></ul><h2>\ud83d\udccc Internship details</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Start date: ASAP</p></li><li><p style=\"min-height:1.5em\">Length: 4 to 6 months (end-of-studies internship)</p></li><li><p style=\"min-height:1.5em\">Location: Paris office, with occasional remote work</p></li></ul><h2>\ud83d\udd0e Preferred experience</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Currently in your final year (Bac+5) at an engineering school or university Master's program, looking for a 5-6 month end-of-studies internship (stage de fin d'\u00e9tudes)</p></li><li><p style=\"min-height:1.5em\">Genuine curiosity for robotics and 3D vision, comfortable navigating ambiguity and open-ended research questions</p></li><li><p style=\"min-height:1.5em\">Python (torch, TensorFlow, or similar is appreciated)",
-    "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/rd-computer-vision-intern-paris-405967",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T09:40:19+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
-    "company": "Unit8",
-    "location": "Lausanne, Switzerland",
-    "description": "<p><strong>Who We Are</strong></p><p>Founded in 2017, Unit8 is a fast-growing Swiss AI and data analytics consulting company dedicated to solving complex problems in traditional industries - automotive, chemical, financial services, manufacturing, and pharma. We work with some of the biggest organisations in Europe on challenges that directly affect their business. Since our foundation, we have successfully delivered more than 350 projects and grown to 200+ talented individuals across 10 office locations.</p><p>Unit8\u2019s mission is to drive the adoption of AI and Data Science in the non-digital industries and to help accelerate their digital transformation. Among its activities, Unit8 dedicates a part of its resources and time on projects that deeply matter to us - that includes collaboration on pro-bono and \u201cengineering for good\u201d causes. You can learn more about what we are passionate about at <a href=\"https://www.youtube.com/c/Unit8co/videos\" rel=\"nofollow noreferrer noopener\" class=\"external\">Unit8 Talks</a> and on our <a href=\"https://unit8.com/\" rel=\"nofollow noreferrer noopener\" class=\"external\">website</a> you can find more useful information about our business and recruiting process.</p><p><strong>Requirements</strong></p><p></p><h3>About You</h3><p>As a Data Engineer, you will own the end-to-end architecture and production delivery of mission-critical data pipelines for enterprise clients, turning ambiguous business problems into resilient, maintainable systems.</p><ul><li>You build production-grade Python systems applying strong software engineering discipline: clean modular design, automated testing, CI/CD, strict code reviews, and performance profiling.</li><li>You have built, tuned, and operated data pipelines in production (e.g., PySpark, Polars), handling structured and unstructured data.</li><li>You have designed and scaled production workloads on enterprise data platforms (e.g. Snowflake, Databricks), and can transfer core architectural patterns clean",
-    "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-480703",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T00:20:18+00:00",
-    "tags": [
-      "Engineering",
-      "Information Technology and Services"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Data Engineer (Zurich or Lausanne, Switzerland)",
-    "company": "Unit8",
-    "location": "Z\u00fcrich, Switzerland",
-    "description": "<p><strong>Who We Are</strong></p><p>Founded in 2017, Unit8 is a fast-growing Swiss AI and data analytics consulting company dedicated to solving complex problems in traditional industries - automotive, chemical, financial services, manufacturing, and pharma. We work with some of the biggest organisations in Europe on challenges that directly affect their business. Since our foundation, we have successfully delivered more than 350 projects and grown to 200+ talented individuals across 10 office locations.</p><p>Unit8\u2019s mission is to drive the adoption of AI and Data Science in the non-digital industries and to help accelerate their digital transformation. Among its activities, Unit8 dedicates a part of its resources and time on projects that deeply matter to us - that includes collaboration on pro-bono and \u201cengineering for good\u201d causes. You can learn more about what we are passionate about at <a href=\"https://www.youtube.com/c/Unit8co/videos\" rel=\"nofollow noreferrer noopener\" class=\"external\">Unit8 Talks</a> and on our <a href=\"https://unit8.com/\" rel=\"nofollow noreferrer noopener\" class=\"external\">website</a> you can find more useful information about our business and recruiting process.</p><p><strong>Requirements</strong></p><p></p><h3>About You</h3><p>As a Data Engineer, you will own the end-to-end architecture and production delivery of mission-critical data pipelines for enterprise clients, turning ambiguous business problems into resilient, maintainable systems.</p><ul><li>You build production-grade Python systems applying strong software engineering discipline: clean modular design, automated testing, CI/CD, strict code reviews, and performance profiling.</li><li>You have built, tuned, and operated data pipelines in production (e.g., PySpark, Polars), handling structured and unstructured data.</li><li>You have designed and scaled production workloads on enterprise data platforms (e.g. Snowflake, Databricks), and can transfer core architectural patterns clean",
-    "url": "https://www.arbeitnow.ch/jobs/companies/unit8/data-engineer-zurich-or-lausanne-switzerland-zurich-417999",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-08T00:20:18+00:00",
-    "tags": [
-      "Engineering",
-      "Information Technology and Services"
+      "Software Development"
     ],
     "match_score": 2,
     "matched_skills": [
