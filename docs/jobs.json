@@ -1,19 +1,20 @@
 [
   {
-    "title": "Data Analyst (m/f/x)",
-    "company": "Work In Progress Textilhandels GmbH",
-    "location": "Weil am Rhein",
-    "description": "<p>Carhartt WIP is part of the WIP Trading AG. Our family-owned business group started as a licensee and European distributor of the US workwear manufacturer Carhartt in the early 1990s. Since then, it develops its own collections based on workwear originals.</p><p>Carhartt Work In Progress aims to continuously progress and evolve, without ever losing sight of its origins. Over the course of the past three decades, our business has developed organically, along with its customers, the culture that surrounds the brand, and its employees who have helped shape what Carhartt WIP is today.</p><p>For our IT Data & Analytics team in our European distribution center in Weil am Rhein, we are looking for a <strong>Data Analyst (m/f/x)</strong>.</p><h2>Your Tasks</h2><ul><li><p>Act as a bridge between business and IT, gathering and consolidating business requirements into technical solutions</p></li><li><p>Develop, maintain and optimise reports and dashboards to support business decisionmaking</p></li><li><p>Support the implementation of new projects and the modernisation of current reporting solutions</p></li><li><p>Validate data quality and consistency across source systems</p></li><li><p>Enable self-service reporting by training and supporting key users</p></li><li><p>Document data models, KPI definitions and reports according to D&A standards and governance</p></li></ul><h2>Your Profile</h2><ul><li><p>Degree in Digital Business Management, Data Science, Engineering, Computer Science, Mathematics, Economics or a related field</p></li><li><p>Experience in data transformation or migration projects is a plus</p></li><li><p>Strong expertise in modern reporting tools including Power BI</p></li><li><p>Proficient in SQL and Python</p></li><li><p>Independent and committed work</p></li><li><p>Fluent English and German</p></li></ul><p></p><p></p><p></p><p>Find <a href=\"https://www.arbeitnow.com\">Jobs in Germany</a> on Arbeitnow</a>",
-    "url": "https://www.arbeitnow.com/jobs/companies/work-in-progress-textilhandels-gmbh/data-analyst-weil-am-rhein-472015",
+    "title": "Werkstudent:in Software Engineering (m/w/d) - Python / KI / Web-Services | Healthcare Startup",
+    "company": "DOCMAiTE",
+    "location": "Oldenburg",
+    "description": "<p>DOCMAiTE gibt Arztpraxen Zeit zur\u00fcck. Unsere lokale KI nimmt Praxisteams die t\u00e4gliche Dokumenten- und Datenarbeit ab - damit mehr Zeit f\u00fcr Patient:innen bleibt und Behandlungsinformationen genau dann verf\u00fcgbar sind, wenn sie gebraucht werden. Das Unternehmen wurde 2024 gegr\u00fcndet, entstand aus der Forschung der Universit\u00e4t G\u00f6ttingen und wird von Kunden so gesch\u00e4tzt, dass einige selbst zu Investoren wurden.</p><p>Als Werkstudent:in arbeitest du direkt an unserem Kernprodukt mit und bringst KI dorthin, wo sie im Praxisalltag wirklich hilft. Du bist fester Teil unseres kleinen, ambitionierten Entwicklungsteams und \u00fcbernimmst echte Features, keine Nebenaufgaben. Dazu geh\u00f6ren die automatisierte Dokumentenverarbeitung und die Integration lokal laufender KI-Modelle. Du schreibst sauberen, wartbaren Code, denkst L\u00f6sungen mit und siehst, wie deine Arbeit direkt bei den Praxen ankommt. Neben dem Studium sammelst du so Erfahrung, die du in keiner Vorlesung bekommst.</p><h2>Aufgaben</h2><p>Du arbeitest in der Kernproduktentwicklung: Du setzt Features um, l\u00f6st technische Probleme und arbeitest eng mit Produkt und Team zusammen.</p><ul><li><p>Neue Features und Verbesserungen in unserem Kernprodukt entwickeln, vor allem in Python/Django, von der Umsetzung \u00fcber Tests bis zum Merge</p></li><li><p>Lokale KI-Modelle in das Produkt integrieren und weiterentwickeln, z. B. f\u00fcr Dokumentenklassifikation, Extraktion und Textverarbeitung</p></li><li><p>Web-Oberfl\u00e4chen mit JavaScript und Bootstrap umsetzen und benutzerfreundlich gestalten</p></li><li><p>Im agilen Entwicklungsprozess mitarbeiten: Anforderungen gemeinsam verfeinern, Aufw\u00e4nde einsch\u00e4tzen, Code Reviews geben und bekommen</p></li><li><p>Automatisierte Tests schreiben und so zu stabilen Releases beitragen (Git, Docker, PostgreSQL, Azure DevOps)</p></li><li><p>Eigene technische Ideen einbringen, etwa zum Zusammenspiel von lokaler KI und Cloud-Komponenten</p></li></ul><h2>Qualifikation</h2><ul><li><p>Du bist an einer Hochschule ein",
+    "url": "https://www.arbeitnow.com/jobs/companies/docmaite/werkstudentin-software-engineering-python-ki-web-services-healthcare-startup-oldenburg-222250",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-10T14:31:21+00:00",
+    "posted_at": "2026-12-11T17:30:39+00:00",
     "tags": [
-      "Business Intelligence"
+      "Software Development"
     ],
-    "match_score": 4,
+    "match_score": 5,
     "matched_skills": [
       "Python",
-      "SQL"
+      "JavaScript",
+      "Azure"
     ]
   },
   {
@@ -39,65 +40,33 @@
     ]
   },
   {
-    "title": "Software Engineer",
-    "company": "BHG Financial",
-    "location": "Remote, Florida",
-    "description": "<p>Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp;</p>\n<p>&nbsp;</p>\n<p>In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly \u00e2\u0080\u00a8on serving those in the medical industry. With healthcare in our heritage, we soon expanded \u00e2\u0080\u00a8to serve high-earning professionals in many \u00e2\u0080\u00a8other industries, providing all with leading-edge financial solutions, including our extensive network of community banks.</p>\n<p>&nbsp;</p>\n<p>Today, BHG Financial has firmly established \u00e2\u0080\u00a8its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service.</p>\n<p>&nbsp;</p>\n<p>Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial aspirations. Today's professionals have multiple sources of income, not just their paycheck. Therefore, it is essential to factor those in when making responsible lending decisions. Our continued focus on data, analytics, and proprietary modeling has enabled faster funding for our customers.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p>From business to personal loans to relationships with community banks, the country\u00e2\u0080\u0099s top professionals and business owners rely on us for our exceptional financial solutions and concierge service to continue their success and legacy.&nbsp; &nbsp;&nbsp;</p>\n<p>&nbsp;</p><p><br></p><p>\n</p><p><strong>Who You Are</strong><br>You are a motivated Software Development professional passionate to help develop and support homegrown applications",
-    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+    "title": "Technical Support Engineer Contract",
+    "company": "CertifyOS",
+    "location": "Bengaluru",
+    "description": "<p style=\"min-height:1.5em\"><strong>About CertifyOS</strong></p><p style=\"min-height:1.5em\">CertifyOS is building the data infrastructure that powers modern healthcare.</p><p style=\"min-height:1.5em\">Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We\u00e2\u0080\u0099re solving that problem.</p><p style=\"min-height:1.5em\">Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale.</p><p style=\"min-height:1.5em\">Our vision is simple: <strong>One API. One provider ID. Frictionless provider data.</strong></p><p style=\"min-height:1.5em\">We\u00e2\u0080\u0099re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We\u00e2\u0080\u0099re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients.</p><p style=\"min-height:1.5em\"></p><h2><strong>About the role</strong></h2><p style=\"min-height:1.5em\"><u>This is a 12 month contract role.</u></p><p style=\"min-height:1.5em\">Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed.</p><p style=\"min-height:1.5em\">We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to aut",
+    "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
     "source": "RemoteOK",
-    "posted_at": "2026-12-06T16:00:20+00:00",
+    "posted_at": "2026-12-10T00:00:25+00:00",
     "tags": [
-      "dev",
-      "design",
-      "c sharp",
-      "react",
-      "redis",
-      "front end",
-      "education",
-      "full stack",
-      "docker",
-      "technical",
       "customer support",
+      "jira",
+      "saas",
+      "sys admin",
+      "python",
+      "technical",
+      "dev",
       "testing",
-      "marketing",
-      "web dev",
-      "quality assurance",
-      "finance",
-      "c",
-      "git",
-      "typescript",
       "api",
-      "microsoft",
       "exec",
       "ops",
-      "excel",
-      "stats",
       "medical",
-      "engineer",
       "recruiter",
-      "backend",
+      "engineer",
       "digital nomad"
     ],
-    "match_score": 3,
+    "match_score": 2,
     "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Data Engineer financi\u00eble dienstverlening",
-    "company": "Autoriteit Financiele Markten",
-    "location": "Amsterdam, Noord-Holland, Nederland",
-    "description": "<p class=\"Paragraph SCXW178950676 BCX8\">Als <strong>Data engineer financi\u00eble dienstverlening</strong> lever jij direct een bijdrage aan effectief en datagedreven toezicht, waarmee we financieel welzijn voor iedereen bevorderen. Met jouw expertise ondersteun je toezichtteams bij het ontwikkelen en verbeteren van oplossingen. Je bouwt mee aan een modern dataplatform en speelt een actieve rol in kennisdeling, innovatie en standaardisatie. Vanuit je expertise help je onze datagedreven manier van werken naar een hoger niveau te tillen: schaalbaar, innovatief \u00e9n in lijn met wet- en regelgeving. Als data Engineer speel je een belangrijke rol in het ontsluiten, structureren en beschikbaar maken van data binnen de AFM. Je werkt in een moderne Azure-cloudomgeving met grote hoeveelheden gestructureerde en ongestructureerde data die worden verwerkt binnen onder andere Databricks, SQL-databases en Azure Storage. Je bouwt mee aan een toekomstbestendig dataplatform en ontwikkelt oplossingen waarmee data betrouwbaar, veilig en toegankelijk wordt voor collega\u2019s binnen de organisatie. Daarbij werk je nauw samen met data-analisten, datamanagement, toezichthouders en andere stakeholders. Je begrijpt hoe datamodellering, analyses, dashboards en geavanceerde toepassingen bijdragen aan datagedreven toezicht. Naast je technische werkzaamheden denk je mee over standaarden, innovatie, automatisering en kennisdeling binnen de AFM-brede data community. Je draagt actief bij aan het verbeteren van de kwaliteit, veiligheid en beheersbaarheid van onze data-oplossingen.</p><p class=\"Paragraph SCXW178950676 BCX8\" style=\"min-height: 1.7em;\"></p><p class=\"Paragraph SCXW178950676 BCX8\"><strong>Een greep uit je werkzaamheden:</strong></p><ul><li><p>Data voorbereiden en structureren: Je ontwerpt en implementeert oplossingen voor het integreren en structureren van data in diverse opslagvormen, waaronder Databricks, SQL en Azure Storage.</p></li><li><p>Automatiseren en CI/CD: Je ontwikkelt en beheert CI/CD",
-    "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/data-engineer-financiele-dienstverlening-amsterdam-278195",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-10T00:31:33+00:00",
-    "tags": [
-      "IT & Data"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "SQL",
-      "Azure"
+      "Python"
     ]
   },
   {
@@ -133,15 +102,80 @@
     ]
   },
   {
-    "title": "Platform Engineer",
-    "company": "Augur",
-    "location": "London",
-    "description": "<p style=\"min-height:1.5em\"><strong>About Augur</strong></p><p style=\"min-height:1.5em\">Augur transforms legacy sensor systems into real-time operational intelligence. We help organisations act before threats escalate \u2013 not after damage is done. Everything we build is privacy-first by design.</p><p style=\"min-height:1.5em\">Our platform connects to existing cameras and sensors to detect threats, retrace events, and surface real-time insights \u2013 all without replacing a single device. Augur helps teams reduce risk, cut costs, and grow revenue through better visibility, faster decisions, and fewer blind spots.</p><p style=\"min-height:1.5em\">Our culture is built on a foundation of radical candor and mutual trust. We recognise that being an industry leader requires more than just building exceptional products \u2013 it requires empowering a team of exceptional people. Individually, we operate with high autonomy; collectively, we\u2019re unified by a shared drive to achieve our mission through a commitment to excellence.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>The Role</strong><br /><br />As a Platform Engineer at Augur, you will be responsible for the availability, performance, and scalability of our critical systems. You will bridge the gap between software development and IT operations by applying a software engineering mindset to system administration. <br /><br />\u25cf System Architecture and Design: Design, build, and maintain the core infrastructure that runs our platforms. Develop scalable, secure and highly reliable systems to support our services. <br />\u25cf Automation and Tooling: Automate manual operational tasks, including deployment, monitoring, and incident response. Develop and maintain tools to improve efficiency and reduce the potential for human error. <br />\u25cf Software Development: Write and review code (Ansible, Terraform, Python) for infrastructure automation, monitoring tools, and system improvements. Contribute to the development lifecyc",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/augur/platform-engineer-london-498501",
+    "title": "Product Engineer (gn)",
+    "company": "Ingestro",
+    "location": "Berlin, Berlin, Germany",
+    "description": "<ul><li><p>Take ownership of <strong>end-to-end feature development</strong> across our new Data Platform - from frontend (React/TypeScript) to backend (Go)</p></li><li><p>Play a key role in building our platform <strong>from 0\u21921</strong>, owning features from idea to production</p></li><li><p>Build and ship <strong>user-facing features</strong> that enable non-technical users to configure complex data onboarding and pipeline processes</p></li><li><p>Work across the stack to <strong>rapidly prototype, iterate, and deliver</strong> high-impact product features</p></li><li><p>Collaborate closely with Product, Design, and Engineering to turn high-level problems into <strong>pragmatic, working solutions</strong></p></li><li><p>Actively <strong>challenge product and UX decisions</strong>, contributing your own ideas to simplify complex workflows</p></li><li><p>Contribute to both <strong>frontend architecture and backend services</strong>, ensuring smooth integration between UI, APIs, and data processing logic</p></li><li><p>Make <strong>pragmatic trade-offs</strong> between speed and scalability, focusing on shipping value early</p></li><li><p>Take ownership of features in production, including <strong>debugging, iteration, and continuous improvement</strong></p></li></ul> <br> <p><strong><span style=\"font-size:1.2em\"><span style=\"color:#121317\">What are we looking for?</span></span></strong></p><ul><li><p><strong>3-5 years of experience</strong> building modern web applications across frontend and backend</p></li><li><p>Strong experience with <strong>React and TypeScript</strong></p></li><li><p>Solid backend experience with <strong>Go</strong></p></li><li><p>Proven ability to <strong>build and ship features end-to-end</strong>, ideally in early-stage or fast-moving environments</p></li><li><p>Strong <strong>product mindset</strong> - you think in terms of solving user problems, not just implementing tasks</p></li><li><p>Comfortable working with <strong>ambiguity</strong",
+    "url": "https://www.arbeitnow.com/jobs/companies/ingestro/product-engineer-gn-berlin-197612",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-10T18:40:17+00:00",
+    "posted_at": "2026-12-11T21:51:42+00:00",
     "tags": [
-      "Resilience"
+      "Engineering"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "React"
+    ]
+  },
+  {
+    "title": "Security & Quality Assurance Engineer",
+    "company": "Terraquantum",
+    "location": "Munich",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;The Role&lt;/h3&gt;\n&lt;p&gt;The Security &amp;amp; Quality Assurance Engineer will be a member of the core team building the Quantum Key Distribution system. The focus is on security verification of the system\u2019s classical platform and software, which must resist known attacks. The system runs a standard Linux server distribution on x86-64 hardware, with the application software written mainly in Python.&lt;/p&gt;\n&lt;p&gt;The Security &amp;amp; Quality Assurance Engineer will start with an in-depth security assessment of the system\u2019s classical platform and software: the operating system and how its image is built, the boot chain, network services, dependencies and our own code. They will then carry out ongoing security verification and quality assurance of the platform and software together with the development team. No quantum physics or QKD background is required; the team will teach them how the system works. What matters is practical experience with the security of Linux systems and software.&lt;/p&gt;\n&lt;h3&gt;The Responsibilities&lt;/h3&gt;\n&lt;p&gt;The Security &amp;amp; Quality Assurance Engineer should expect to work in the following activities.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;System security assessment&lt;/strong&gt;\n&lt;ul&gt;\n&lt;li&gt;Mapping the system (software components, running services, open ports, accounts, dependencies) and maintaining a threat model and software bill of materials (SBOM)&lt;/li&gt;\n&lt;li&gt;Reviewing the attack surface and OS hardening against established baselines (e.g. CIS Benchmarks)&lt;/li&gt;\n&lt;li&gt;Finding and prioritising known vulnerabilities in OS packages, Python dependencies and containers, and keeping them under continuous monitoring&lt;/li&gt;\n&lt;li&gt;Reviewing the boot chain (secure boot, disk encryption), the system image build and release process, and how secrets, certif",
+    "url": "https://www.arbeitnow.com/jobs/companies/terraquantum/security-quality-assurance-engineer-munich-463854",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-11T18:55:24+00:00",
+    "tags": [
+      "Product"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Softwareentwickler Embedded Systems (m/w/d)",
+    "company": "MY Humancapital GmbH",
+    "location": "Dresden",
+    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>Dresden</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Softwareentwickler Embedded Systems (m/w/d)</strong>. Es erwartet Sie ein engagiertes Team, das Ihre Ideen sch\u00e4tzt und gemeinsam an innovativen Projekten w\u00e4chst.</p><h3>Aufgaben</h3><ul><li>Als Softwareentwickler Embedded Systems (m/w/d) entwickeln und bewerten Sie Architekturen f\u00fcr komplexe, verteilte Softwaresysteme</li><li>Dabei gestalten Sie modulare Softwarebausteine und Schnittstellen, die den Aufbau skalierbarer Systeme erm\u00f6glichen</li><li>Sie entwerfen verteilte Systemknoten auf Grundlage g\u00e4ngiger Betriebssystemarchitekturen, einschlie\u00dflich Echtzeitsystemen</li><li>Die Umsetzung von Kommunikationsstandards auf verschiedenen Hardware-Architekturen liegt in Ihrer Hand</li><li>Dar\u00fcber hinaus bringen Sie Ihre Ideen in Entwicklungsprojekte ein und arbeiten mit Partnern zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein Studium in Informatik, Informationssystemtechnik oder Elektrotechnik, wie Informatiker (m/w/d), Informationssystemtechniker (m/w/d) oder Elektroingenieur (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Softwareentwickler (m/w/d) oder Embedded-Systems-Entwickler (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in g\u00e4ngigen Programmiersprachen wie Python oder C/C++ sowie in netzwerkbasierter Kommunikation mit</li><li>Kenntnisse in Linux und Echtzeitsystemen sind von Vorteil</li><li>Eine strukturierte, analytische Arbeitsweise und Freude an der Teamarbeit zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-M\u00f6glichkeit</li><li><strong>Sicherheit</strong>: Langfristige Jobm\u00f6glichkeit in einer krisensicheren Branche</li><li><strong>Weiterentwicklung</strong>: Zahlreiche Weiterbildungs- und Entwicklungsm\u00f6glichkeiten</li><li><strong>Vielseitigkeit</strong>: Freuen Sie sich aufspannende und abwechslungsreiche T\u00e4",
+    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-54530",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-11T18:00:35+00:00",
+    "tags": [
+      "Embedded Systems",
+      "Firmware Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Software Developer: Android & IoT (m/w/d)",
+    "company": "MotionMiners GmbH",
+    "location": "Dortmund",
+    "description": "<p><strong>Bock auf spannende Herausforderungen im Bereich App und IoT Development? Du willst den gesamten Entwicklungsprozess f\u00fcr Android Anwendungen sowie unserer Edge und Embedded Ger\u00e4te kennenlernen und aktiv mitgestalten? Du suchst ein junges Unternehmen, das dich in lockerer Arbeitsatmosph\u00e4re f\u00f6rdert?</strong></p><p>Dann komm zu den MotionMiners! Wir sind ein junges Start-up und Spin-Off des Fraunhofer-Instituts f\u00fcr Materialfluss und Logistik IML aus Dortmund. In einem Team von 55 Mitarbeiter:innen entwickeln wir die Motion-Mining\u00ae-Technologie zur automatischen Aufnahme und anschlie\u00dfenden Analyse von manuellen Arbeitsprozessen. Mittels Sensoren (Wearables) und KI k\u00f6nnen wir so die Ergonomie und Effizienz von Prozessen, bspw. in der Produktion, Logistik oder in Krankenh\u00e4usern, erkennen und verbessern.</p><p>Wir sind auf der Suche nach begeisterten Menschen, die unser Team bereichern und gemeinsam mit uns die Zukunft des Unternehmens formen.</p><h2>Aufgaben</h2><p>Deine Aufgaben umfassen:</p><ul><li><p>Konzeptionierung und Umsetzung von Features f\u00fcr unsere Android Apps (Kotlin)</p></li><li><p>Mitwirkung an unserer Gateway-Anwendung (Python) und Ger\u00e4te-Firmware (C)</p></li><li><p>Testing, Wartung und kontinuierliche Weiterentwicklung unserer Software</p></li><li><p>Erstellung und Pflege der Dokumentation, Unit Tests und Continous Integration</p></li><li><p>Mitgestaltung des gesamten Produktentwicklungsprozesses von der Idee bis zum Rollout</p></li><li><p>Technischer Support im Falle von komplexen Fragestellungen und Fehlerbildern</p></li><li><p>Zusammenarbeit mit dem Produkt Management und angrenzenden Teams beim Einsatz und der Weiterentwicklung unserer Produkte</p></li></ul><h2>Qualifikation</h2><ul><li><p>Abgeschlossenes Studium oder eine vergleichbare Qualifikation im Bereich Informatik, Mathematik, Data Science oder vergleichbares Studium</p></li><li><p>Erfahrung im Bereich Softwareentwicklung sowie Programmierkenntnisse in Kotlin mit Fokus auf Android und J",
+    "url": "https://www.arbeitnow.com/jobs/companies/motionminers-gmbh/software-developer-android-iot-dortmund-115677",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-11T16:01:00+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "STAGE -  Data Engineer / IA F/H- Janvier 2027",
+    "company": "FLEURY MICHON",
+    "location": "Pouzauges, Pays de la Loire, France",
+    "description": "<h3><strong>\ud83d\udca1 Envie de passer de l\u2019exp\u00e9rimentation \u00e0 des projets Data &amp; IA concrets ?</strong></h3><p style=\"min-height: 1.7em;\"></p><p class=\"isSelectedEnd\">Chez Fleury Michon, nous recherchons un <strong>stagiaire Data Engineer </strong>pour participer \u00e0 des projets concrets m\u00ealant <strong>Data Engineering, d\u00e9veloppement Python et Intelligence Artificielle g\u00e9n\u00e9rative</strong>.</p><p class=\"isSelectedEnd\" style=\"min-height: 1.7em;\"></p><p class=\"isSelectedEnd\">L\u2019objectif ? Construire des solutions permettant de <strong>collecter, transformer, fiabiliser et exploiter les donn\u00e9es</strong>, tout en exp\u00e9rimentant les possibilit\u00e9s offertes par les LLM et les nouveaux outils d\u2019IA pour automatiser et acc\u00e9l\u00e9rer les traitements.</p><p class=\"isSelectedEnd\" style=\"min-height: 1.7em;\"></p><p class=\"isSelectedEnd\">Vous travaillerez sur des probl\u00e9matiques concr\u00e8tes, avec un <strong>impact r\u00e9el</strong>, depuis l\u2019int\u00e9gration des sources de donn\u00e9es jusqu\u2019\u00e0 la production de r\u00e9sultats directement exploitables par les \u00e9quipes m\u00e9tier.</p><p class=\"isSelectedEnd\" style=\"min-height: 1.7em;\"></p><p class=\"isSelectedEnd\">\ud83d\udd0e Le stage comporte \u00e9galement une forte dimension <strong>exp\u00e9rimentation et innovation</strong> : vous serez amen\u00e9(e) \u00e0 tester de nouveaux outils et approches autour de l\u2019IA g\u00e9n\u00e9rative et \u00e0 \u00e9valuer leur pertinence pour nos usages Data.</p><p class=\"isSelectedEnd\" style=\"min-height: 1.7em;\"></p><p class=\"isSelectedEnd\">Vous travaillerez en \u00e9troite collaboration avec le <strong>responsable Data</strong>, qui vous apportera la connaissance m\u00e9tier et fonctionnelle. De votre c\u00f4t\u00e9, vous serez pleinement impliqu\u00e9(e) dans la <strong>conception et la r\u00e9alisation technique des solutions</strong>.</p><p style=\"min-height: 1.7em;\"></p><h3>\ud83d\udee0\ufe0f Vos missions</h3><p class=\"isSelectedEnd\">Vous pourrez notamment intervenir sur :</p><p class=\"isSelectedEnd\"><strong>\ud83d\udcca Data Engineering</strong></p><ul><li><p>Identifier et int\u00e9grer diff\u00e9rentes sources de donn\u00e9es : fichiers Excel/CSV, API,",
+    "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-data-engineer-ia-f-h-janvier-2027-pouzauges-8919",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-11T21:51:40+00:00",
+    "tags": [
+      "Informatique - Syst\u00e8me d'information"
     ],
     "match_score": 2,
     "matched_skills": [
