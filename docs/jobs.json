@@ -1,41 +1,5 @@
 [
   {
-    "title": "GenAI Engineer",
-    "company": "dataiku",
-    "location": "London",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku connects the full enterprise AI stack - empowering organizations to run AI across multi-vendor environments with centralized governance.&lt;br&gt;&lt;br&gt;The world\u2019s leading companies rely on Dataiku to operationalize AI and run it as a true business performance engine delivering measurable value. For more, visit the Dataiku &lt;a href=&quot;https://blog.dataiku.com/?_gl=1*17edvf4*_ga*MjA1Mjk5NzY4OC4xNjY3MjMyMDUz*_ga_B3YXRYMY48*MTY2OTA1MDY5NS4xMi4xLjE2NjkwNTA2OTguNTcuMC4w&quot; target=&quot;_blank&quot;&gt;blog&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/company/dataiku/&quot; target=&quot;_blank&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/dataiku&quot; target=&quot;_blank&quot;&gt;X&lt;/a&gt;, and &lt;a href=&quot;https://www.youtube.com/dataiku&quot; target=&quot;_blank&quot;&gt;YouTube&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a Generative AI Engineer on the ED&amp;amp;A team, you will design, develop, and deploy enterprise AI applications for internal stakeholders \u2014 primarily using Dataiku\u2019s platform and associated tooling. You\u2019ll work with large language models (LLMs) from third-party providers (OpenAI, Anthropic, AWS Bedrock, Azure, etc.), build full-stack web applications, and create specialized \u201cAgents\u201d (and corresponding \u201cAgent Tools\u201d) capable of executing complex tasks. Success in this role requires strong programming abilities (Python, SQL, HTML",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/genai-engineer-london-335789",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-12T18:55:21+00:00",
-    "tags": [
-      "Enterprise Data & Analytics"
-    ],
-    "match_score": 5,
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
-    "title": "GenAI Engineer",
-    "company": "dataiku",
-    "location": "Paris",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku connects the full enterprise AI stack - empowering organizations to run AI across multi-vendor environments with centralized governance.&lt;br&gt;&lt;br&gt;The world\u2019s leading companies rely on Dataiku to operationalize AI and run it as a true business performance engine delivering measurable value. For more, visit the Dataiku &lt;a href=&quot;https://blog.dataiku.com/?_gl=1*17edvf4*_ga*MjA1Mjk5NzY4OC4xNjY3MjMyMDUz*_ga_B3YXRYMY48*MTY2OTA1MDY5NS4xMi4xLjE2NjkwNTA2OTguNTcuMC4w&quot; target=&quot;_blank&quot;&gt;blog&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/company/dataiku/&quot; target=&quot;_blank&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/dataiku&quot; target=&quot;_blank&quot;&gt;X&lt;/a&gt;, and &lt;a href=&quot;https://www.youtube.com/dataiku&quot; target=&quot;_blank&quot;&gt;YouTube&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a Generative AI Engineer on the ED&amp;amp;A team, you will design, develop, and deploy enterprise AI applications for internal stakeholders \u2014 primarily using Dataiku\u2019s platform and associated tooling. You\u2019ll work with large language models (LLMs) from third-party providers (OpenAI, Anthropic, AWS Bedrock, Azure, etc.), build full-stack web applications, and create specialized \u201cAgents\u201d (and corresponding \u201cAgent Tools\u201d) capable of executing complex tasks. Success in this role requires strong programming abilities (Python, SQL, HTML",
-    "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/genai-engineer-paris-359761",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-12T18:55:21+00:00",
-    "tags": [
-      "Enterprise Data & Analytics"
-    ],
-    "match_score": 5,
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
     "title": "Spezialist Marktrisiko & Valuation",
     "company": "coni+partner AG",
     "location": "Z\u00fcrich",
@@ -76,51 +40,19 @@
     ]
   },
   {
-    "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
-    "company": "mozilla",
-    "location": "Remote",
-    "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will help reduce Firefox\u2019s WebCompat bug backlog by finishing or verifying the diagnosis of the long tail of site-breakage bugs, and by writing interventions or simple fixes (often with AI assistance). You turn a large queue of reported breakages into diagnosed, actionable, or fixed bugs.&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Finish diagnosing, or verify the diagnosis of, long-tail WebCompat bugs.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write WebCompat interventions where appropriate.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write simple fixes (AI-assisted) and land them.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Reproduce and triage incoming site-breakage reports.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Required qualifications&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Solid web development (HTML, CSS, JavaScript) and comfort debugging real-world site breakage.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Fluent with browser devtools and cross-browser diagnosis.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Comfortable using AI tooling to speed up diagnosis and fixes.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Preferred&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Gecko knowl",
-    "url": "https://www.arbeitnow.com/jobs/companies/mozilla/contract-staff-software-engineer-bug-burndown-firefox-308134",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-12T18:55:22+00:00",
+    "title": "Temporary Power BI Specialist",
+    "company": "LSA HR",
+    "location": "US Only",
+    "description": "<div>\n<p><span>The Temp - Power BI Specialist is a part-time temporary independent contractor role that provides project-based support for the development and enhancement of business intelligence reporting solutions, with a primary focus on Microsoft Power BI and Fabric.</span></p>\n<p><span>This role is responsible for building interactive dashboards, developing reports, preparing and transforming data, and supporting data visualization initiatives that enable informed business decisions.</span></p>\n<p><span>The ideal candidate has hands-on experience with Power BI and Microsoft Fabric, foundational SQL and data modeling skills, and the ability to translate business requirements into accurate, intuitive, and visually effective reporting solutions.</span></p>\n<p><span>Work will be assigned based on specific project needs, with defined deliverables, timelines, and expectations. </span></p>\n</div><h4>Responsibilities</h4><ul><li>Design, develop, and enhance interactive Power BI dashboards and reports based on defined business requirements.</li>\n<li>Use Power Query and SQL to clean, transform, and prepare data for reporting.<br />Extract, clean, and transform data from various sources, including Microsoft Fabric, to support reporting requirements.</li>\n<li>Optimize existing dashboards for accuracy, usability, and performance. Troubleshoot reporting issues and implement necessary corrections.</li>\n<li>Develop dashboards and reporting solutions according to agreed project specifications and timelines.</li>\n<li>The contractor is expected to manage assigned work independently while maintaining communication with designated project stakeholders.</li>\n<li>Additional assignments may be offered based on business needs and mutual agreement.</li>\n<li>Performs other duties as assigned.\u00c2\u00a0</li></ul><br/><br/>Please mention the word **AMICABLE** and tag RMy40Mi4xNTcuMTk1 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTk1). This is a beta feature to avoid spam ",
+    "url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-12T00:40:13+00:00",
     "tags": [
-      "Firefox"
+      "other"
     ],
-    "match_score": 3,
+    "match_score": 2,
     "matched_skills": [
-      "JavaScript"
-    ]
-  },
-  {
-    "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
-    "company": "mozilla",
-    "location": "Remote",
-    "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will help reduce Firefox\u2019s WebCompat bug backlog by finishing or verifying the diagnosis of the long tail of site-breakage bugs, and by writing interventions or simple fixes (often with AI assistance). You turn a large queue of reported breakages into diagnosed, actionable, or fixed bugs.&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Finish diagnosing, or verify the diagnosis of, long-tail WebCompat bugs.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write WebCompat interventions where appropriate.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write simple fixes (AI-assisted) and land them.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Reproduce and triage incoming site-breakage reports.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Required qualifications&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Solid web development (HTML, CSS, JavaScript) and comfort debugging real-world site breakage.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Fluent with browser devtools and cross-browser diagnosis.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Comfortable using AI tooling to speed up diagnosis and fixes.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Preferred&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Gecko knowl",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/contract-staff-software-engineer-bug-burndown-firefox-423912",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-12T18:55:22+00:00",
-    "tags": [
-      "Firefox"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "JavaScript"
-    ]
-  },
-  {
-    "title": "Software Engineer II \u2013 Platform Observability & Analytics",
-    "company": "Referralsuseonly",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What is the role&lt;/h2&gt;\n&lt;p&gt;Platform Infrastructure provides the infrastructure, tooling, processes, and services that more than a thousand Elastic engineers depend on. We are about 110 people across ten teams in three groups: Core Infrastructure, Reliability Engineering, and Engineering Productivity &amp;amp; Developer Experience. We run the multi-cloud platform underneath Elastic Cloud Hosted and Serverless, the shared Kubernetes platform other Elastic teams build on, the observability estate that shows Cloud engineers what production is doing, and the release path the whole Elastic Stack ships through.&lt;/p&gt;\n&lt;p&gt;As a software engineer here you build distributed systems: the services, controllers, APIs and tooling that run inside the platform. You write Go and Python, you design the APIs and data models that other teams build against, and you carry the on-call rotation for the services you write.&lt;/p&gt;\n&lt;p&gt;Elastic is putting its growth into Serverless, and most of what we build sits underneath it. Current work includes packing hundreds of customer projects onto shared clusters, PrivateLink and static IPs, new regions, a single identity layer across the stack, and new government regions. We are also building the engineering tooling the r",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/software-engineer-ii-platform-observability-analytics-495567",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-12T12:55:29+00:00",
-    "tags": [
-      "Platform - SRE"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "Python"
+      "SQL"
     ]
   },
   {
@@ -170,15 +102,47 @@
     ]
   },
   {
-    "title": "Associate GenAI Engineer",
-    "company": "dataiku",
-    "location": "London",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises require. Sitting above data platforms, cloud infrastructure, and AI services, Dataiku connects the full enterprise AI stack - empowering organizations to run AI across multi-vendor environments with centralized governance.&lt;br&gt;&lt;br&gt;The world\u2019s leading companies rely on Dataiku to operationalize AI and run it as a true business performance engine delivering measurable value. For more, visit the Dataiku &lt;a href=&quot;https://blog.dataiku.com/?_gl=1*17edvf4*_ga*MjA1Mjk5NzY4OC4xNjY3MjMyMDUz*_ga_B3YXRYMY48*MTY2OTA1MDY5NS4xMi4xLjE2NjkwNTA2OTguNTcuMC4w&quot; target=&quot;_blank&quot;&gt;blog&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/company/dataiku/&quot; target=&quot;_blank&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/dataiku&quot; target=&quot;_blank&quot;&gt;X&lt;/a&gt;, and &lt;a href=&quot;https://www.youtube.com/dataiku&quot; target=&quot;_blank&quot;&gt;YouTube&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As an Associate AI Engineer, you\u2019ll contribute to the development of GenAI applications and AI Agents (alongside their Tools)&amp;nbsp; deploy enterprise AI applications for internal stakeholders. You\u2019ll gain experience working on Dataiku\u2019s platform, writing Python scripts, and building front-end web interfaces. This role offers a hands-on environment to learn about modern LLMs, agent-based solutions, and full-stack AI development.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/h3&gt;\n&lt;ol&gt;\n&lt;li&gt;&",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/associate-genai-engineer-london-42337",
+    "title": "Full Stack Engineer (m/w/d)",
+    "company": "SECAIR GmbH",
+    "location": "Berlin",
+    "description": "<p><strong>\u00dcber SECAIR GmbH</strong><br>SECAIR sch\u00fctzt Industriefl\u00e4chen und kritische Infrastruktur mit Drohnen: Wir erkennen fremde Drohnen und \u00fcberwachen Gel\u00e4nde mit autonomen Drohnen-Docks. Unsere Plattform verbindet Sensorik, Edge-Hardware und Cloud. Wir sind ein kleines Team in Berlin. Du arbeitest direkt mit der Gesch\u00e4ftsf\u00fchrung und siehst jeden Tag, was deine Arbeit beim Kunden bewirkt.</p><p><strong>Deine Aufgaben</strong></p><ul><li><p>Du entwickelst unsere Plattform weiter, mit TypeScript, NestJS, React und MQTT auf AWS</p></li><li><p>Du trainierst unsere Computer-Vision-Modelle mit echten Einsatzdaten und bringst sie auf NVIDIA Jetson (C++)</p></li><li><p>Du richtest unsere Systeme ein: SIM-Karten, Mobilfunk-Router, Jetson, Detektionssensoren, DJI Dock</p></li><li><p>Du bist technischer Ansprechpartner unserer Kunden, auch vor Ort</p></li><li><p>Du stellst Produkt und Software bei Kunden und Interessenten vor</p></li><li><p>Du steuerst die Produktion unserer Ger\u00e4te: Material, Zusammenbau, Qualit\u00e4t, Auslieferung</p></li></ul><p><strong>Dein Profil</strong></p><ul><li><p>Du hast mehrere Jahre Erfahrung als Full Stack Engineer mit TypeScript, Node.js/NestJS und React</p></li><li><p>Du hast Erfahrung mit C++, Embedded- oder Edge-Systemen</p></li><li><p>Du bewegst dich sicher in Linux, Netzwerken und AWS</p></li><li><p>Erfahrung mit Computer Vision (z. B. YOLO, PyTorch) ist ein gro\u00dfes Plus</p></li><li><p>Du hast Freude an Hardware und Kundenkontakt: Du schraubst gern und erkl\u00e4rst Technik verst\u00e4ndlich</p></li><li><p>Du sprichst sehr gut Deutsch oder Englisch</p></li><li><p>Du arbeitest vor Ort in unserem B\u00fcro in Berlin. Homeoffice ist in dieser Rolle nicht m\u00f6glich</p></li></ul><p><strong>Vorteile</strong></p><ul><li><p>80.000 bis 100.000 \u20ac im Jahr, je nach Erfahrung</p></li><li><p>Echte Verantwortung ab dem ersten Tag, kurze Wege, keine Konzernstrukturen</p></li><li><p>Ein Produkt, das kritische Infrastruktur sch\u00fctzt</p></li></ul><p><strong>Deine ersten Monate<",
+    "url": "https://www.arbeitnow.com/jobs/companies/secair-gmbh/full-stack-engineer-berlin-322910",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-12T18:55:21+00:00",
+    "posted_at": "2026-12-13T19:30:42+00:00",
     "tags": [
-      "Enterprise Data & Analytics"
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "React"
+    ]
+  },
+  {
+    "title": "Working Student, Propulsion (f/m/d)",
+    "company": "isaraerospace",
+    "location": "Parsdorf, Bavaria",
+    "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Mission Brief&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559740&amp;quot;:360}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span class=&quot;TextRun SCXW54233802 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW54233802 BCX0&quot;&gt;You will join the Combustion Equipment team to develop and implement automated propulsion test evaluation workflows using &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW54233802 BCX0&quot;&gt;an &lt;/span&gt;&lt;span class=&quot;NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW54233802 BCX0&quot;&gt;in house&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW54233802 BCX0&quot;&gt; software&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW54233802 BCX0&quot;&gt;, replacing existing Python-based evaluation scripts. You will collaborate with propulsion engineers and software developers to expand evaluation capabilities and integrate the required data processing methods. Your work will contribute to standardized, efficient, and reliable test data analysis, reporting, and documentation.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP Selected SCXW54233802 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559740&amp;quot;:360}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559740&amp;quot;:360}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Your Role in Our Space Mission:&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6",
+    "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-propulsion-parsdorf-bavaria-321961",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-12T21:55:14+00:00",
+    "tags": [
+      "Template"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Cuspai",
+    "location": "London, UK",
+    "description": "<h2>About CuspAI </h2><p style=\"min-height:1.5em\">CuspAI is the frontier AI company on a mission to solve the breakthrough materials needed to power human progress. While nature took billions of years to perfect molecules, we are harnessing AI to unlock trillion-dollar materials breakthroughs in months, not millennia. Our founding team is the most cited in the world, comprised of world-class researchers in AI, chemistry and engineering.<br /><br />We are working on some of the hardest and most important challenges including energy, clean water, the future of compute, and carbon capture, and this is just the start of what our 'search engine' for next-generation materials will unlock.<br /><br />We invite you to be part of a diverse, innovative team at the intersection of AI and materials science, working to create impactful partnerships that drive innovation, scalability, and industry collaboration. This work matters. Your work matters.<br /><br /><strong>We\u2019re on the cusp of the on-demand materials era. Join us.</strong></p><p style=\"min-height:1.5em\"></p><h2>The Role</h2><p style=\"min-height:1.5em\">As we grow, we are seeking a Platform Engineer with strong Python coding, DevOps and cloud platform expertise to build and maintain the infrastructure that powers our ML research teams. You will be the architect of the systems that enable our researchers to train and deploy models at scale.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><h2>Your Impact</h2><p style=\"min-height:1.5em\">In this role, you will build and maintain the ML infrastructure platform that empowers our AI researchers and materials scientists to conduct cutting-edge experiments.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">You will help to build and maintain the entire ML operations stack - from cloud architecture to deployment pipelines - ensuring our research teams can focus on science while you handle the systems.</p>",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/platform-engineer-london-252091",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-13T12:40:14+00:00",
+    "tags": [
+      "Platform & Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
