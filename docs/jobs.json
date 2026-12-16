@@ -1,23 +1,5 @@
 [
   {
-    "title": "Founding Engineer",
-    "company": "True Talent Solutions Partners",
-    "location": "England",
-    "description": "<h3>About the Role</h3><p style=\"min-height:1.5em\">Join an early-stage AI company building software for commercial insurance. As a founding engineer, you will combine full-stack product development with hands-on client work, helping deploy AI agents and turn field learnings into the core platform.</p><h3>What You'll Do</h3><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Work directly with insurance brokerage clients to understand their workflows and gather product feedback.</p></li><li><p style=\"min-height:1.5em\">Own client deployments end to end, building AI agents, data models, and user interfaces.</p></li><li><p style=\"min-height:1.5em\">Help expand client engagements by shaping product roadmaps and identifying additional needs.</p></li><li><p style=\"min-height:1.5em\">Move between client deployment work and core platform engineering.</p></li><li><p style=\"min-height:1.5em\">Improve deployment efficiency by developing reusable agent capabilities, including agents built over MCP.</p></li></ul><h3>What We're Looking For</h3><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">At least 2 years of full-stack engineering experience, ideally at an early-stage or high-growth startup.</p></li><li><p style=\"min-height:1.5em\">Experience taking products from early concept through user feedback and iteration, with direct client involvement.</p></li><li><p style=\"min-height:1.5em\">Background in client-facing AI, machine learning, backend, or forward-deployed engineering.</p></li><li><p style=\"min-height:1.5em\">Proficiency with Python, AWS, SQL, and React.</p></li><li><p style=\"min-height:1.5em\">Strong engineering fundamentals and a track record of taking ownership in high-autonomy environments.</p></li><li><p style=\"min-height:1.5em\">Interest in working directly with clients while also contributing to platform engineering.</p></li></ul><h3>Compensation &amp; Benefits</h3><p style=\"min-height:1.5em\">Base salary: \u00a3100,000 to \u00a3150,000 annually. Visa sponsorship",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-164694",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-14T21:40:11+00:00",
-    "tags": [
-      "Client Roles"
-    ],
-    "match_score": 6,
-    "matched_skills": [
-      "Python",
-      "React",
-      "SQL"
-    ]
-  },
-  {
     "title": "AI Software Engineer",
     "company": "Ensono",
     "location": "Europe",
@@ -35,94 +17,105 @@
     ]
   },
   {
-    "title": "Data Scientist Engineering (m/w/d)",
-    "company": "Actana Consulting Services GmbH",
-    "location": "Munich",
-    "description": "<h2>\u00dcber Actana Consulting Services GmbH</h2><p>Actana Consulting Services GmbH ist ein etabliertes Beratungsunternehmen mit Sitz in M\u00fcnchen, das ma\u00dfgeschneiderte L\u00f6sungen im Bereich Business Consulting und Services anbietet.</p><h2>Ihre Aufgaben</h2><p>\u2022Analyse und Aufbereitung gro\u00dfer Datenmengen aus unterschiedlichen Datenquellen</p><p>\u2022Entwicklung und Optimierung datenbasierter Modelle und Machine-Learning-L\u00f6sungen</p><p>\u2022Unterst\u00fctzung von D&A- und AI-Use-Cases durch datengetriebene Analysen, Modellierung und Entscheidungsgrundlagen</p><p>\u2022Ableitung von Erkenntnissen zur Verbesserung von Gesch\u00e4ftsprozessen, Qualit\u00e4t und Skalierbarkeit</p><p>\u2022Zusammenarbeit mit Engineering-, IT- und Business-Teams zur Entwicklung und Integration datengetriebener L\u00f6sungen</p><p>\u2022Unterst\u00fctzung bei der Entwicklung, Validierung und Skalierung von Data-, Analytics- und AI-Produkten</p><h2>Ihr Profil</h2><p>\u2022Abgeschlossenes Studium in Data Science, Informatik, Mathematik, Ingenieurwesen oder vergleichbar</p><p>\u2022Mindestens 3 Jahre Berufserfahrung in Datenanalysen, Machine Learning oder statistischer Modellierung</p><p>\u2022Sehr gute Kenntnisse in Python, SQL sowie g\u00e4ngigen Data-Science-Frameworks</p><p>\u2022Erfahrung im Umgang mit gro\u00dfen und heterogenen Datenmengen</p><p>\u2022Kenntnisse in Cloud-/Data-Plattformen, idealerweise AWS</p><p>\u2022Praktische Erfahrung mit Git zur Versionsverwaltung sowie mit GitHub oder GitLab f\u00fcr die Zusammenarbeit in Entwicklungsprojekten</p><p>\u2022Verst\u00e4ndnis f\u00fcr datengetriebene Gesch\u00e4ftsmodelle und Skalierungslogiken</p><p>\u2022Erfahrung in der Entwicklung und Operationalisierung von Data-, Analytics- oder AI-L\u00f6sungen</p><p>\u2022Idealerweise Kenntnisse im Bereich Generative AI, Large Language Models und AI Agents</p><p><strong>Pers\u00f6nliche Kompetenzen</strong></p><p>\u2022Analytisches Denkverm\u00f6gen und strukturierte Arbeitsweise</p><p>\u2022F\u00e4higkeit, komplexe Sachverhalte verst\u00e4ndlich aufzubereiten</p><p>\u2022Hohe Eigeninitiative und Verantwortungsbewusstsein</p><p>\u2022Teamf\u00e4higkeit in interdisziplin",
-    "url": "https://www.arbeitnow.com/jobs/companies/actana-consulting-services-gmbh/data-scientist-engineering-munich-394531",
+    "title": "AI Specialist (m/w/d) \u2013 KI-Agenten & Automatisierung",
+    "company": "The Good Caf GmbH",
+    "location": "Erfurt",
+    "description": "<p>NO COFFEE macht entkoffeinierten Kaffee, der schmeckt: ausschlie\u00dflich mit Wasser entkoffeiniert, ausschlie\u00dflich Bio-Arabica. Seit 2020 wachsen wir von Erfurt aus, ohne Investoren, mit einem kleinen Team und kurzen Wegen. Unser Kaffee geht an Endkunden \u00fcber unseren eigenen Shop, \u00fcber Amazon, in den Handel und an Bio-Gro\u00dfh\u00e4ndler. Und wir setzen KI nicht als Buzzword ein, sondern als t\u00e4glichen Hebel.</p>\n<p>F\u00fcr unser wachsendes AI-Team suchen wir dich: jemanden, der aus Ideen laufende Systeme baut.</p>\n\n<h2>Deine Aufgaben</h2>\n<ul>\n<li>Du baust KI-Agenten und Automatisierungen, die dem Team sp\u00fcrbar Arbeit abnehmen, zum Beispiel im Kundenservice, bei Retouren und Bestellabwicklung, im Marketing und im Reporting.</li>\n<li>Du entwickelst Workflows mit n8n und Claude und bindest \u00fcber APIs und MCP unsere Systeme an: Shop, Lager und Logistik, CRM, Support und Werbekan\u00e4le.</li>\n<li>Du \u00fcbersetzt Prozesse aus den Fachbereichen in stabile, dokumentierte L\u00f6sungen, von der Idee \u00fcber den Prototyp bis zum Betrieb.</li>\n<li>Du entwickelst Skills, Prompts und Wissensbasen, die Kolleginnen und Kollegen t\u00e4glich nutzen.</li>\n<li>Du beh\u00e4ltst Qualit\u00e4t, Fehler und Kosten deiner Automationen im Blick und verbesserst sie laufend.</li>\n<li>Du zeigst dem Team, wie man KI sinnvoll einsetzt, zum Beispiel in unserer w\u00f6chentlichen AI-Session.</li>\n</ul>\n\n<h2>Das bringst du mit</h2>\n<ul>\n<li>Praktische Erfahrung mit LLMs wie Claude, ChatGPT oder Gemini, mit Prompt Engineering und dem Aufbau von KI-Workflows oder Agenten.</li>\n<li>Sicheren Umgang mit n8n, Make oder Zapier sowie mit REST-APIs, JSON und Webhooks.</li>\n<li>Grundkenntnisse in Python oder JavaScript und Lust, mit KI-Coding-Tools wie Claude Code zu arbeiten.</li>\n<li>Eine strukturierte, eigenverantwortliche Arbeitsweise und den Anspruch, L\u00f6sungen so zu dokumentieren, dass andere sie verstehen.</li>\n<li>Gute Deutsch- und Englischkenntnisse.</li>\n</ul>\n\n<h3>Von Vorteil</h3>\n<ul>\n<li>Erfahrung im E-Commerce oder D2C, zum Beispiel mit WooCo",
+    "url": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-14T16:00:51+00:00",
+    "posted_at": "2026-12-15T22:30:31+00:00",
     "tags": [
       "Data Scientist"
     ],
     "match_score": 4,
     "matched_skills": [
       "Python",
-      "SQL"
+      "JavaScript"
     ]
   },
   {
-    "title": "Data Engineer (m/w/d)",
-    "company": "HyPlus Technology GmbH",
-    "location": "Ratingen, Nordrhein-Westfalen, Germany",
-    "description": "<p style=\"text-align:start;\"><strong>\u00dcber uns:</strong></p><p>HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA. Wir begleiten Unternehmen von der Anforderungsanalyse \u00fcber Architektur, Softwareentwicklung und Implementierung bis hin zum Betrieb. Mit rund 800 Kolleg:innen in Deutschland, Polen, Litauen, Rum\u00e4nien und Indien verbinden wir technologische Exzellenz mit Branchenkompetenz in Automotive, Handel, Banken &amp; Versicherungen sowie dem \u00f6ffentlichen Sektor.</p><p style=\"min-height: 1.7em;\"></p><p>Wir begr\u00fc\u00dfen Bewerberinnen und Bewerber, die sich bereits mit modernen KI-gest\u00fctzten Entwicklungstools und generativer KI besch\u00e4ftigen oder Interesse daran haben, diese sinnvoll in ihren Arbeitsalltag zu integrieren. Den reflektierten Einsatz von KI sehen wir als wertvolle Erg\u00e4nzung zu technischem Know-how und eigenst\u00e4ndigem Denken.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\">Als Data Engineer bringst du Datenl\u00f6sungen eigenverantwortlich zum Laufen: Du entwickelst Pipelines und Datenmodelle innerhalb etablierter Plattformarchitekturen, betreust sie im Betrieb und verbesserst sie kontinuierlich. Architekturfragen entscheidest du nicht allein, du bringst dich aber mit eigenen Vorschl\u00e4gen aktiv ein und \u00fcbernimmst Schritt f\u00fcr Schritt Verantwortung f\u00fcr eigene Themenbereiche wie Datenqualit\u00e4t, Orchestrierung oder DataOps.</p><p style=\"text-align:start;min-height: 1.7em;\"></p><ul><li><p style=\"text-align:start;\">Entwicklung, Test und Betrieb von ETL-/ELT-Pipelines f\u00fcr Batch- und Streaming-Verarbeitung, z. B. mit Python, SQL, Spark, dbt oder Airflow</p></li><li><p style=\"text-align:start;\">Umsetzung und Weiterentwicklung von Datenmodellen in bestehenden Lakehouse- und Data-Warehouse-Architekturen, z. B. auf Basis von Star-Schema, Normalformen oder Data Vault</p></li><li><p style=\"text-align:start;\">Anbindung un",
-    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/data-engineer-ratingen-276326",
+    "title": "AI Systems & Automation Engineer",
+    "company": "Jobgether",
+    "location": "Germany",
+    "description": "<div>\n<p data-pm-slice=\"1 1 []\"><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems &amp; Automation Engineer based in Germany.</strong></p>\n<p>Join a mission-driven organization that is investing in AI-powered technology to improve operational efficiency and organizational capacity. In this role, you will design and implement intelligent agents, automated workflows, and technical integrations across finance, operations, contracting, and administrative functions. You will transform defined business needs into reliable, practical systems that reduce repetitive work and improve data quality. Working alongside AI specialists, engineers, and data teams, you will help ensure that automation solutions are secure, scalable, and maintainable. This is an opportunity to contribute directly to meaningful AI initiatives while building systems that support more efficient and consistent internal operations.</p>\n</div><br><strong>Accountabilities:</strong><br><div>\n<p data-pm-slice=\"1 3 []\">As an AI Systems &amp; Automation Engineer, you will develop and maintain AI-enabled workflows that streamline internal processes and connect different tools and data sources. Your responsibilities will include:</p>\n\n<li>\n<p>Building AI-powered workflows for finance, contracts, operations, and administrative processes.</p>\n</li>\n<li>\n<p>Developing AI agents to support invoice reviews, contract-data extraction, contract-versus-invoice validation, expense management, and exception identification.</p>\n</li>\n<li>\n<p>Creating systems to clean, organize, standardize, deduplicate, and enrich operational databases.</p>\n</li>\n<li>\n<p>Integrating AI tools with internal platforms through APIs, webhooks, scripts, databases, and approved automation solutions.</p>\n</li>\n<li>\n<p>Developing practical automations using Python, JavaScript/TypeScript, n8n, Make, Zapier, or comparable technologies.</p>\n</li>\n<li>\n<p>I",
+    "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-systems-automation-engineer-germany-309152",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-14T15:51:32+00:00",
+    "posted_at": "2026-12-15T15:07:24+00:00",
     "tags": [
-      "HyPlus Solutions"
+      "IT"
     ],
     "match_score": 4,
     "matched_skills": [
       "Python",
-      "SQL"
+      "JavaScript"
     ]
   },
   {
-    "title": "Partnerships Manager",
-    "company": "Deblock",
-    "location": "Remote",
-    "description": "<p>Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically better way to save, spend and invest across euros and digital assets.</p><p>We\u00e2\u0080\u0099re building a fully integrated on-chain bank: a current account and card, a self-custodial wallet in the same app, stablecoin rails, investment products, and our own compliance and risk infrastructure. We\u00e2\u0080\u0099re authorised as an EMI by the ACPR and were the first French fintech licensed under MiCA by the AMF. Since launching in France in 2024, we\u00e2\u0080\u0099ve expanded across the EEA and we\u00e2\u0080\u0099re just getting started.</p><p></p>\u00f0\u009f\u0091\u00a8\u00e2\u0080\u008d\u00f0\u009f\u0092\u00bb What you\u00e2\u0080\u0099ll be working on<ul><li>Build and run a B2B2C partner pipeline: source brands, negotiate performance-based deals, launch co-marketing campaigns, and decide renewals on retention and revenue per user.</li><li>Grow and activate our affiliate and ambassador programmes. Recruit, reactivate and reward the people who bring in users who activate and stay.</li><li>Build an influencer programme across France and Italy, from large names to niche creators, with clear cost and quality targets for every partnership.</li><li>Run our UGC engine: brief and manage creators, scale output, and work with Performance to find the winning ads and keep them running.</li><li>Track onboards, activations, CPA, retention and revenue per user by channel, partner and creator. Know which euro is working and which isn\u00e2\u0080\u0099t.</li><li>Own your weekly channel numbers, flag what\u00e2\u0080\u0099s off before anyone asks, and recommend where the next euro should go.</li></ul><p></p>Requirements<p>\u00f0\u009f\u0091\u0080 What we are looking for</p><ul><li>You live in the data. SQL, agentic workflows and spreadsheets are second nature, and you can spot real signal from the noise.</li><li>You\u00e2\u0080\u0099ll do the unglamorous work yourself, from building the partner list to negotiating the deal to cleaning the data.</li><li>You thi",
-    "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-09T00:00:17+00:00",
-    "tags": [
-      "exec",
-      "finance",
-      "ruby",
-      "ads",
-      "mobile",
-      "marketing",
-      "golang"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "Working Student (m/f/d) Robot Software Integration & Testing",
-    "company": "Agilerobotsse",
-    "location": "Munich, Bavaria",
-    "description": "&lt;p&gt;&lt;strong&gt;The AI Teams at Agile Robots&lt;/strong&gt; are looking for a &lt;strong&gt;Working Student (m/f/d) Robot Software Integration &amp;amp; Testing&lt;/strong&gt;. Join our team, where you will help build and test the modular software that lets humanoid robots carry out multi-step tasks in industrial manufacturing. We are seeking a hands-on student who has written software that ran on a real robot.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Component Integration:&lt;/strong&gt; Connect external software and research models to the robot software stack as ROS 2 components, working alongside the engineers who maintain it.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Robot Testing:&lt;/strong&gt; Run robot applications on hardware after changes, find where they fail, and document what caused each failure.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Software Development:&lt;/strong&gt; Implement and extend modules for perception and task logic, including task sequences built as state machines.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Test Tooling:&lt;/strong&gt; Write scripts and tests that check whether existing applications still run after a component changes.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Research Review:&lt;/strong&gt; Read current work in robot perception and manipulation, and try promising methods in simulation or on the robot.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Essential Skills&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Background:&lt;/strong&gt; Enrolment in a Master&#39;s programme in robotics, computer science, computer vision, electrical or mechanical engineering or a related field.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Programming:&lt;/strong&gt; Practical experience writing C++ and Python on Linux, using Git and CMake.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;ROS 2:&lt;/strong&gt; Practical experience with ROS 2 from projects, coursework or lab work.&lt;/li&gt;\n&lt;li&g",
-    "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/working-student-robot-software-integration-testing-munich-bavaria-268253",
+    "title": "AI Systems & Automation Engineer",
+    "company": "Jobgether",
+    "location": "Switzerland",
+    "description": "<div>\n<p data-pm-slice=\"1 1 []\"><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems &amp; Automation Engineer based in Switzerland.</strong></p>\n<p>Join a mission-driven organization that is investing in AI-powered technology to improve operational efficiency and organizational capacity. In this role, you will design and implement intelligent agents, automated workflows, and technical integrations across finance, operations, contracting, and administrative functions. You will transform defined business needs into reliable, practical systems that reduce repetitive work and improve data quality. Working alongside AI specialists, engineers, and data teams, you will help ensure that automation solutions are secure, scalable, and maintainable. This is an opportunity to contribute directly to meaningful AI initiatives while building systems that support more efficient and consistent internal operations.</p>\n</div><br><strong>Accountabilities:</strong><br><div>\n<p data-pm-slice=\"1 3 []\">As an AI Systems &amp; Automation Engineer, you will develop and maintain AI-enabled workflows that streamline internal processes and connect different tools and data sources. Your responsibilities will include:</p>\n\n<li>\n<p>Building AI-powered workflows for finance, contracts, operations, and administrative processes.</p>\n</li>\n<li>\n<p>Developing AI agents to support invoice reviews, contract-data extraction, contract-versus-invoice validation, expense management, and exception identification.</p>\n</li>\n<li>\n<p>Creating systems to clean, organize, standardize, deduplicate, and enrich operational databases.</p>\n</li>\n<li>\n<p>Integrating AI tools with internal platforms through APIs, webhooks, scripts, databases, and approved automation solutions.</p>\n</li>\n<li>\n<p>Developing practical automations using Python, JavaScript/TypeScript, n8n, Make, Zapier, or comparable technologies.</p>\n</li>\n<li>\n",
+    "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-14T15:55:23+00:00",
+    "posted_at": "2026-12-15T15:07:24+00:00",
     "tags": [
-      "AI Platform"
+      "IT"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "JavaScript"
+    ]
+  },
+  {
+    "title": "AI Systems & Automation Engineer",
+    "company": "Jobgether",
+    "location": "Netherlands",
+    "description": "<div>\n<p data-pm-slice=\"1 1 []\"><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Systems &amp; Automation Engineer based in Netherlands.</strong></p>\n<p>Join a mission-driven organization that is investing in AI-powered technology to improve operational efficiency and organizational capacity. In this role, you will design and implement intelligent agents, automated workflows, and technical integrations across finance, operations, contracting, and administrative functions. You will transform defined business needs into reliable, practical systems that reduce repetitive work and improve data quality. Working alongside AI specialists, engineers, and data teams, you will help ensure that automation solutions are secure, scalable, and maintainable. This is an opportunity to contribute directly to meaningful AI initiatives while building systems that support more efficient and consistent internal operations.</p>\n</div><br><strong>Accountabilities:</strong><br><div>\n<p data-pm-slice=\"1 3 []\">As an AI Systems &amp; Automation Engineer, you will develop and maintain AI-enabled workflows that streamline internal processes and connect different tools and data sources. Your responsibilities will include:</p>\n\n<li>\n<p>Building AI-powered workflows for finance, contracts, operations, and administrative processes.</p>\n</li>\n<li>\n<p>Developing AI agents to support invoice reviews, contract-data extraction, contract-versus-invoice validation, expense management, and exception identification.</p>\n</li>\n<li>\n<p>Creating systems to clean, organize, standardize, deduplicate, and enrich operational databases.</p>\n</li>\n<li>\n<p>Integrating AI tools with internal platforms through APIs, webhooks, scripts, databases, and approved automation solutions.</p>\n</li>\n<li>\n<p>Developing practical automations using Python, JavaScript/TypeScript, n8n, Make, Zapier, or comparable technologies.</p>\n</li>\n<li>\n",
+    "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/ai-systems-automation-engineer-netherlands-282928",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-15T15:07:25+00:00",
+    "tags": [
+      "IT"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "JavaScript"
+    ]
+  },
+  {
+    "title": "AI Engineering Internship",
+    "company": "ParetoLabs",
+    "location": "Z\u00fcrich",
+    "description": "<p>ParetoLabs sucht eine motivierte Person als <strong>AI Engineering Intern</strong>, die mit uns KI-Anwendungen auf Basis von Large Language Models baut: vom ersten Prototyp bis in den Betrieb bei unseren Kundinnen und Kunden.</p><p><strong>Praktikum:</strong> Vollzeit (100 %), mindestens 6 Monate, Start nach Vereinbarung. Arbeitsort ist unser B\u00fcro in Z\u00fcrich.</p><p>Als Teil unseres Engineering-Teams arbeitest du an echten Kundenprojekten: Retrieval-Assistenten, Copilots und KI-Agenten f\u00fcr Schweizer Unternehmen. Du schreibst Code, der in Produktion geht, bekommst Code-Reviews von erfahrenen Engineers und \u00fcbernimmst vom ersten Tag an Verantwortung f\u00fcr klar umrissene Aufgaben.</p><p><strong>\u00dcber ParetoLabs</strong></p><p>ParetoLabs ist ein Z\u00fcrcher KI-Softwareunternehmen und entwickelt massgeschneiderte KI-Anwendungen f\u00fcr Konversation, Wissen und Prozessautomatisierung: von intelligenten Assistenten und Enterprise Search bis zu agentischer KI und Voice-Anwendungen.</p><p>Seit 2023 verbinden wir modernste KI-Technologien mit den Anforderungen von Schweizer Unternehmen an Sicherheit, Zuverl\u00e4ssigkeit und Integration. Als Partner von Microsoft for Startups bringen wir KI-L\u00f6sungen gemeinsam mit unseren Kundinnen und Kunden von der Idee in den Betrieb.</p><h2>Aufgaben</h2><ul><li>Du entwickelst mit unseren Engineers KI-Anwendungen mit LLMs, Retrieval-Augmented Generation (RAG) und Agenten.</li><li>Du baust Backend-Services und Integrationen in Python, die KI mit den Systemen und Daten unserer Kundinnen und Kunden verbinden.</li><li>Du bereitest Dokumente und Daten f\u00fcr die Suche auf und verbesserst, wie zuverl\u00e4ssig die richtigen Inhalte gefunden werden.</li><li>Du baust Testsets und Evaluationen und misst, wie gut eine L\u00f6sung antwortet, vor und nach jeder \u00c4nderung.</li><li>Du hilfst, L\u00f6sungen in die Cloud (Azure) zu bringen und im Betrieb zu \u00fcberwachen.</li><li>Du probierst neue Modelle und Werkzeuge aus und zeigst dem Team, was sie taugen.</li></ul><h2>Anforderungen</h2><ul",
+    "url": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineering-internship-zurich-112395",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-15T14:30:50+00:00",
+    "tags": [
+      "Data Scientist"
     ],
     "match_score": 3,
     "matched_skills": [
       "Python",
-      "Agile"
+      "Azure"
     ]
   },
   {
-    "title": "(Senior) Java Fullstack Developer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Hamburg, Hamburg, Deutschland",
-    "description": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des \u00f6ffentlichen Sektors voran und schaffen echten Mehrwert f\u00fcr Millionen Menschen in Deutschland. Wir k\u00f6nnen vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem K\u00f6nnen und Engagement etwas bewegen wollen. F\u00fchlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.</p><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#a9c23f\">DEINE MISSION</span></h3><p>Als (<strong>Senior) Java Fullstack Developer (m/w/d)</strong> gestaltest du leistungsf\u00e4hige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualit\u00e4tssicherung der Software ein.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\">Deine Aufgaben </p><ul><li><p>Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate</p></li><li><p>Umsetzung moderner Benutzeroberfl\u00e4chen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML</p></li><li><p>Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme</p></li><li><p>Design, Konzeption und Optimierung von Oracle-Datenbanken, einschlie\u00dflich Performancetuning sowie Entwicklung mit SQL und PL/SQL</p></li><li><p>Verwaltung des Quellcodes mit GIT sowie Automatisierung von Build- und Deployment-Prozessen mit Jenkins und Maven</p></li><li><p>Betrieb und Konfiguration von Anwendungen auf JBoss Webserver, Oracle Application Server und Apache Tomcat</p></li><li><p>Einsatz und Anbindung von Elastic Search zur Such- und Analysefunktionalit\u00e4t</p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#A9C23F\">DAS IST UNS WICHTIG</span></h3><ul><li><p>Mindestens 5 Jahre praktische Erfahrung in",
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-201661",
+    "title": "Backend Engineer (80-100%), (W/M/D)",
+    "company": "SPOUD AG",
+    "location": "Bern",
+    "description": "<p>Hey du! Wir suchen Verst\u00e4rkung f\u00fcr unser Team. Startdatum ab 1. April 2027 oder nach Vereinbarung.</p><p>Bei SPOUD helfen wir Unternehmen dabei, ihre Daten nicht einfach nur zu sammeln, sondern sie in Echtzeit nutzbar zu machen. Durch Fachberatung und innovative, cloudbasierte Event-Streaming-L\u00f6sungen verwandeln wir Daten in wertvolle, handlungsorientierte Insights, damit Unternehmen bessere und schnellere Business-Entscheidungen treffen k\u00f6nnen.</p><p><strong>Dein Profil</strong></p><ul><li><p>Du arbeitest gerne mit Kund:innen und \u00fcbernimmst Verantwortung, f\u00fcr deine Arbeit und f\u00fcrs Team</p></li><li><p>Proaktive, anpackende Haltung; du erkennst technische sowie organisatorische Herausforderungen fr\u00fch</p></li><li><p>\u2265 3 Jahre relevante Erfahrung in der Softwareentwicklung</p></li><li><p>Vertraut mit modernen Frameworks, Tools und Methoden</p></li><li><p>Bewusstsein f\u00fcr Informationssicherheit und Datenschutz</p></li><li><p>Deutsch & Englisch sicher in Wort und Schrift</p></li></ul><p></p><p><strong>Dein Tech-Stack </strong></p><ul><li><p>Softwareentwicklung, Data Engineering, Deployment, Monitoring</p></li><li><p>Java-Kenntnisse sind ein Muss. Python ist von Vorteil</p></li><li><p>Interessiert an Streaming: Kafka (idealerweise inkl. Connect & Streams), Flink-Kenntnisse sind von Vorteil</p></li><li><p>Backend: Java-Backend-API mit Spring Boot oder Quarkus, relationale und nicht-relationale Datenbanken</p></li><li><p>Cloud & Infra: Kubernetes. Skills mit GCP, Azure, oder AWS sind ein Plus</p></li><li><p>Erfahrung mit CI/CD Tools wie ArgoCD, Flux & Github Actions sind von Vorteil</p></li><li><p>Erfahrung mit AI Agents ist von Vorteil </p></li></ul><p><em>Nicht alles ist ein Muss:</em> Wenn der eigene Tech-Stack nicht exakt \u00fcbereinstimmt, ist das in Ordnung, gesucht werden Personen, die bereit sind, jeden Tag mehr zu lernen.</p><p></p><p><strong>Was wir tun</strong></p><ul><li><p>Wir streamen \u2013 viel. Haupts\u00e4chlich mit Kafka, aber nicht nur</p></li><li><p>Wir helfen Unte",
+    "url": "https://www.arbeitnow.ch/jobs/companies/spoud-ag/backend-engineer-80-100-bern-301641",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-14T15:51:31+00:00",
+    "posted_at": "2026-12-15T13:30:45+00:00",
     "tags": [
-      "Customer Cluster Finance"
+      "Software Development"
     ],
     "match_score": 3,
     "matched_skills": [
-      "JavaScript",
-      "React",
-      "SQL"
+      "Python",
+      "Azure"
     ]
   },
   {
@@ -172,15 +165,15 @@
     ]
   },
   {
-    "title": "Forward Deployed AI Engineer (m/f/d) \u2013 Multi-Agent Systems & AI Venture Building",
-    "company": "advanced engineering GmbH",
-    "location": "Munich",
-    "description": "<p>Munich \u00b7 Full-time \u00b7 Permanent position with advanced engineering GmbH</p><h2>About the role</h2><p>For a client in the automotive industry in Munich, we are looking for an AI engineer who thinks like a founder. The client's innovation unit runs an AI platform that collects ideas from across the company. The next step is a multi-agent system that takes each idea further, through evaluation, market and competitive analysis and a business case, until it becomes a validated venture. You would build this system and work closely with the people who use it. This is not a pure LLM development role. It sits at the intersection of agentic AI, business model innovation and venture building.</p><h2>What you would do</h2><ul><li>Design, build and run multi-agent systems based on LLMs that carry ideas from first concept to business case</li><li>Work on site with the innovation team and business units, understand how they work and ship improvements in days</li><li>Turn AI use cases into solid business cases and validate new business models quickly with prototypes, user feedback and clear metrics</li><li>Present results and recommendations to management and support decisions on which ideas to pursue</li><li>Ensure quality through evaluation, monitoring, cost control and clear rules for data and tool access</li></ul><h2>What you bring</h2><ul><li>Several years of professional experience in software or AI engineering</li><li>Hands-on experience building agentic AI systems in Python, for example with LangGraph, MCP, RAG and LLM evaluation, ideally in production with real users</li><li>Demonstrated business and entrepreneurial experience from a startup, as a founder or founding engineer, in an innovation lab, corporate venture or venture studio, or from building new business models</li><li>Experience working with management and translating between business and technology</li><li>Experience with cloud platforms and bringing systems into production</li><li>A degree in computer scienc",
-    "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-491290",
+    "title": "Engineering Manager Embedded",
+    "company": "Qwello.eu",
+    "location": "Munich, Bavaria",
+    "description": "<div>\n<p>Our mission at <strong>Qwello</strong> is to revolutionize the charging industry, we are committed to turn the world from combustion to electric. We put the customer first. We know their needs and deliver results they love. We design, build and operate charging infrastructure for the public space. We excel in simplicity, user focus and engineering excellence. We value diversity of thought, background and approaches and foster a culture of belonging. We understand that the best products are built by excellent teams, not individual superstars.</p>\n<p><strong>Be part of shaping the E-mobility of the future!</strong></p>\n<p>We are looking for an Engineering Manager to lead our Embedded team - the team that designs, builds and ships Qwello's AC charging stations, from circuit board to firmware to the production line. This is not a pure software management role. Your team of 6-8 spans embedded software, electrical engineering and mechanical engineering, and your scope runs from the firmware release train for thousands of chargers in the field, through EMC labs and Eichrecht certification audits, to the contract manufacturer's factory floor.</p>\n<p>Our firmware is built on embedded Linux (Yocto) and EVerest, the open source EV charging stack we actively contribute to upstream. We are working with Rust, Python, C &amp; C++. You will not be the deepest specialist in any one of these - your tech leads are - but you must be technical enough to represent the team when they are not in the room, to challenge estimates, and to make trade-offs between firmware, hardware and regulatory constraints with confidence and competence.</p>\n<p>If you have led embedded or hardware-adjacent teams, enjoy being the person to which a factory, a certification body and a firmware engineer all escalate in the same week, and who brings the self-organization to keep all of it moving without dropping balls, we would love to talk.</p>\n<p><strong>Please Note:</strong> Tell us about a physical p",
+    "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/engineering-manager-embedded-munich-bavaria-223404",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-14T17:00:52+00:00",
+    "posted_at": "2026-12-15T18:27:30+00:00",
     "tags": [
-      "Data Scientist"
+      "Embedded"
     ],
     "match_score": 2,
     "matched_skills": [
