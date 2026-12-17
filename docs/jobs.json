@@ -1,5 +1,22 @@
 [
   {
+    "title": "Data Engineer",
+    "company": "Cognite",
+    "location": "Remote",
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 18pt;&quot;&gt;&lt;span style=&quot;color: rgb(0, 41, 255);&quot;&gt;&lt;span style=&quot;color: #666e99;&quot;&gt;What Cognite is &lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 41, 255);&quot;&gt;Relentless&lt;/span&gt; &lt;span style=&quot;color: rgb(102, 110, 153);&quot;&gt;to Achieve&lt;/span&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;p&gt;Cognite operates at the forefront of industrial digitalization, building AI and data solutions that solve the world\u2019s hardest, highest-impact problems. Our Moonshot is bold: unlock $100B in customer value by 2035, and redefine how global industry works.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;h1&gt;How you\u2019ll demonstrate &lt;span style=&quot;color: rgb(0, 41, 255);&quot;&gt;&lt;strong&gt;Ownership&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\nWe&#39;re looking for a &lt;strong&gt;Data Engineer &lt;/strong&gt;who is ready to tackle big challenges and advance their career. In this role, you&#39;ll join a dynamic team committed to creating cutting-edge solutions that significantly impact critical industries such as Power &amp;amp; Utilities, Energy, and Manufacturing. You&#39;ll collaborate with industry leaders, solution architects, data scientists and project managers, all dedicated to deploying and optimizing digital solutions that empower our clients to make informed business decisions.&lt;/div&gt;\n&lt;div&gt;\n&lt;h1&gt;The &lt;span style=&quot;color: rgb(0, 41, 255);&quot;&gt;Impact&lt;/span&gt; you bring to Cognite&lt;/h1&gt;\n&lt;/div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead the design and implementation of scalable and efficient data engineering solutions using our platform Cognite Data Fusion&lt;/li&gt;\n&lt;li&gt;Drive and manage integrations, extractions, data modeling, and analysis using Cognite data connectors and SQL, Python/Java and Rest APIs.&lt;/li&gt;\n&lt;li&gt;Crea",
+    "url": "https://www.arbeitnow.com/jobs/companies/cognite/data-engineer-486477",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-17T03:55:15+00:00",
+    "tags": [
+      "Value Delivery"
+    ],
+    "match_score": 5,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
     "title": "AI Software Engineer",
     "company": "Ensono",
     "location": "Europe",
@@ -14,6 +31,38 @@
     "matched_skills": [
       "Python",
       "React"
+    ]
+  },
+  {
+    "title": "Software developer",
+    "company": "Friday Recruitment",
+    "location": "Harderwijk, Gelderland, Nederland",
+    "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong><br><br>Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Als software developer bij dit bedrijf ga je&nbsp;innovatieve onderdelen ontwikkelen die het potentieel van Low-Code nog krachtiger maken. Jij gaat verder waar Low-code stopt.&nbsp;De onderdelen zullen onder andere bestaan uit front-end componenten, API\u2019s en jobs voor geavanceerde algoritmes, die gebruik maken van de kracht van Microsoft Azure. Je gaat werken met moderne technieken, waaronder Docker, Dapr, Cosmos DB en Azure API Management. Je kunt vaak programmeren in .NET (C#) en React (Typescript). Je zult zowel vrijheid als ondersteuning krijgen in je werkzaamheden. Uiteraard besteed je ook aandacht aan de kwaliteit van je code.<br><br>Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Ze helpen bedrijven in het MKB zodat zij zelf applicaties kunnen ontwikkelen en hiermee organisaties kunnen digitaliseren. Dit bedrijf haalt daarmee de drempel weg voor niet-it-ers om bedrijfsapps te bouwen.</p> <br> <p>Jij bent leergierig en gedreven om programmeeruitdagingen zo goed mogelijk op te lossen. Ook streef jij ernaar de techniek te optimaliseren. Daarnaast heb je:<br></p><ul><li><p>Hbo werk- en denkniveau;</p></li><li><p>Ervaring met werken in een agile omgeving;</p></li><li><p>Ervaring als programmeur;</p></li><li><p>Ervaring met .NET en C#;</p></li><li><p>Ervaring met Azure en React is een pre.</p></li></ul><p><strong><br></strong></p><p>In deze rol is het essentieel dat je vloeiend Nederlands spreekt en schrijft vanwege de communicatie met klanten en collega\u2019s. Ook is de voorkeur dat je in de omgeving van de werkgever woont, in verband met (deels) werken op kantoor.</p><p><br></p><p>Kun jij je (deels) herkennen in deze vacature? Reageer dan vooral! We gaan graag met jou in gesprek om jou beter te leren kennen. Neem c",
+    "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-16T21:31:50+00:00",
+    "tags": [],
+    "match_score": 4,
+    "matched_skills": [
+      "React",
+      "Agile",
+      "Azure"
+    ]
+  },
+  {
+    "title": "Full-Stack Developer",
+    "company": "Friday Recruitment",
+    "location": "Zwolle, Overijssel, Nederland",
+    "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p><br></p><p>Als Full-Stack Developer werk je voor en met klanten aan innovatieve projecten. Je weet goed samen te werken in Agile development teams en kunt goed communiceren met andere disciplines. Samen met jouw team van full stackers denk je mee en adviseer je over de implementatie en haalbaarheid van de software.<br><br>Dit bedrijf cre\u00ebert platforms, software en applicaties&nbsp;en helpen andere bedrijven daarmee in te spelen op de veranderende digitale wereld. Deze organisatie bestaat grotendeels uit jonge medewerkers. Ook organiseert het team geregeld momenten om samen te komen, voor lunch of gezellige avonden.<br></p> <br> <p>Je bent leergierig en niet bang om je mening uit te spreken. Wanneer jij iets niet weet, zoek je net zolang door totdat je het wel weet en je deelt deze kennis met je collega's.&nbsp;Daarnaast heb je:</p><ul><li><p>Meerdere jaren ontwikkelervaring als Full-Stack&nbsp;Developer;</p></li><li><p>Aantoonbare ervaring met een van de drie grote JS frameworks Angular, React of Vue;</p></li><li><p>Je hebt kennis van C#, MVC, ASP.NET, .NET Core, Azure en/of TypeScript;</p></li><li><p>Je hebt kennis van NPM, MSBuild of Azure Pipelines;</p></li><li><p>Je hebt kennis van GraphQL, SignalR, Application Insights, Clean- en SOLID code;</p></li><li><p>Je spreekt en schrijft Nederlands.</p></li></ul><p><br>In deze rol is het essentieel dat je vloeiend Nederlands spreekt en schrijft vanwege de communicatie met klanten en collega\u2019s. Ook is de voorkeur dat je in de omgeving van de werkgever woont, in verband met (deels) werken op kantoor.</p><p><br></p><p>Kun jij je (deels) herkennen in deze vacature? Reageer dan vooral! We gaan graag met jou in gesprek om jou beter te leren kennen. Neem contact met ons op!</p><p>Find <a href=\"https://www.arbeitnow.nl\">Jobs in Netherlands</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-zwolle-244269",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-16T21:31:50+00:00",
+    "tags": [],
+    "match_score": 4,
+    "matched_skills": [
+      "React",
+      "Agile",
+      "Azure"
     ]
   },
   {
@@ -33,51 +82,35 @@
     ]
   },
   {
-    "title": "Working Student \u2013 Flight Software Engineering (PX4 / Autopilot) (All Genders)",
-    "company": "Skdse",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world\u2019s most demanding environments.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif;&quot;&gt;WHY JOIN US&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;The software and systems you work on directly protect personnel and defend European and national sovereignty.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;You will work alongside industry-leading minds on autonomous systems, advanced propulsion, and secure cyber platforms.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;We foster a fast-pace",
-    "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+    "title": "Masterarbeit (m/w/d) als Data Analyst/ Bioinformatiker f\u00fcr die NGS-Datenanalyse (NGS/ONT)",
+    "company": "inno-train Diagnostik GmbH",
+    "location": "Kronberg",
+    "description": "<h2>\u00dcber uns</h2><p>Die inno-train Diagnostik GmbH ist ein Produzent medizinischer Diagnostik mit Hauptsitz in Kronberg im Taunus, nahe der Mainmetropole Frankfurt. Wir sind ein international agierender Anbieter von In-vitro-Diagnostika mit Schwerpunkt auf molekularbiologischen Analysen in den Bereichen HLA, Blutgruppen und Humangenetik sowie der Laborautomation.</p><h2>Ihre Aufgaben</h2><ul><li><p>Entwicklung und Optimierung modular aufgebauter Analyseworkflows f\u00fcr unterschiedliche Fragestellungen auf Basis von Illumina- und/oder Oxford-Nanopore-Sequenzierdaten (z. B. mit Python, R oder Bash)</p></li><li><p>Eigenst\u00e4ndige Recherche, Bewertung und Auswahl geeigneter bioinformatischer Tools</p></li><li><p>Integration von Qualit\u00e4tskontrollen zur \u00dcberpr\u00fcfung der Pipeline und der Analyseergebnisse</p></li><li><p>Testung und Validierung des Workflows anhand realer Sequenzierdaten</p></li><li><p>Strukturierte Programmierung und nachvollziehbare Dokumentation der Entwicklungsarbeiten</p></li><li><p>Interesse an gelegentlichen Laborarbeiten zum besseren Verst\u00e4ndnis der Analyseanforderungen</p></li></ul><h2>Ihr Profil</h2><ul><li><p>Studium der Bioinformatik, Biologie, Molekularbiologie oder einer verwandten Fachrichtung</p></li><li><p>Idealerweise praktische Erfahrung mit Sequenzierdaten und deren bioinformatischer Auswertung</p></li><li><p>Gute Programmierkenntnisse (vorzugsweise Python, R oder Bash) sowie Erfahrung mit Linux</p></li><li><p>Kenntnisse im Umgang mit bioinformatischen Tools</p></li><li><p>Analytisches Denkverm\u00f6gen, selbstst\u00e4ndige Arbeitsweise und Bereitschaft zur Einarbeitung in neue Methoden</p></li></ul><h2>Ihre Vorteile bei uns</h2><ul><li><p>Eine mehrmonatige praxisorientierte T\u00e4tigkeit mit sorgf\u00e4ltiger Einarbeitung und Betreuung</p></li><li><p>Ein angenehmes Arbeitsklima in einem dynamischen und motivierten Team</p></li><li><p>Abwechslungsreiche, anspruchsvolle T\u00e4tigkeiten in einem wachsenden Unternehmen</p></li><li><p>Mitarbeiterevents</p></li></ul><p><",
+    "url": "https://www.arbeitnow.com/jobs/companies/inno-train-diagnostik-gmbh/masterarbeit-als-data-analyst-bioinformatiker-fur-die-ngs-datenanalyse-ngs-ont-kronberg-161252",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-16T15:55:26+00:00",
+    "posted_at": "2026-12-17T05:30:28+00:00",
+    "tags": [
+      "Data Scientist"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Robotics Engineering Intern (m/f/d)",
+    "company": "Almetra",
+    "location": "Berlin",
+    "description": "<p style=\"min-height:1.5em\"><em>Onsite Berlin \u00b7 6 months \u00b7 paid</em></p><p style=\"min-height:1.5em\"><strong>Most robotics internships happen in simulation. Ours happen on real UR and Franka arms, for real factories.</strong></p><p style=\"min-height:1.5em\">At Almetra we help manufacturers see and improve how their production lines run. Next, we're teaching industrial robot arms to take over manual work that factories can't find people for. You'll join a small robotics team where your work doesn't sit in a drawer: it runs on real robots, in front of real customers.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Your role</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Get robots to do real factory tasks, like picking, placing and handling parts, on <strong>UR and Franka</strong> arms</p></li><li><p style=\"min-height:1.5em\">Build and test robot software in <strong>ROS2</strong> (Python and C++)</p></li><li><p style=\"min-height:1.5em\">Take tasks from simulation (<strong>Isaac Sim</strong>) to the real robot and find out why they break</p></li><li><p style=\"min-height:1.5em\">Train and evaluate robot policies on real hardware</p></li><li><p style=\"min-height:1.5em\">Choose your focus: manipulation, perception, motion planning or sensor and gripper integration</p></li></ul><p style=\"min-height:1.5em\"><strong>Your profile</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Master's or PhD student in Robotics, CS, Mechanical/Electrical Engineering or similar</p></li><li><p style=\"min-height:1.5em\">Hands-on with <strong>ROS2</strong> and comfortable coding in <strong>Python and/or C++</strong></p></li><li><p style=\"min-height:1.5em\">You've built something that moves, ideally with robotic arms, in a lab, a university project, a hackathon or a robotics competition. Relevant papers are a plus.</p></li><li><p style=\"min-height:1.5em\">Curious, hands-on, and you don't give up when the robot doesn't do what the sim",
+    "url": "https://www.arbeitnow.com/jobs/companies/almetra/robotics-engineering-intern-berlin-63292",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-17T03:40:21+00:00",
     "tags": [
       "Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Agile"
-    ]
-  },
-  {
-    "title": "Venture Engineering Intern (f/m/x)",
-    "company": "Enpal",
-    "location": "Berlin",
-    "description": "<p style=\"min-height:1.5em\">Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy - from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://Enpal.One\"><u>Enpal.One</u></a>+, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market.</p><p style=\"min-height:1.5em\">Are you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy.</p><p style=\"min-height:1.5em\"><br /><br /><strong>What you\u2019ll do</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Feature Ownership:</strong> Take full responsibility for the end-to-end development of new features, from frontend components to backend logic.</p></li><li><p style=\"min-height:1.5em\"><strong>Frontend Development:</strong> Build responsive, high-performance user interfaces using React.js. You will implement complex state management and ensure seamless UI/UX.</p></li><li><p style=\"min-height:1.5em\"><strong>Backend &amp; Database:</strong> Architect and manage data models within Supabase (PostgreSQL). You will write Row Level Security (RLS) policies, manage Authentication flows, and leverage Supabase Edge Functions.</p></li><li><p style=\"min-height:1.5em\"><strong>API Integration:</strong> Connect the frontend with various third-party APIs and internal services to ensure data consistency and real-time updates.</p></li><li><p style=\"min-height:1.5em\"><strong>Performance Optimization:</strong> Profile and optimize frontend rendering and database queries to ensur",
-    "url": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-16T15:40:15+00:00",
-    "tags": [
-      "Sales"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Commercial Account Executive",
-    "company": "zscaler",
-    "location": "Remote",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.&lt;/p&gt;\n&lt;p&gt;We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are looking for an Account Executive, Commercial to join our Sales and Go-to-Market team in Paris on a hybrid basis (2 days in the office), reporting to the Sales Director. You will drive a secure, cloud-enabled digital future by managing a territory focused on net new logo and up-sell opportunities for accounts with 750 to 5,000 users. Your focus is on building high-impact business cases that demonstrate clear value and differentiation across all levels of prospect organizations.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do (Role Expectations)&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own an assigned territory with a focus on capturing net new logos and driving up-sell opportunities within the 750 to 5,000 user segment&lt;/li&gt;\n&lt;li&gt;Develop and present comprehensive business",
-    "url": "https://www.arbeitnow.fr/jobs/companies/zscaler/commercial-account-executive-179818",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-16T09:55:26+00:00",
-    "tags": [
-      "EMEA Field Sales"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Agile"
+      "Python"
     ]
   },
   {
@@ -113,51 +146,19 @@
     ]
   },
   {
-    "title": "Software Engineer (Python) \u2014 Programmable Networking",
-    "company": "Telnyx",
-    "location": "Amsterdam",
-    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Telnyx&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Telnyx is an industry leader that&#39;s not just imagining the future of global connectivity\u2014we&#39;re building it. From architecting and amplifying the reach of a &lt;/span&gt;&lt;/em&gt;&lt;a href=&quot;https://telnyx.com/our-network&quot;&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;private, global, multi-cloud IP network&lt;/span&gt;&lt;/em&gt;&lt;/a&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;, to bringing &lt;/span&gt;&lt;/em&gt;&lt;a href=&quot;https://telnyx.com/resources/about-edge-connectivity&quot;&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;hyperlocal edge&lt;/span&gt;&lt;/em&gt;&lt;/a&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt; technology right to your fingertips through intuitive APIs, we&#39;re shaping a new era of seamless interconnection between people, devices, and applications.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We&#39;re driven by a desire to transform and modernize what&#39;s antiquated, automate the manual, and solve real-world problems through innovative connectivity solutions. As a testament to our success, we&#39;re proud to stand as a financially stable and profitable company. Our robust profitability allows us not only to invest in pioneering technologies but also to foster an environment of continuous learning and growth for our team.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our collective vision is a world where borderless connectivity fuels limitless innovation. By joining us, you can be part of laying the foundations for this interconnected future. We&#39;re currently seeking passionate individuals who are excited about the opportunity to contribute to an industry-shaping compa",
-    "url": "https://www.arbeitnow.nl/jobs/companies/telnyx/software-engineer-python-programmable-networking-amsterdam-295645",
+    "title": "Medior Data & Analytics Consultant",
+    "company": "Rockfeather",
+    "location": "Rotterdam, Zuid-Holland, Netherlands",
+    "description": "<p><strong>Medior Data &amp; Analytics Consultant</strong></p><p>Elk bedrijf heeft data, maar lang niet elk bedrijf haalt er ook echt iets uit. Daar kom jij in beeld. Als Medior Data &amp; Analytics Consultant bij Rockfeather help je klanten om goede keuzes te maken op basis van hun data, met een duidelijke aanpak en oplossingen die werken.<br><br></p><p>Je zit samen met de klant aan tafel, zoekt uit wat ze willen bereiken en vertaalt dat naar iets concreets. Je bouwt datamodellen en rapportages die betrouwbaar zijn, overzichtelijk zijn en echt inzicht geven. Dat doe je met tools als Power BI en/of Tableau.<br><br></p><p>We werken graag met de nieuwste technologie. Je komt in een team dat veel kennis deelt, ook met collega\u2019s uit Data Engineering en AI &amp; Automation. Zo leveren we samen de beste oplossing voor de klant.<br><br></p><p><strong>Wie zoeken we?</strong></p><p>Je hebt 2 tot 4 jaar ervaring in Data &amp; Analytics en kent de belangrijkste BI-tools goed. Je hebt plezier in je vak, brengt energie mee en vindt het belangrijk dat wat je bouwt de klant echt verder helpt.<br><br></p><p><strong>Wat je zoal doet:</strong></p><ul><li><p>Je adviseert klanten over hun data en analytics en vertaalt hun vragen naar goede, solide oplossingen.</p></li><li><p>Je gebruikt SQL om data te verkennen en je eigen te maken.</p></li><li><p>Je werkt met verschillende tools, zoals Power BI, Tableau en Microsoft Fabric.</p></li><li><p>Je zet AI-tools als Copilot en Claude in om slimmer en sneller te werken. Die tools stellen we beschikbaar.</p></li><li><p>Je denkt vooruit en zorgt dat oplossingen schaalbaar zijn en ook over een paar jaar nog werken.</p></li><li><p>Je levert kwaliteit en houdt de klant altijd voor ogen.</p></li><li><p>Je spreekt vloeiend Nederlands en Engels, en je deelt graag wat je weet.</p></li><li><p>Je neemt zelf initiatief en werkt richting resultaat.</p></li><li><p>Je werkt regelmatig op ons kantoor of bij de klant op locatie.<br><br></p></li></ul><p><strong",
+    "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-data-analytics-consultant-rotterdam-212286",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-16T15:55:28+00:00",
+    "posted_at": "2026-12-16T21:31:51+00:00",
     "tags": [
-      "Software Engineering"
+      "Data Analytics"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Platform engineer - React",
-    "company": "Centraal Bureau voor de Statistiek",
-    "location": "Heerlen, Limburg, Nederland",
-    "description": "<p><em><span style=\"font-size:1.2em\">Heb jij een visie op developer experience, werk je graag aan moderne ontwikkelaarsportalen en krijg je techniek \u00e9n samenwerking in beweging? Binnen het Internal Developer Platform (IDP) team zoeken we een T-shaped engineer die wil bouwen aan een toekomstbestendige ontwikkelaarsomgeving op basis van Spotify Backstage en moderne cloud-native technologie.<br></span></em></p><p style=\"min-height: 1.7em;\"></p><p><em><span style=\"font-size:1.2em\">In deze rol focus je op het bouwen van intu\u00eftieve ontwikkelaarsinterfaces, custom Backstage-plugins en het integreren van AI-gedreven developer tooling via protocollen zoals MCP (Model Context Protocol). Je combineert frontend engineering in React en TypeScript met platformdenken: je bouwt een strakke portal, begrijpt Kubernetes en integreert direct met de onderliggende CI/CD-pipelines, observability-stacks en securitytools waar teams dagelijks mee werken.</span></em><span style=\"font-size:1.2em\"><br></span></p><p style=\"min-height: 1.7em;\"></p><h4><strong><span style=\"font-size:1.2em\"><span style=\"color:#271d6c\">Waar jij het</span><span style=\"color:#0580a1\"> verschil </span><span style=\"color:#271d6c\">maakt</span></span></strong></h4><p><span style=\"font-size:1.2em\"><span style=\"color:#121317\">Je werkt aan een IDP dat de productiviteit van onze engineeringteams verhoogt en ontwikkelaars helpt om zelfstandig, veilig en effici\u00ebnt software naar productie te brengen. Daarbij:</span></span></p><ul class=\"x12ofw9d\"><li><p><span style=\"font-size:1.2em\">Bouw en verbeter je het ontwikkelaarsportaal: je ontwikkelt de gebruikersinterface met React en TypeScript, bouwt custom Backstage-plugins en software templates en realiseert lichte backend-integraties met Node.js en REST API's.</span></p></li><li><p><span style=\"font-size:1.2em\">Maak je het platformlandschap toegankelijk: je integreert developer tools, API-catalogi, documentatie en observability-dashboards op basis van OpenTelemetry. Ook ontsluit en",
-    "url": "https://www.arbeitnow.nl/jobs/companies/centraal-bureau-voor-de-statistiek/platform-engineer-react-heerlen-277273",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-16T15:51:27+00:00",
-    "tags": [
-      "IT"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Web developer intern",
-    "company": "Pluxbox BV",
-    "location": "Hilversum",
-    "description": "<h2>Position offered: Web developer intern</h2><p>Job Type: 40 hour, Internship</p><p>Number of position: 1</p><h2>What you will be doing</h2><p>As a Web Developer (React), you are part of the Marketing team, and responsible for the maintenance, optimization, and continuous development of the Pluxbox website and digital web experiences that support the growth and positioning of Pluxbox worldwide. You translate brand, product, and user needs into modern, scalable, and high-performing web solutions that create impact.</p><p>You work closely with our designers, marketer, data analyst, and fellow developers to continuously improve and evolve the website experience. Together, you use insights, user behavior, and performance data to make informed decisions and create measurable impact. From maintaining and refining existing components to developing new pages, features, and integrations, you are involved throughout the entire development lifecycle.</p><p>You look beyond individual pages and tickets, thinking holistically about performance, usability, maintainability, and long-term scalability. How can we continuously improve the user experience? Where can we simplify and optimize workflows? And how can we ensure the website remains flexible, future-ready, and aligned with the Pluxbox vision? These are the questions you work on every day.</p><h2>Responsibilities:</h2><ul><li>Developing a website: writing code for the front end</li><li>Connecting front end to CMS system (based on GraphQL)</li><li>Ensuring a good user experience: creating fast, clear, and mobile-friendly websites.</li><li>Maintaining and improving: fixing bugs, implementing updates, and adding new features.</li><li>Testing and security: identifying errors, testing websites on various devices, and ensuring strong security and performance.</li><li>Collaboration and optimization: working with designers and other teams, and sometimes considering SEO and accessibility.</li><li>Creating email templates in Mailchimp",
-    "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-16T14:00:41+00:00",
-    "tags": [
-      "Web Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
+      "SQL"
     ]
   }
 ]
