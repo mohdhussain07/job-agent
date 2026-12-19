@@ -17,40 +17,6 @@
     ]
   },
   {
-    "title": "AI Software Engineer",
-    "company": "Ensono",
-    "location": "Europe",
-    "description": "<p><span><span></span></span></p>\n<p><span>At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.</span><span>\u00c2\u00a0</span></p>\n<p><span>Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things.</span><span>\u00c2\u00a0</span></p>\n<p><span>We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business.</span><span>\u00c2\u00a0</span></p>\n<p><span>Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrow\u00e2\u0080\u0099s questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment.</span><span>\u00c2\u00a0</span></p>\n<p><strong><span><span>About the role</span></span></strong><span>\u00c2\u00a0</span></p>\n<p><span><span></span></span></p>\n<p><span>Join Ensono\u00e2\u0080\u0099s Delivery Efficiency and Improvements team and help make enterprise service delivery smarter, simpler and more effective. You will build practical AI-enabled applications and workflow automations that reduce manual effort, connect teams with trusted information and support better operational decisions.</span><span>\u00c2\u00a0</span></p>\n<p><span>As an AI Software Engineer, you will design, build and maintain production-ready software spanning Python backend services, React/TypeScript user interfaces, enterprise data integrations and AI agents. You will combine strong engineering ",
-    "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-14T00:20:08+00:00",
-    "tags": [
-      "programming"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "React"
-    ]
-  },
-  {
-    "title": "Intern in Data and AI Products (80-100%)",
-    "company": "Climeworks",
-    "location": "Zurich, Z\u00fcrich, Switzerland",
-    "description": "<ul><li><p class=\"MsoListParagraphCxSpFirst\" style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Turning Data into Impact:</span></strong><span style=\"color:#121317\"> You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><ul><li><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Data Analytics:</span></strong><span style=\"color:#121317\"> You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&amp;D facilities, and business systems to support reporting and decision-making.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><ul><li><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Data Engineering:</span></strong><span style=\"color:#121317\"> You will author data pipelines and deploy your code to our data platform. With peer support and code reviews from your teammates, you will learn to write production-grade code and build scalable solutions.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><ul><li><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Analytics Tools &amp; Dashboards:</span></strong><span style=\"color:#121317\"> You will build user-facing dashboards and contribute to internal analytics tools and products that make insights accessible and actionable for colleagues across the business.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><ul><li><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Agentic AI Development:</span></strong><span style=\"color:#121317\"> You will use AI in your daily work to speed up development and analysis. You will contribute agent instructions and playbooks that enforce our ",
-    "url": "https://www.arbeitnow.ch/jobs/companies/climeworks/intern-in-data-and-ai-products-80-100-zurich-223585",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-17T15:31:51+00:00",
-    "tags": [
-      "Operations"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "SQL"
-    ]
-  },
-  {
     "title": "Principal Technical Support Engineer",
     "company": "Red Hat",
     "location": "Asia",
@@ -83,79 +49,15 @@
     ]
   },
   {
-    "title": "Robotics Test Automation Engineer (m/f/d)",
-    "company": "Agilerobotsse",
-    "location": "Munich, Bavaria",
-    "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h4&gt;&lt;span data-teams=&quot;true&quot;&gt;About the Role&lt;/span&gt;&lt;/h4&gt;\n&lt;p&gt;You will develop software for system and regression testing of our robots, including test scripts, test tools, and automation solutions. Your core output will be high-quality, reusable test software that helps the team improve the efficiency, coverage, and repeatability of robot system testing.&lt;/p&gt;\n&lt;p&gt;This is a development engineer role. You will collaborate with the robotics test and system test engineers in the team to develop scripts, tools, and automation solutions for key software and hardware test scenarios across our robot systems.&lt;/p&gt;\n&lt;p&gt;In addition to software development, you will have the opportunity to participate directly in validation and debugging work on physical robots and in simulation environments. You will run and refine the tools and automated test solutions you develop on real systems, gaining first-hand insight into how robots behave and the challenges they face in real-world environments.&lt;/p&gt;\n&lt;h4&gt;Your Responsibilities&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop system, integration, and regression test scripts in Python or C++ for various robotic platforms&lt;/li&gt;\n&lt;li&gt;Develop ROS 2-based test tools, such as nodes for stimulating and monitoring the system, tools for data recording and replay, log and rosbag analysis, and test result reporting&lt;/li&gt;\n&lt;li&gt;Debug, validate, run, and maintain automated test solutions in simulation environments and on physical robots&lt;/li&gt;\n&lt;li&gt;Develop scripts and tools for long-duration stability, performance, and fault-injection testing&lt;/li&gt;\n&lt;li&gt;Work with system test engineers in the team to turn manual test scenarios suitable for automation into stable, reusable test scripts&lt;/li&gt;\n&lt;li&gt;Integrate test scripts into CI/CD pipelines so that they run automatically with each build&lt;/li&gt;\n&lt;li&gt;Maintain te",
-    "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
+    "title": "Ing\u00e9nieur en Test Logiciel F/H",
+    "company": "Median Technologies",
+    "location": "Valbonne, Provence-Alpes-C\u00f4te d'Azur, France",
+    "description": "<p class=\"MsoNormal\" style=\"text-align:justify;\">Nous recherchons un(e) testeur(se) logiciel avec une solide exp\u00e9rience dans les logiciels pour dispositifs m\u00e9dicaux et l'automatisation des tests. Le r\u00f4le implique la conception et l'ex\u00e9cution d'activit\u00e9s de v\u00e9rification, le d\u00e9veloppement de suites de tests automatis\u00e9s, garantir la conformit\u00e9 r\u00e9glementaire et contribuer \u00e0 la qualit\u00e9 des solutions innovantes en imagerie et en sant\u00e9 pilot\u00e9e par l'IA.</p> <br> <p class=\"MsoNormal\" style=\"text-align:justify;\"><strong>Responsabilit\u00e9s</strong></p><p class=\"MsoListParagraphCxSpFirst\" style=\"text-align:justify;\">\u00b7 Planifier, concevoir et ex\u00e9cuter des activit\u00e9s de v\u00e9rification logicielle pour les logiciels de dispositifs m\u00e9dicaux (IEC 62304)</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 D\u00e9velopper et maintenir des cadres de tests automatis\u00e9s (Python, PyTest, Robot Framework, CI/CD)</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 Effectuer des tests fonctionnels, de r\u00e9gression, d'int\u00e9gration et syst\u00e8me</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 Garantir la conformit\u00e9 avec MDR, FDA, ISO 13485, ISO 14971</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 Documenter les r\u00e9sultats des tests et contribuer aux soumissions r\u00e9glementaires</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 Participer \u00e0 l'analyse des risques et aux mises \u00e0 jour de la matrice de tra\u00e7abilit\u00e9</p><p class=\"MsoListParagraphCxSpLast\" style=\"text-align:justify;\">\u00b7 Soutenir l'am\u00e9lioration continue des processus et outils de test</p><p class=\"MsoNormal\" style=\"text-align:justify;\"><strong>T\u00e2ches</strong></p><p class=\"MsoListParagraphCxSpFirst\" style=\"text-align:justify;\">\u00b7 R\u00e9diger des plans de test, des cas de test et des protocoles de v\u00e9rification</p><p class=\"MsoListParagraphCxSpMiddle\" style=\"text-align:justify;\">\u00b7 Ex\u00e9cuter des tests manuels et automatis\u00e9s</p><p class=\"MsoListParagraphCxSpMiddle\"",
+    "url": "https://www.arbeitnow.fr/jobs/companies/median-technologies/ingenieur-en-test-logiciel-f-h-valbonne-35240",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-18T09:55:18+00:00",
+    "posted_at": "2026-12-19T03:31:25+00:00",
     "tags": [
-      "Intelligent Solutions Applications"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Software Engineering Intern \u2013 Build & Developer Infrastructure (April - September 2027)",
-    "company": "Rivianvw.tech",
-    "location": "Berlin",
-    "description": "<h1><u>About Us</u></h1><p style=\"min-height:1.5em\">Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive\u2019s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we\u2019re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">The road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we\u2019ll map a new way forward. Working together, we\u2019ll create a future that\u2019s more connected, more intelligent, more sustainable for everyone.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Candidates must be available full-time from April 1, 2027 - September 30, 2027. </p><p style=\"min-height:1.5em\"><strong>About the team</strong></p><p style=\"min-height:1.5em\">Join the Build team that powers how every engineer at RVT turns code into software running on vehicles. We own the Bazel-based build system, CI pipelines and developer tooling behind the whole software stack: embedded ECUs, infotainment, cloud and mobile. Fast, reliable, reproducible builds are a foundation of the software-defined vehicle, and they shape what every team can ship.</p><p style=\"min-height:1.5em\"><strong>Responsibilities</strong></p><p style=\"min-height:1.5em\">You'll work on the build and CI infrastructure in RVT's Berlin offices. You'll see how a large multi-language, multi-platform codebase is built, tested and shipped. This is a great chance to get a broad view of modern build systems and developer productivity, then dig deeper in any direction. You will:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Write and maintain Bazel rules, macros and toolchains across C++, Kotlin, Go, Python and Rust targets</p></li><li><p style=\"min-height:1.5em\">Improve build performance and reliabilit",
-    "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-18T09:40:11+00:00",
-    "tags": [
-      "Technology and Innovation"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "D\u00e9veloppeur Node.js / Full Stack H/F",
-    "company": "MOBIAPPS",
-    "location": "Nantes, Pays de la Loire, France",
-    "description": "<p><strong>Quatre profils, un point commun : </strong><a rel=\"noopener\" target=\"_blank\" href=\"http://Node.js\">Node.js</a></p><p style=\"min-height: 1.7em;\"></p><p>Pour renforcer notre Digital Factory, nous recherchons plusieurs D\u00e9veloppeur\u00b7euses Node.js. Le socle est le m\u00eame pour tout le monde, mais chacun\u00b7e a sa petite sp\u00e9cialit\u00e9 :</p><p style=\"min-height: 1.7em;\"></p><ul><li><p><strong>Node.js \u00ab pur \u00bb</strong> : votre terrain de jeu, c'est le back-end, avec les API, les services et les architectures.</p></li><li><p><strong>Node.js + Flutter</strong> : Node reste votre dominante, mais vous avez d\u00e9j\u00e0 mis un pied dans le mobile avec Flutter et \u00e7a vous a plu.</p></li><li><p><strong>Node.js + React</strong> : vous \u00eates \u00e0 l'aise des deux c\u00f4t\u00e9s, et passer de l'API \u00e0 l'interface ne vous fait pas peur.</p></li><li><p><a rel=\"noopener\" target=\"_blank\" href=\"http://Node.js\">Node.js</a><strong> + C#</strong> : Node est votre base, mais vous savez aussi travailler sur des services en C#. Deux \u00e9cosyst\u00e8mes, aucun probl\u00e8me.</p></li></ul><p style=\"min-height: 1.7em;\"></p><p>Plusieurs opportunit\u00e9s sont \u00e0 pourvoir ASAP/1 mois </p><p style=\"min-height: 1.7em;\"></p><p class=\"my-2 [&+p]:mt-4 [&_strong:has(+br)]:inline-block [&_strong:has(+br)]:pb-2\" style=\"text-align:start;\"><strong>Vos missions\u202f:<br></strong></p><p class=\"my-2 [&+p]:mt-4 [&_strong:has(+br)]:inline-block [&_strong:has(+br)]:pb-2\" style=\"text-align:start;\">Vous accompagnerez nos clients de la conception \u00e0 la mise en production, puis dans l'exploitation des services d\u00e9velopp\u00e9s.</p><p style=\"min-height: 1.7em;\"></p><p>Pour cela, vous serez amen\u00e9\u00b7e \u00e0 :</p><p style=\"min-height: 1.7em;\"></p><p><strong><em>Concevoir et d\u00e9velopper</em></strong></p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Participer au cadrage fonctionnel et technique du projet</p></li><li><p>\u00c9changer avec les \u00e9quipes techniques et m\u00e9tiers</p></li><li><p>D\u00e9velopper et maintenir des API et services en <a rel=\"noopener\" target=\"_blank\" href=\"http://Node.js\">No",
-    "url": "https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-18T09:31:36+00:00",
-    "tags": [
-      "Nantes - Digital Factory"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "RF Test & Validation Engineer",
-    "company": "Signal Processing Engineer (RF Processing & Analytics)",
-    "location": "Paris",
-    "description": "<h3><strong>About Us</strong></h3><p style=\"min-height:1.5em\">Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces.</p><p style=\"min-height:1.5em\">Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected.</p><p style=\"min-height:1.5em\"></p><h3><strong>About the Role</strong></h3><p style=\"min-height:1.5em\">As RF Test &amp; Validation Engineer, you own the characterization and validation of Harmattan\u2019s in-house radio, from boards to integrated systems. You take RF measurement work off the designers\u2019 plate and turn it into a repeatable, automated discipline: setups, measurements, and clear results fed back to the design team. You also keep the RF lab in working order as test capacity grows. You work primarily within the Radio team, with occasional exposure to other RF-based teams.</p><p style=\"min-height:1.5em\"></p><h3><strong>Responsibilities</strong></h3><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Run RF characterization and validation of radio boards and integrated radio systems.</p></li><li><p style=\"min-height:1.5em\">Build and maintain automated RF test benches, including interconnects, harnesses, and fixtures.</p></li><li><p style=\"min-height:1.5em\">Develop reusable Python suites for instrument control and data capture across standard RF measurements.</p></li><li><p style=\"min-height:1.5em\">Perform pre-compliance and compliance-support measurements, including EMC and thermal testing.</p></li><li><p style=\"min-height:1.5em\">Test antennas, both standalone and integrated on systems.</p></li><li><p style=\"min-",
-    "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/rf-test-validation-engineer-paris-184101",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-18T00:40:27+00:00",
-    "tags": [
-      "R&D"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Application Operations Engineer (Adcubum Syrius)",
-    "company": "Coopers Group AG",
-    "location": "Z\u00fcrich",
-    "description": "<p>................</p><p>F\u00fcr unseren Kunden aus der <strong>Versicherungsbranche</strong> in <strong>Luzern</strong>, suchen wir eine:n erfahrene:n <strong>Application Operations Engineer (Adcubum Syrius).</strong></p><p>Du unterst\u00fctzt das bestehende Betriebsteam bei Syrius-Installationen auf verschiedenen Integrationsumgebungen, im operativen Applikationsbetrieb, beim technischen Troubleshooting sowie bei der Weiterentwicklung und Optimierung bestehender Automatisierungsl\u00f6sungen.</p><p><strong>Deine Aufgaben:</strong></p><ul><li>Deployment, Installation und Betrieb von Adcubum Syrius</li><li>Durchf\u00fchrung und Begleitung von Syrius-Installationen auf verschiedenen Integrationsketten</li><li>Administration und Betrieb von WebLogic und Tomcat</li><li>Selbstst\u00e4ndige Analyse und Behebung technischer St\u00f6rungen (Troubleshooting)</li><li>Analyse und Bearbeitung von Fehlern im Applikationsbetrieb</li><li>Erstellung und Anpassung von Skripten mit Bash und Python</li><li>Pflege, Optimierung und Weiterentwicklung bestehender Automatisierungen</li><li>Umsetzung von Automatisierungen mit Chef und Ansible</li><li>Unterst\u00fctzung und Anpassung bestehender Jenkins-Pipelines</li></ul><p> </p><p><strong>Dein Profil:</strong></p><ul><li>Erfahrung im Betrieb und Deployment von Applikationen, idealerweise mit Adcubum Syrius</li><li>Gute Kenntnisse in WebLogic und/oder Tomcat</li><li>Erfahrung mit Bash- und/oder Python-Scripting</li><li>Kenntnisse in Automatisierung mit Chef und/oder Ansible</li><li>Erfahrung mit Jenkins und CI/CD-Pipelines</li><li>Selbstst\u00e4ndige und strukturierte Arbeitsweise</li><li>Ausgepr\u00e4gte Troubleshooting-F\u00e4higkeiten</li><li>Sehr gute Deutschkenntnisse</li></ul><p>Find more <a href=\"https://www.arbeitnow.ch/english-speaking-jobs\">English Speaking Jobs in Switzerland</a> on Arbeitnow</a>",
-    "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/application-operations-engineer-adcubum-syrius-zurich-8234",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-18T10:01:32+00:00",
-    "tags": [
-      "System and Network Administration"
+      "Software Engineering eyonis"
     ],
     "match_score": 2,
     "matched_skills": [
