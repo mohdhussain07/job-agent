@@ -1,56 +1,38 @@
 [
   {
-    "title": "SDE II Frontend (Contract)",
-    "company": "Netomi",
-    "location": "Canada Only",
-    "description": "<div><strong>About the Company:</strong></div>\n<div><span>Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.\u00c2\u00a0</span></div>\n<div>\u00c2\u00a0</div>\n<div><span>Want to be part of the AI revolution and transform how the world\u00e2\u0080\u0099s largest global brands do business? Join us!</span></div><div>We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.</div><h4>Responsibilities:</h4><div>\n\nOwnership of key UI modules\nOwn front-end build and test systems\nEnsure the technical feasibility of UI/UX designs and implement them.\nTranslating designs and wireframes into high-quality code\nBuilding reusable components and front-end libraries for future use\u00c2\u00a0\nWorking with Backend, Data Science and DevOps engineers for API implementation and design.\nOptimize UI application for optimal performance and scalability\n\n</div><h4>Requirements:</h4><div>\n\n3-6 years experience in building UI heavy features, preferably for a highly used B2B SaaS application\nMastery of JavaScript or TypeScript, HTML5 and CSS3\nHands-on experience with <a href=\"http://vue.js/\">Vue.js</a> or React.\nKnowledge of NodeJS as a backend for web applications is a plus\nGreat knowledge of common web services technologies such REST and Web Hooks.\nExperience with one or more unit, component and integration testing tools such as Jasm",
-    "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-17T06:40:06+00:00",
+    "title": "Data Engineer \u2013 Databricks (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Munich",
+    "description": "<p>Du begeisterst Dich f\u00fcr moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und m\u00f6chtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?</p><p>Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterst\u00fctzt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks</p></li><li><p>Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen</p></li><li><p>Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen</p></li><li><p>Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows</p></li><li><p>Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverl\u00e4ssigkeit</p></li><li><p>Unterst\u00fctzung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines</p></li><li><p>Mitgestaltung technischer L\u00f6sungsans\u00e4tze und moderner Datenarchitekturen</p></li><li><p>Enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung im Data Engineering</p></li><li><p>Praktische Projekterfahrung mit Databricks und A",
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-munich-283400",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-22T11:01:08+00:00",
     "tags": [
-      "programming"
+      "Data Processing",
+      "Data Engineer"
     ],
     "match_score": 4,
     "matched_skills": [
-      "JavaScript",
-      "React"
+      "Python",
+      "SQL"
     ]
   },
   {
-    "title": "Werkstudent (m/w/d) - IT Consulting & KI",
-    "company": "MGRP",
+    "title": "Data Engineer \u2013 Databricks (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
     "location": "Frankfurt am Main",
-    "description": "<p>MGRP ist eine Management-Beratungsboutique f\u00fcr IT-Strategie und Sourcing auf stabilem Wachstumskurs \u2013 erfolgreiche Projekte und Kundenzufriedenheit best\u00e4tigen MGRP seit \u00fcber 10 Jahren.</p>\n<h2>Aufgaben</h2>\n<ul>\n<li>Einblick in reale Digitalisierungs- und AI-Projekte sowie Mitarbeit an innovativen Themen wie Agentic AI und Automatisierung</li>\n<li>Unterst\u00fctzung bei der Entwicklung und Umsetzung von Automatisierungs-Workflows (z. B. mit Tools wie n8n)</li>\n<li>Mitarbeit an AI-Use-Cases (z. B. Agentensysteme, Prompt Engineering, Datenanalyse)</li>\n<li>Analyse und Optimierung von Gesch\u00e4ftsprozessen</li>\n<li>Unterst\u00fctzung bei der technischen Umsetzung (z. B. kleine Skripte, APIs, Datenverarbeitung)</li>\n<li>Vorbereitung von Workshops und Pr\u00e4sentationen f\u00fcr Kunden</li>\n<li>Schnittstelle zwischen Fachbereich und IT</li>\n</ul>\n<h2>Qualifikation</h2>\n<ul>\n<li>Studium der Wirtschaftsinformatik, Informatik, BWL mit IT-Bezug oder vergleichbar</li>\n<li>Erste Erfahrung im oder Interesse an Projektmanagement</li>\n<li>Grundverst\u00e4ndnis von Programmierung (z. B. Python, JavaScript oder \u00e4hnliche)</li>\n<li>Interesse an K\u00fcnstlicher Intelligenz, Automatisierung und digitalen Gesch\u00e4ftsmodellen</li>\n<li>Erste Erfahrungen mit Tools/APIs/No-Code sind ein Plus (z. B. n8n, Zapier, REST APIs), ebenso wie Erfahrung mit AI-Tools (z. B. LLMs, Prompting, Automations)</li>\n<li>Analytisches Denken und Verst\u00e4ndnis f\u00fcr betriebswirtschaftliche Zusammenh\u00e4nge</li>\n<li>Eigenst\u00e4ndige, strukturierte Arbeitsweise</li>\n<li>Kommunikationsstark mit flie\u00dfender Ausdrucksweise in Deutsch (C1) und Englisch </li>\n<li>Hohes Ma\u00df an Selbstst\u00e4ndigkeit und Teamf\u00e4higkeit</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Offene Unternehmenskultur, flache Hierarchien und Zusammenarbeit auf Augenh\u00f6he</li>\n<li>Mobiles Arbeiten</li>\n<li>Flexible Zeiteinteilung und eine 4,5 Tage-Woche f\u00fcr die perfekte Work-Life-Balance</li>\n<li>Beste (Homeoffice) Ausstattung</li>\n<li>Permanente Aus- und Weiterbildung sowie 360\u2018 Feedback-Kultur</li>\n<li>",
-    "url": "https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394",
+    "description": "<p>Du begeisterst Dich f\u00fcr moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und m\u00f6chtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?</p><p>Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterst\u00fctzt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks</p></li><li><p>Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen</p></li><li><p>Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen</p></li><li><p>Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows</p></li><li><p>Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverl\u00e4ssigkeit</p></li><li><p>Unterst\u00fctzung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines</p></li><li><p>Mitgestaltung technischer L\u00f6sungsans\u00e4tze und moderner Datenarchitekturen</p></li><li><p>Enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung im Data Engineering</p></li><li><p>Praktische Projekterfahrung mit Databricks und A",
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-frankfurt-am-main-381467",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-21T09:00:54+00:00",
+    "posted_at": "2026-12-22T11:01:07+00:00",
     "tags": [
-      "Consulting",
-      "Engineering"
+      "Data Processing",
+      "Data Engineer"
     ],
     "match_score": 4,
     "matched_skills": [
       "Python",
-      "JavaScript"
-    ]
-  },
-  {
-    "title": "Full Stack Engineer - London - Theodo UK",
-    "company": "Theodo",
-    "location": "London",
-    "description": "<div>&nbsp;</div>\n<div><span style=\"font-size: 16pt;\">Role Mission</span></div>\n<div><span style=\"font-size: 9pt;\">From day one, you will be given the opportunity to engage directly with clients including CEO\u2019s and co-founders to understand their needs and deliver bespoke solutions.&nbsp; You\u2019ll dive straight into hands-on learning, guided by experienced developers who will mentor you and set you up to manage your own projects.&nbsp; As you grow, you\u2019ll take on more responsibility, mentor junior developers and become an essential technical advisor within your team.&nbsp; You\u2019ll thrive on solving complex problems, continuously expanding your technical skills and tackling new challenges.&nbsp;</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 9pt;\">You will work as a </span><strong style=\"font-size: 9pt;\">Full Stack Developer</strong><span style=\"font-size: 9pt;\"> working on creating innovative web and mobile applications for our clients, working as part of a small, dynamic team of developers.&nbsp; You\u2019ll collaborate closely with agile and technical coaches to build scalable solutions using cutting edge technologies.&nbsp;</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16pt;\">Skills&nbsp;</span></div>\n<div>* <a rel=\"noopener noreferrer\" href=\"http://react.js\" style=\"font-size: 9pt;\" class=\"postings-link\">React.JS</a><span style=\"font-size: 9pt;\"> or React Native&nbsp;</span></div>\n<div>* <a rel=\"noopener noreferrer\" href=\"http://node.js\" style=\"font-size: 9pt;\" class=\"postings-link\">Node.Js</a><span style=\"font-size: 9pt;\"> (javascript/Typescript) or Python&nbsp;Proven </span></div>\n<div><span style=\"font-size: 9pt;\">* Ability to work directly with stakeholders&nbsp;</span></div>\n<div><span style=\"font-size: 9pt;\">* Strong communication skills and comfortable working in cross-functional teams&nbsp;</span></div>\n<div><span style=\"font-size: 9pt;\">* Stem or Computer Science Degree or comparative experience&nbsp;</span></div>\n<div>&nbsp;</div>\n<di",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-20T21:07:47+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "Python",
-      "JavaScript",
-      "React",
-      "Agile"
+      "SQL"
     ]
   },
   {
@@ -88,13 +70,61 @@
     ]
   },
   {
-    "title": "Software Developer - Fokus Secure Software Development (m/w/d)",
-    "company": "isento GmbH",
-    "location": "Nuremberg",
-    "description": "<p><strong>Deine Rolle</strong></p>\n<p>Sicherheit ist f\u00fcr uns bei isento ein fester Bestandteil exzellenter Software-Architektur: Wir entwickeln gesch\u00e4ftskritische Web- und Cloudanwendungen, die im Alltag zuverl\u00e4ssig funktionieren und von Grund auf gesch\u00fctzt sind.</p>\n<p>Als Software Developer mit Fokus Secure Software Development entwickelst Du in unseren Projekten aktiv mit Java, Spring Boot, Python oder Angular. Gleichzeitig \u00fcbernimmst Du eine tragende Rolle f\u00fcr den internen Wissensaufbau: Du besch\u00e4ftigst Dich mit modernen Sicherheitsaspekten, teilst Best Practices mit Kolleginnen und Kollegen und wirkst an zukunftsweisenden Themen wie der sicheren Entwicklung und dem Schutz von KI-Systemen und LLMs mit.</p>\n<p>Dich erwarten eingespielte isento-Teams, flache Hierarchien und der Freiraum, eigene Ideen einzubringen und das Thema Software-Sicherheit im gesamten Unternehmen aktiv mitzugestalten.</p>\n<h2>Aufgaben</h2>\n<p><strong>Deine Aufgaben bei isento</strong></p>\n<ul>\n<li>Du konzipierst und entwickelst im Team moderne und sichere Softwarel\u00f6sungen im Cloud- und Webumfeld auf Basis von Java, Spring Boot und Angular</li>\n<li>Verst\u00e4ndlicher Code, automatisierte Tests, gegenseitige Code Reviews und Pair Programming geh\u00f6ren dabei genauso zu Deinem Alltag wie das gemeinsame Finden der besten technischen L\u00f6sung</li>\n<li>In Deinem Team bist Du Ansprechpartner f\u00fcr sichere Softwarel\u00f6sungen und unterst\u00fctzt auch andere Teams bei Fragen rund um Secure Coding und Sicherheitsanalysen</li>\n<li>Du bringst Dein Know-how aktiv bei isento ein: Du gestaltest interne Tech-Sessions, sensibilisierst f\u00fcr aktuelle Bedrohungen und etablierst Best Practices im AlltagDu besch\u00e4ftigst Dich mit modernen Trends rund um Application Security, DevSecOps sowie dem sicheren und datenschutzkonformen Einsatz von KI-Systemen</li>\n</ul>\n<h2>Qualifikation</h2>\n<p><strong>Das bringst Du mit</strong></p>\n<ul>\n<li>Mehrj\u00e4hrige Praxiserfahrung in der Softwareentwicklung mit Java sowie ein gutes Verst\u00e4ndnis f\u00fcr m",
-    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-fokus-secure-software-development-nuremberg-196731",
+    "title": "Generative AI Engineer (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Frankfurt am Main",
+    "description": "<p>Du m\u00f6chtest mit AI nicht nur experimentieren, sondern innovative Anwendungen entwickeln, die einen echten Mehrwert schaffen? Du begeisterst Dich f\u00fcr GenAI, LLMs und moderne Softwareentwicklung?</p><p>Dann gestalte gemeinsam mit uns die n\u00e4chste Generation intelligenter Anwendungen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als AI Engineer mit Schwerpunkt GenAI entwickelst Du gemeinsam mit unseren Consultants innovative AI-L\u00f6sungen und begleitest unsere Kunden von der ersten Idee bis zum produktiven Einsatz.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Konzeption, Entwicklung und Implementierung von AI-Anwendungen mit Schwerpunkt GenAI und LLMs</p></li><li><p>Integration von AI-Modellen in bestehende Anwendungen, Gesch\u00e4ftsprozesse und Systemlandschaften</p></li><li><p>Entwicklung intelligenter AI-Assistenten, Chatbots und AI Agents</p></li><li><p>Implementierung und Optimierung von RAG-Ans\u00e4tzen und Prompt Engineering</p></li><li><p>Aufbereitung und Integration relevanter Daten f\u00fcr AI-Anwendungen</p></li><li><p>Evaluation, Optimierung und Qualit\u00e4tssicherung von AI-Modellen und Anwendungen</p></li><li><p>Deployment und Weiterentwicklung von AI-L\u00f6sungen in Cloud- und On-Premise-Umgebungen</p></li><li><p>Mitgestaltung technischer Architekturen sowie enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im Bereich Informatik, Data Science, AI oder eine vergleichbare Qualifikation</p></li><li><p>Praktische Erfahrung in der Softwareentwicklung, im AI Engineering, ML Engineering oder einem vergleichbaren technischen Bereich</p></li><li><p>Gute Programmierkenntnisse in Python</p></li><li><p>Praktische Erfahrung mit GenAI, LLMs oder der ",
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/generative-ai-engineer-frankfurt-am-main-225423",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-21T08:31:02+00:00",
+    "posted_at": "2026-12-22T11:31:27+00:00",
+    "tags": [
+      "Data Scientist"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Java Fullstack Developer \u2013 Camunda (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Munich",
+    "description": "<p>Willkommen bei CBTW! Wir sind ein innovatives Team mit \u00fcber 3.000 Mitarbeitern in 21 L\u00e4ndern und f\u00fchrend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.</p><p>Du m\u00f6chtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeisterst Dich f\u00fcr Java, Spring Boot und Camunda und m\u00f6chtest komplexe Gesch\u00e4ftsprozesse technisch gestalten?</p><p>Dann entwickle gemeinsam mit uns digitale L\u00f6sungen, die Unternehmen effizienter und zukunftsf\u00e4higer machen!</p><h2>Aufgaben</h2><p>Als Java Fullstack Developer mit Schwerpunkt Camunda entwickelst Du moderne Anwendungen und automatisierst komplexe Gesch\u00e4ftsprozesse f\u00fcr unsere Kunden.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung und Weiterentwicklung anspruchsvoller Anwendungen mit Java und Spring Boot</p></li><li><p>Modellierung, Implementierung und Automatisierung von Gesch\u00e4ftsprozessen mit Camunda und BPMN</p></li><li><p>Integration von Camunda in bestehende Anwendungen und Systemlandschaften</p></li><li><p>Entwicklung moderner Frontend- und Backend-Komponenten</p></li><li><p>Konzeption und Implementierung von REST APIs und technischen Schnittstellen</p></li><li><p>Optimierung bestehender Anwendungen und Prozesslandschaften</p></li><li><p>Sicherstellung hoher Softwarequalit\u00e4t durch automatisierte Tests und Code Reviews</p></li><li><p>Enge Zusammenarbeit mit Kunden, Fachbereichen und agilen Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT-Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung in der Java-Entwicklung</p></li><li><p>Fundierte Kenntnisse in Spring Boot</p></li><li><p>Praktische Projekterfahrung mit Camunda und BPMN</p></li><li><p>Erfahrung mit modernen Frontend-Technologien wie Angular oder React</p></li><li><p>Kenntnisse in REST APIs sowie relationalen oder NoSQL-Datenbanken</p></li><li><p>Verst\u00e4ndnis ",
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-munich-212216",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-22T10:31:30+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "React"
+    ]
+  },
+  {
+    "title": "Java Fullstack Developer \u2013 Camunda (m/w/d)",
+    "company": "Collaboration Betters The World GmbH",
+    "location": "Frankfurt am Main",
+    "description": "<p>Willkommen bei CBTW! Wir sind ein innovatives Team mit \u00fcber 3.000 Mitarbeitern in 21 L\u00e4ndern und f\u00fchrend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.</p><p>Du m\u00f6chtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeisterst Dich f\u00fcr Java, Spring Boot und Camunda und m\u00f6chtest komplexe Gesch\u00e4ftsprozesse technisch gestalten?</p><p>Dann entwickle gemeinsam mit uns digitale L\u00f6sungen, die Unternehmen effizienter und zukunftsf\u00e4higer machen!</p><h2>Aufgaben</h2><p>Als Java Fullstack Developer mit Schwerpunkt Camunda entwickelst Du moderne Anwendungen und automatisierst komplexe Gesch\u00e4ftsprozesse f\u00fcr unsere Kunden.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung und Weiterentwicklung anspruchsvoller Anwendungen mit Java und Spring Boot</p></li><li><p>Modellierung, Implementierung und Automatisierung von Gesch\u00e4ftsprozessen mit Camunda und BPMN</p></li><li><p>Integration von Camunda in bestehende Anwendungen und Systemlandschaften</p></li><li><p>Entwicklung moderner Frontend- und Backend-Komponenten</p></li><li><p>Konzeption und Implementierung von REST APIs und technischen Schnittstellen</p></li><li><p>Optimierung bestehender Anwendungen und Prozesslandschaften</p></li><li><p>Sicherstellung hoher Softwarequalit\u00e4t durch automatisierte Tests und Code Reviews</p></li><li><p>Enge Zusammenarbeit mit Kunden, Fachbereichen und agilen Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT-Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung in der Java-Entwicklung</p></li><li><p>Fundierte Kenntnisse in Spring Boot</p></li><li><p>Praktische Projekterfahrung mit Camunda und BPMN</p></li><li><p>Erfahrung mit modernen Frontend-Technologien wie Angular oder React</p></li><li><p>Kenntnisse in REST APIs sowie relationalen oder NoSQL-Datenbanken</p></li><li><p>Verst\u00e4ndnis ",
+    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-frankfurt-am-main-225361",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-22T10:31:29+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "React"
+    ]
+  },
+  {
+    "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
+    "company": "1KOMMA5\u02da",
+    "location": "Berlin",
+    "description": "<h2>1KOMMA5\u00b0</h2>\n<p>Bei <strong>1KOMMA5\u00b0</strong> verfolgen wir eine Vision: <strong>Living on wind and sunlight forever for free</strong>. Daf\u00fcr bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?<br>Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, W\u00e4rmepumpe und E-Mobilit\u00e4t denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt \u2013 in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verf\u00fcgbar und besonders g\u00fcnstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. \u00dcber 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.   </p>\n<p><strong>Du willst Verantwortung \u00fcbernehmen und L\u00f6sungen bauen, die wirklich z\u00e4hlen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen.</strong></p>\n<h2>Deine Position</h2>\n<ul>\n<li><strong>Automatisierungs-Pipelines:</strong> Du baust in Windmill (TypeScript/Python) Automatisierungen vom Prototyp bis in die Produktion, die OS, CRM, BigQuery und den E-Mail-Versand \u00fcber APIs verbinden.</li>\n<li><strong>KI-Agenten & LLM-Flows:</strong> Du entwickelst KI-Agenten und LLM-Workflows \u2013 unter anderem f\u00fcr Dokumentenpr\u00fcfung, Datenextraktion und Kundenkommunikation \u2013 inklusive der Anbindung \u00fcber MCP.</li>\n<li><strong>Prozessanalyse & -design:</strong> Du nimmst Abl\u00e4ufe gemeinsam mit dem Auftragsmanagement und den Standorten auf und \u00fcbersetzt diese in automatisierbare Schritte.</li>\n<li><strong>Qualit\u00e4tssicherung & Betrieb:</strong> Du stellst den laufenden Betrieb durch Monitoring, Fehleranalyse, Tests und Code-Reviews im gemeinsamen Workspace sicher.</li>\n<li><strong>End-to-End-Verantwortung:</strong> Du verantwortest eigene Module von der Anforderungsdefinition bis zum Rollout \u2013 inklusive Wirkungsmessung, Dokumentation und \u00dcbergabe.</li>\n</ul>\n<h2>Dein Profil<",
+    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-187434",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-22T10:31:28+00:00",
     "tags": [
       "Software Development"
     ],
@@ -104,68 +134,37 @@
     ]
   },
   {
-    "title": "DevOps Engineer (m/w/d)",
-    "company": "Skaylink",
-    "location": "Leipzig, Sachsen",
-    "description": "<div>Als&nbsp;<strong>DevOps Engineer (m/w/d)</strong> verantwortest du die Architektur, Automatisierung und kontinuierliche Verbesserung unserer AWS-Umgebungen und entwickelst skalierbare L\u00f6sungen, die echten Business Impact erzeugen.</div><br><strong>Was du bei uns machst </strong><br>\n<li>Du entwirfst und implementierst <strong>skalierbare, sichere und hochverf\u00fcgbare Plattformarchitekturen auf AWS</strong> und anderen Cloud Providern und definierst Standards, Referenzarchitekturen und Best Practices.</li>\n<li>Du entwickelst und betreibst <strong>Plattform-Services wie Networking, IAM, Compute, Storage, Container und Serverless.</strong></li>\n<li>Du treibst<strong> Automatisierung</strong> konsequent voran und entwickelst <strong>Infrastructure-as-Code-L\u00f6sungen</strong> (Terraform, CloudFormation, CDK) sowie <strong>Self-Service-Frameworks.</strong></li>\n<li>Du gestaltest und optimierst <strong>CI/CD-Pipelines, integrierst Security-, Compliance- und Quality-Checks</strong> und implementierst moderne Deployment-Strategien (Blue/Green, Canary, Rolling).</li>\n<li>Du entwickelst zentrale Automatisierungs-Tools und Plattformkomponenten in&nbsp;<strong>Python, erstellst APIs, CLI-Tools und wiederverwendbare Bibliotheken und nutzt AWS SDKs (boto3)</strong> effizient.</li>\n<li>Du stellst die <strong>Zuverl\u00e4ssigkeit, Skalierbarkeit und Performance der Plattform</strong> sicher und implementierst Monitoring, Observability sowie automatisierte Incident- und Recovery-Prozesse.</li>\n<br><strong>Wann du zu uns passt </strong><br>\n<li>Du bringst mehrj\u00e4hrige Erfahrung in der <strong>Architektur, Entwicklung und Optimierung von AWS-Plattformen</strong> mit.</li>\n<li>Du hast fundiertes Wissen in <strong>Infrastructure as Code, Automatisierung und DevOps-Praktiken.</strong></li>\n<li>Du bist sicher im <strong>Aufbau und Betrieb von Plattform-Services</strong> sowie CI/CD-Pipelines und Deployment-Strategien.</li>\n<li>Du verf\u00fcgst \u00fcber <strong>gute Programmierkenntnisse in Python</stron",
-    "url": "https://www.arbeitnow.com/jobs/companies/skaylink/devops-engineer-leipzig-sachsen-350520",
+    "title": "Software\u00adentwickler (m/w/d) - AI",
+    "company": "COPA Systeme GmbH & Co. KG",
+    "location": "Wesel",
+    "description": "<p>Wir sind COPA, das f\u00fchrende Beratungs- und Softwarehaus f\u00fcr die Getr\u00e4nkewirtschaft. Seit \u00fcber 40 Jahren vertrauen Kunden aus der Getr\u00e4nkebranche auf unsere branchenspezifischen L\u00f6sungen.</p><p style=\";\"></p><p><em><span style=\"color: #e24512\">Du willst nicht nur \u00fcber KI reden, sondern sie in ein echtes Produkt bringen? Dich reizt die Frage, wie aus einem Sprachmodell eine verl\u00e4ssliche Anwendung wird: mit Agenten, Werkzeugen und sauberer Architektur. Ob Du am Anfang Deiner Karriere stehst oder schon einige Jahre Erfahrung mitbringst, ist f\u00fcr uns zweitrangig. Freue Dich auf ein junges Produkt, ein dynamisches Team mit wenig Hierarchie und viel Gestaltungsspielraum.</span></em></p><p style=\";\"></p><p><strong><span style=\"font-size: 1.3em\"><span style=\"color: #e24512\">DEINE Aufgabe ist es...</span></span></strong><br /></p><ul><li><p>Unser KI-Produkt <a rel=\"noopener\" target=\"_blank\" href=\"http://drink.AI\">drink.AI</a> weiterzuentwickeln, von der Idee bis zum Einsatz beim Kunden</p></li><li><p>Agentenbasierte KI-L\u00f6sungen mit modernen Microsoft-Technologien in .NET zu entwickeln und Sprachmodelle samt Tool-Calling anzubinden</p></li><li><p>Fullstack zu arbeiten: C#, MS SQL und Blazor, vom Datenzugriff bis zur Oberfl\u00e4che</p></li><li><p>Mit Clean Code, Tests und Code Reviews f\u00fcr wartbare und sichere Software zu sorgen</p></li><li><p>Eng mit Fachentwicklern, Produktverantwortlichen und Kunden zusammenzuarbeiten</p></li></ul><br /><br /><p><strong><span style=\"font-size: 1.3em\"><span style=\"color: #e24512\">DICH zeichnet folgendes aus...</span></span></strong></p><ul><li><p>Abgeschlossenes Studium der Informatik oder eine vergleichbare Ausbildung</p></li><li><p>Gute Kenntnisse in C# und .NET, als Berufseinsteiger oder mit Berufserfahrung</p></li><li><p>Grundlegende Erfahrung mit KI in der Softwareentwicklung (z. B. Coding-Assistenten oder LLM-APIs)</p></li><li><p>Erfahrung mit relationalen Datenbanken (idealerweise MS SQL) und Entity Framework</p></li><li><p>Erste Erfahrun",
+    "url": "https://www.arbeitnow.com/jobs/companies/copa-systeme-gmbh-co-kg/softwareentwickler-ai-wesel-185054",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-21T03:27:07+00:00",
+    "posted_at": "2026-12-22T10:20:09+00:00",
     "tags": [
-      "Managed Cloud Services"
+      "Internet and software",
+      "high school coursework"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "Software Tester (m/w/d)",
+    "company": "MY Humancapital GmbH",
+    "location": "Munich",
+    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>M\u00fcnchen</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Software Tester (m/w/d)</strong>. Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet.</p><h3>Aufgaben</h3><ul><li>Als Software Tester (m/w/d) planen und f\u00fchren Sie manuelle und automatisierte Tests durch</li><li>Dabei analysieren Sie Anforderungen und leiten daraus strukturierte Testf\u00e4lle ab</li><li>Sie entwickeln und pflegen Testkonzepte sowie automatisierte Tests</li><li>Die Erfassung, Beschreibung und Weiterverfolgung von Softwarefehlern geh\u00f6rt zu Ihrem Aufgabenbereich</li><li>Dar\u00fcber hinaus arbeiten Sie eng mit der Entwicklung an der Qualit\u00e4tsverbesserung zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein abgeschlossenes Studium, wie Informatiker (m/w/d), Softwareentwickler (m/w/d) oder Wirtschaftsinformatiker (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Software Tester (m/w/d) oder Test Engineer (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in Programmiersprachen wie Java, C++ oder Python mit</li><li>Sichere Kenntnisse in Deutsch und Englisch bringen Sie mit</li><li>Teamgeist, kommunikative St\u00e4rke und eine sorgf\u00e4ltige Arbeitsweise zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Eine gesunde Work-Life-Balance wird gro\u00dfgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen k\u00f6nnen</li><li><strong>Positive Arbeitsatmosph\u00e4re</strong>: Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur</li><li><strong>Einarbeitung</strong>: Dank einer strukturierten Einarbeitung lernen Sie Ihr neues Aufgabengebiet Step-by-Step kennen, sodass Sie schnell eigenst\u00e4ndig arbeiten</li><li><strong>Tarifvertrag</strong>: Profitieren Sie gem\u00e4\u00df Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen</li><li><strong>Langfristigkeit</strong>: Das Team strebt nach einer langfristigen Zusammenarbeit und sucht lan",
+    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-22T08:30:50+00:00",
+    "tags": [
+      "Quality Assurance",
+      "Inspection"
     ],
     "match_score": 2,
     "matched_skills": [
       "Python"
-    ]
-  },
-  {
-    "title": "Azure Cloud Architect (m/w/d)",
-    "company": "Skaylink",
-    "location": "Hamburg",
-    "description": "<div>Du m\u00f6chtest komplexe Azure-L\u00f6sungen mit PaaS, IaaS und Containerdiensten entwickeln? Als Cloud-Architect in unserem Team wirst du fortschrittliche Cloud-L\u00f6sungen auf Azure entwerfen und entwickeln. Wir setzen auf agile Arbeitsmethoden, DevOps und testgetriebene Entwicklung.</div>\n<div>&nbsp;</div>\n<div>Als technische/r Expert*in verstehst du die Kundenanforderungen und setzt diese ins technische Design um. Dabei stellst du sicher, dass unsere Projekte sichere, skalierbare und zuverl\u00e4ssige Azure-L\u00f6sungen liefern.</div><br><strong>Was du bei uns machst</strong><br><div>\n\n<li>Du konzipierst und entwickelst fortschrittliche <strong>Cloud-L\u00f6sungen</strong> in <strong>Azure</strong>.</li>\n<li>Durch deine Erfahrung nimmst du ma\u00dfgeblich Einfluss auf <strong>Brownfield- und Greenfield-Projekte</strong>.</li>\n<li>In unseren Projekten wendest du <strong>DevOps-Prinzipien</strong> und Infrastructure as Code sicher an.</li>\n<li>Regelm\u00e4\u00dfig ber\u00e4tst du unsere <strong>Kunden</strong> zu passenden Architekturen und&nbsp; Azure-Diensten.</li>\n<li>Du begleitest unsere Projekte von Anfang an: Angefangen in der <strong>Pre-Sales </strong>Phase bis hin zur erfolgreichen <strong>Implementierung</strong>.</li>\n\n</div><br><strong>Wann du zu uns passt</strong><br><div>\n\n<li>Du hast mehrj\u00e4hrige Erfahrung im <strong>Architekturdesign</strong> und mit Azure PaaS-/Iaas-/Container-Diensten.</li>\n<li>Du bist in der Lage, <strong>Gesch\u00e4ftsanforderungen</strong> des Kunden in technische Architekturen zu \u00fcbersetzen.</li>\n<li>Du hast bereits <strong>Kund*innen</strong> zu Azure-Dienste hinsichtlich Funktionalit\u00e4t, Sicherheit, Skalierung und Betriebszeit <strong>beraten</strong>.</li>\n<li>Mit&nbsp;<strong>Azure&nbsp;DevOps</strong>, automatisierten Pipelines und&nbsp;<strong>Infrastructure&nbsp;as Code</strong> bist du bestens vertraut und wirkst proaktiv im Entwicklungsprozess mit.</li>\n<li>Du bist in der Lage, technische Meetings zu leiten und unseren Kunden die Fortschritte verst\u00e4ndlich zu pr\u00e4se",
-    "url": "https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-21T03:27:07+00:00",
-    "tags": [
-      "Azure Professional Services"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Agile",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Full Stack Engineer",
-    "company": "Kpler",
-    "location": "United Kingdom",
-    "description": "<div><span style=\"font-size: 16px;\">At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 experts from 69 countries works tirelessly to transform intricate data into actionable strategies, ensuring our clients stay ahead in a dynamic market landscape. Join us to leverage cutting-edge innovation for impactful results and experience unparalleled support on your journey to success.</span></div>\n<div>&nbsp;</div><div><br></div><div>\n<h4 data-path-to-node=\"6\">About the Role</h4>\n<p data-path-to-node=\"7\" id=\"p-rc_d9ef45257cf4d4b1-98\"><span data-path-to-node=\"7,0\">As a Mid Full-Stack Engineer at Kpler, you will play a pivotal role in building and scaling the core systems and internal tools that power our product ecosystem</span><span data-path-to-node=\"7,1\"><sup></sup></span><span data-path-to-node=\"7,2\">. Working across the full software stack, you will construct resilient PHP backend services\u2014including our Stripe-driven payments and subscription billing infrastructure\u2014while crafting responsive, user-friendly frontend interfaces with React and TypeScript</span><span data-path-to-node=\"7,3\"><sup></sup></span><span data-path-to-node=\"7,4\">. Partnering closely with Product, Finance, Revenue Operations, and CRM teams, your work will directly optimize operational workflows and elevate the experience of our global users</span><span data-path-to-node=\"7,5\"><sup></sup></span><span data-path-to-node=\"7,6\">.</span></p>\n</div><br><strong>Key Responsibilities</strong><br><div>\n<h4 data-path-to-node=\"8\">Key Responsibilities</h4>\n\n<li>\n<p data-path-to-node=\"9,0,0\" id=\"p-rc_d9ef45257cf4d4b",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-21T03:27:09+00:00",
-    "tags": [
-      "IT"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Product Engineer",
-    "company": "Lupa Pets",
-    "location": "London",
-    "description": "<p style=\"min-height:1.5em\"><strong>About Us</strong><br /><br />Lupa is building a category defining product the industry has never seen before.</p><p style=\"min-height:1.5em\">We're the AI-native operating system for veterinary practices and pet parents, replacing the fragmented, clunky systems vets have tolerated for years with a single intelligent platform for scheduling, client communication, clinical documentation, and AI-driven care guidance. Practices run more efficiently, vets get back to doing what they love, and pet parents feel more connected to their animals' health than ever.</p><p style=\"min-height:1.5em\">The traction speaks for itself: founded in 2023 and already one of Europe's top 100 AI startups, with a team of 50 people, 10x growth in twelve months, the UK market leader, and now charging hard into the US and Europe. We have $25M in funding, 1M+ pets on the platform, and a buzzing HQ in Paddington, London. We've attracted exceptional people from the likes of Palantir, Google, DeepMind, BCG, Meta, and AWS and we're just getting started.</p><p style=\"min-height:1.5em\">This is a rare chance to join a rocket ship at exactly the right moment and we're looking for exceptional people to help us fly it.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>In this role, you will:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Own features end-to-end across the full stack (you could be leaning either frontend or backend), from API design to React interfaces to database migrations</p></li><li><p style=\"min-height:1.5em\">Ship real, user-facing product that reaches vets and pet owners every single day</p></li><li><p style=\"min-height:1.5em\">Help shape how the engineering team works as we scale.. Early hires leave fingerprints here</p></li><li><p style=\"min-height:1.5em\">Collaborate closely with product and design, moving fast and debating well</p></li><li><p style=\"min-height:1.5em\">Take on real ownership and responsi",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/product-engineer-london-429607",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-20T18:40:15+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
     ]
   }
 ]
