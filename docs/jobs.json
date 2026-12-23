@@ -1,15 +1,15 @@
 [
   {
-    "title": "Data Engineer \u2013 Databricks (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Munich",
-    "description": "<p>Du begeisterst Dich f\u00fcr moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und m\u00f6chtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?</p><p>Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterst\u00fctzt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks</p></li><li><p>Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen</p></li><li><p>Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen</p></li><li><p>Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows</p></li><li><p>Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverl\u00e4ssigkeit</p></li><li><p>Unterst\u00fctzung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines</p></li><li><p>Mitgestaltung technischer L\u00f6sungsans\u00e4tze und moderner Datenarchitekturen</p></li><li><p>Enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung im Data Engineering</p></li><li><p>Praktische Projekterfahrung mit Databricks und A",
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-munich-283400",
+    "title": "Analyst / Associate QIS Markets Solutions",
+    "company": "Solactive AG",
+    "location": "Frankfurt am Main",
+    "description": "<h2>Company Description</h2>\n<p>Solactive AG is a FinTech company operating globally and growing at a fast pace, headquartered in Frankfurt. Since 2007, we develop tailor-made and multi-asset class index solutions for ETFs and other index-linked investment products for the leading global investment banks and asset managers as our clients. Flexibility, efficiency and the highest quality are at the heart and soul of our business philosophy. We are now hiring!\u200b</p>\n<h2>Job Overview</h2>\n<p>The QIS Market Solutions team is Solactive\u2019s center of excellence for quantitative strategies. It manages the end-to-end lifecycle of systematic index strategies across multiple asset classes, combining quantitative finance, data engineering, and software development. The team develops and maintains quantitative models, builds and improves the infrastructure supporting daily index operations, and works directly with institutional clients on technical and operational matters. Operating across Solactive\u2019s offices in Frankfurt, Toronto, and Hong Kong, the team combines quantitative expertise with hands-on development and client engagement.</p>\n<h2>Your Tasks</h2>\n<ul>\n<li>Support the development, implementation, and maintenance of quantitative models for the QIS business.</li>\n<li>Develop and maintain quantitative tools and automated workflows to improve daily index operations.</li>\n<li>Support institutional clients, including investment banks, hedge funds, and asset managers, with technical and operational inquiries.</li>\n<li>Contribute to quantitative infrastructure projects, from solution design and development to testing and deployment.</li>\n</ul>\n<h2>Your Profile</h2>\n<ul>\n<li>Experience programming in Python.</li>\n<li>Good understanding of software development principles, version control, and collaborative development practices.</li>\n<li>Basic knowledge of database architecture, data flows, and SQL.</li>\n<li>Good understanding of financial markets, particularly derivatives.</li>\n<",
+    "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/analyst-associate-qis-markets-solutions-frankfurt-am-main-81465",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T11:01:08+00:00",
+    "posted_at": "2026-12-23T09:01:02+00:00",
     "tags": [
-      "Data Processing",
-      "Data Engineer"
+      "Asset",
+      "Fund Management"
     ],
     "match_score": 4,
     "matched_skills": [
@@ -18,21 +18,21 @@
     ]
   },
   {
-    "title": "Data Engineer \u2013 Databricks (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Frankfurt am Main",
-    "description": "<p>Du begeisterst Dich f\u00fcr moderne Datenplattformen, skalierbare Datenpipelines und Cloud-Technologien? Du hast bereits Erfahrung mit Databricks gesammelt und m\u00f6chtest Deine Expertise in anspruchsvollen Kundenprojekten weiterentwickeln?</p><p>Dann gestalte gemeinsam mit uns die Zukunft datengetriebener Unternehmen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als Data Engineer mit Schwerpunkt Databricks entwickelst Du gemeinsam mit unseren Consultants moderne Datenplattformen und unterst\u00fctzt unsere Kunden dabei, ihre Daten effizient, sicher und nachhaltig nutzbar zu machen.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung, Implementierung und Optimierung von Datenpipelines (Batch & Streaming) mit Python, SQL, Apache Spark und Databricks</p></li><li><p>Aufbau und Weiterentwicklung moderner Datenplattformen auf Basis von Delta Lake und Lakehouse-Architekturen</p></li><li><p>Integration, Transformation und Bereitstellung von Daten aus unterschiedlichen Quellsystemen</p></li><li><p>Einsatz moderner Databricks-Komponenten wie Unity Catalog und Databricks Workflows</p></li><li><p>Sicherstellung und kontinuierliche Verbesserung von Data Quality, Performance und Zuverl\u00e4ssigkeit</p></li><li><p>Unterst\u00fctzung bei der Automatisierung von Datenprozessen und CI/CD-Pipelines</p></li><li><p>Mitgestaltung technischer L\u00f6sungsans\u00e4tze und moderner Datenarchitekturen</p></li><li><p>Enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT- oder naturwissenschaftlichen Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung im Data Engineering</p></li><li><p>Praktische Projekterfahrung mit Databricks und A",
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/data-engineer-databricks-frankfurt-am-main-381467",
+    "title": "Software Engineer - Cloud",
+    "company": "Priva",
+    "location": "De Lier, Zuid-Holland, Netherlands",
+    "description": "<p style=\"text-align:start;\"><strong>Big ideas. Smart technology. Greener futures.<br><br>** Whilst we appreciate interest from anyone in any part of the world, we are only interested in a local candidate for this role, willing to commute 3 days to the office in de Lier. **</strong></p><p style=\"text-align:start;\">Our roots are in the greenhouses of the Westland, but our ambitions go far beyond them.</p><p style=\"text-align:start;\">Since the 1950s, Priva has evolved from a family business into a global tech leader. Today, our platform and app teams create the technology behind smarter greenhouses, buildings and energy systems. We're pushing boundaries with data, software and connected services, transforming climate control into intelligent, subscription-based solutions.</p><p style=\"text-align:start;min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Our mission? Make technology work smarter for people and the planet.</strong></p><p style=\"text-align:start;\">The complete Product Development department exists of over 150 People, divided over multiple teams. These autonomous and multidisciplined teams work in an Agile way including backlogs, stories, sprints and stand-ups. Also, you\u2019ll have close contact with our Support and Service specialists who have valuable information coming from our customers.&nbsp;</p><p style=\"text-align:start;min-height: 1.7em;\"></p><p class=\"Paragraph SCXW202885183 BCX8\" style=\"text-align:start;\"><strong>How do you add value?</strong></p><p class=\"Paragraph SCXW202885183 BCX8\" style=\"text-align:start;\">As a Software Engineer in the platform teams, you will play a pivotal role in building and optimizing our robust platform. With your expertise in cloud services\u2014preferably on Azure\u2014you ensure the development and maintenance of scalable, secure, and future-proof solutions. You contribute by leveraging your experience with key Azure components such as IoT Hub, Event Hub, Service Bus, Blob Storage, Azure Data Explorer, MS SQL, Azure App",
+    "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T11:01:07+00:00",
+    "posted_at": "2026-12-22T21:31:33+00:00",
     "tags": [
-      "Data Processing",
-      "Data Engineer"
+      "Tech & Data"
     ],
     "match_score": 4,
     "matched_skills": [
-      "Python",
-      "SQL"
+      "SQL",
+      "Agile",
+      "Azure"
     ]
   },
   {
@@ -54,6 +54,25 @@
     ]
   },
   {
+    "title": "Data Engineer \u2013 Azure Databricks / Data Lakehouse",
+    "company": "Coopers Group AG",
+    "location": "Z\u00fcrich",
+    "description": "<p>................</p><p>F\u00fcr unseren Kunden in <strong>\u00d6sterreich (Remote)</strong>, suchen wir eine:n erfahrene:n <strong>Data Engineer \u2013 Azure Databricks / Data Lakehouse.</strong></p><p><strong>Deine Aufgaben:</strong></p><ul><li>Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databricks</li><li>Umsetzung von Data-Engineering- und AI-Engineering-L\u00f6sungen</li><li>Entwicklung und Optimierung von Spark-Anwendungen f\u00fcr Batch- und Streaming-Verarbeitung</li><li>Implementierung und Optimierung von Datenpartitionierung sowie Performance- und Verarbeitungsprozessen</li><li>Arbeit mit Azure-Databricks-Funktionen wie Unity Catalog, Jobs und Databricks Asset Bundles (DABs)</li><li>Sicherstellung von Clean Code, Engineering Best Practices und einer nachhaltigen Codequalit\u00e4t</li><li>Anwendung von Git sowie modernen Entwicklungs- und Versionsverwaltungstools</li><li>Unterst\u00fctzung und Bef\u00e4higung der Mitarbeitenden aus den verschiedenen Business Units im Umgang mit der Datenplattform</li><li>Selbstst\u00e4ndige Zusammenarbeit mit dem Kunden sowie fachliche Beratung und Unterst\u00fctzung</li></ul> <p><strong>Dein Profil:</strong></p><ul><li>Mehrj\u00e4hrige Erfahrung im Data Engineering und idealerweise AI Engineering</li><li>Sehr gute Kenntnisse in Python und Apache Spark</li><li>Fundierte Erfahrung mit Azure Databricks, insbesondere Unity Catalog, Jobs und DABs</li><li>Erfahrung in der Verarbeitung und Optimierung von Batch- und Streaming-Daten</li><li>Gute Kenntnisse in Clean Code, Software Engineering Best Practices und Git</li><li>Grundkenntnisse in Azure, insbesondere Storage Accounts und Key Vaults</li><li>DevOps-Erfahrung von Vorteil</li><li>F\u00e4higkeit, Mitarbeitende aus Fachbereichen zu bef\u00e4higen und technische Sachverhalte verst\u00e4ndlich zu vermitteln</li><li>Selbstst\u00e4ndige, strukturierte und kundenorientierte Arbeitsweise</li><li>Fliessende Deutsch- und Englischkenntnisse</li></ul><p>Find more <a href=\"https://www.arbeitnow.ch/english-spea",
+    "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-23T11:00:41+00:00",
+    "tags": [
+      "Remote",
+      "Data Processing",
+      "Data Engineer"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "Python",
+      "Azure"
+    ]
+  },
+  {
     "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
     "company": "GitLab",
     "location": "North America",
@@ -70,15 +89,16 @@
     ]
   },
   {
-    "title": "Generative AI Engineer (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Frankfurt am Main",
-    "description": "<p>Du m\u00f6chtest mit AI nicht nur experimentieren, sondern innovative Anwendungen entwickeln, die einen echten Mehrwert schaffen? Du begeisterst Dich f\u00fcr GenAI, LLMs und moderne Softwareentwicklung?</p><p>Dann gestalte gemeinsam mit uns die n\u00e4chste Generation intelligenter Anwendungen!</p><p>Willkommen bei CBTW \u2013 Collaboration Betters The World! Mit \u00fcber 3.000 Mitarbeitenden in 21 L\u00e4ndern begleiten wir unsere Kunden bei ihrer digitalen Transformation und entwickeln gemeinsam innovative technologische L\u00f6sungen.</p><h2>Aufgaben</h2><p>Als AI Engineer mit Schwerpunkt GenAI entwickelst Du gemeinsam mit unseren Consultants innovative AI-L\u00f6sungen und begleitest unsere Kunden von der ersten Idee bis zum produktiven Einsatz.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Konzeption, Entwicklung und Implementierung von AI-Anwendungen mit Schwerpunkt GenAI und LLMs</p></li><li><p>Integration von AI-Modellen in bestehende Anwendungen, Gesch\u00e4ftsprozesse und Systemlandschaften</p></li><li><p>Entwicklung intelligenter AI-Assistenten, Chatbots und AI Agents</p></li><li><p>Implementierung und Optimierung von RAG-Ans\u00e4tzen und Prompt Engineering</p></li><li><p>Aufbereitung und Integration relevanter Daten f\u00fcr AI-Anwendungen</p></li><li><p>Evaluation, Optimierung und Qualit\u00e4tssicherung von AI-Modellen und Anwendungen</p></li><li><p>Deployment und Weiterentwicklung von AI-L\u00f6sungen in Cloud- und On-Premise-Umgebungen</p></li><li><p>Mitgestaltung technischer Architekturen sowie enge Zusammenarbeit mit Kunden und interdisziplin\u00e4ren Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im Bereich Informatik, Data Science, AI oder eine vergleichbare Qualifikation</p></li><li><p>Praktische Erfahrung in der Softwareentwicklung, im AI Engineering, ML Engineering oder einem vergleichbaren technischen Bereich</p></li><li><p>Gute Programmierkenntnisse in Python</p></li><li><p>Praktische Erfahrung mit GenAI, LLMs oder der ",
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/generative-ai-engineer-frankfurt-am-main-225423",
+    "title": "Embedded Systems Engineer (m/w/d)",
+    "company": "PCB Arts GmbH",
+    "location": "F\u00fcrth",
+    "description": "<p><strong>\"We drive the integration of intelligent embedded systems - pioneering innovation by processing data on the Edge!<br></strong>Mit unseren Produkten beschleunigen wir die Entwicklung von Edge-AI Anwendungen in Europa. Von der Konzeption bis zur Umsetzung setzen wir auf deine Kreativit\u00e4t und auf deine F\u00e4higkeiten in Koordination & Management. Du willst den n\u00e4chsten Technologiesprung in Europa aktiv gestalten? Dann werde Teil unseres Teams und nimm die Zukunft selbst in die Hand!</p>\n<h2>Aufgaben</h2>\n<ul>\n<li>Konzeption & Entwicklung von Board Support Packages in Linux Embedded Systemen</li>\n<li>Eigenverantwortliche Validierung neuer Baugruppen anhand individueller Tests</li>\n<li>Sukzessive Verantwortung im Management von Projekten & Kapazit\u00e4tsplanungen</li>\n<li>Direkter Kontakt zu internationalen Kunden & Partnern </li>\n<li>Aktiver Wissenstransfer in unserem Expertenteam</li>\n</ul>\n<h2>Qualifikation</h2>\n<ul>\n<li>Begeisterung f\u00fcr Embedded Programmierung mit mehrj\u00e4hriger Berufserfahrung</li>\n<li>Sehr gute Kenntnisse in C, Python & GitHub</li>\n<li>Kompetenzen in der Backend-Entwicklung, Linux und YOCTO Erfahrung</li>\n<li>Erfahrung im Projektmanagement sowie der internen & externen Kapazit\u00e4tsplanung</li>\n<li>Kommunikationsst\u00e4rke & Eigeninitiative in der Definition von Arbeitspaketen</li>\n<li>Bereitschaft, \u00fcber die reine Entwicklert\u00e4tigkeit hinaus Verantwortung zu \u00fcbernehmen</li>\n<li>Grundlegendes Fachwissen in Linux sowie Elektrotechnik & Microcontrollern</li>\n<li>Gute Englisch Kenntnisse in Wort und Schrift</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Eine lernfreudige Atmosph\u00e4re in einem motivierten & offenen Team</li>\n<li>Spannende Aufstiegs- & Entwicklungsperspektive in einem skalierenden Start-Up</li>\n<li>Flexible Arbeitszeiten mit Remote Option, die zu deinem individuellen Rhythmus passen</li>\n<li>Freies Innovationsbudget f\u00fcr deine pers\u00f6nlichen Projekte & Weiterbildung</li>\n<li>Deutschlandticket, kostenfreie Getr\u00e4nke & deine PCB Arts Card f\u00fcr steuerfreie Sachb",
+    "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T11:31:27+00:00",
+    "posted_at": "2026-12-23T11:30:54+00:00",
     "tags": [
-      "Data Scientist"
+      "Embedded Systems",
+      "Firmware Development"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -86,45 +106,13 @@
     ]
   },
   {
-    "title": "Java Fullstack Developer \u2013 Camunda (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Munich",
-    "description": "<p>Willkommen bei CBTW! Wir sind ein innovatives Team mit \u00fcber 3.000 Mitarbeitern in 21 L\u00e4ndern und f\u00fchrend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.</p><p>Du m\u00f6chtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeisterst Dich f\u00fcr Java, Spring Boot und Camunda und m\u00f6chtest komplexe Gesch\u00e4ftsprozesse technisch gestalten?</p><p>Dann entwickle gemeinsam mit uns digitale L\u00f6sungen, die Unternehmen effizienter und zukunftsf\u00e4higer machen!</p><h2>Aufgaben</h2><p>Als Java Fullstack Developer mit Schwerpunkt Camunda entwickelst Du moderne Anwendungen und automatisierst komplexe Gesch\u00e4ftsprozesse f\u00fcr unsere Kunden.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung und Weiterentwicklung anspruchsvoller Anwendungen mit Java und Spring Boot</p></li><li><p>Modellierung, Implementierung und Automatisierung von Gesch\u00e4ftsprozessen mit Camunda und BPMN</p></li><li><p>Integration von Camunda in bestehende Anwendungen und Systemlandschaften</p></li><li><p>Entwicklung moderner Frontend- und Backend-Komponenten</p></li><li><p>Konzeption und Implementierung von REST APIs und technischen Schnittstellen</p></li><li><p>Optimierung bestehender Anwendungen und Prozesslandschaften</p></li><li><p>Sicherstellung hoher Softwarequalit\u00e4t durch automatisierte Tests und Code Reviews</p></li><li><p>Enge Zusammenarbeit mit Kunden, Fachbereichen und agilen Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT-Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung in der Java-Entwicklung</p></li><li><p>Fundierte Kenntnisse in Spring Boot</p></li><li><p>Praktische Projekterfahrung mit Camunda und BPMN</p></li><li><p>Erfahrung mit modernen Frontend-Technologien wie Angular oder React</p></li><li><p>Kenntnisse in REST APIs sowie relationalen oder NoSQL-Datenbanken</p></li><li><p>Verst\u00e4ndnis ",
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-munich-212216",
+    "title": "Fullstack Developer (w/m/d)",
+    "company": "VITAS GmbH",
+    "location": "Nuremberg",
+    "description": "<h3><strong>Software f\u00fcr KI, die souver\u00e4n und sicher aus Deutschland kommt</strong></h3><p>\u201eH\u00e4nde frei f\u00fcr das, was z\u00e4hlt\u201c ist unser Versprechen an Kunden. VITAS-Assistenten nehmen t\u00e4glich Anrufe in Arztpraxen, Beh\u00f6rden und anderen datenschutzkritischen Organisationen entgegen. Wir entwickeln die Technologie seit 2018 selbst, inklusive eigener Telefonie-Infrastruktur, DSGVO-konform und zertifiziert nach ISO 27001 und BSI C5.</p><h3><strong>Warum diese Rolle, warum jetzt</strong></h3><p>Nach acht Jahren haben wir tausende aktive Assistenten, Millionen verarbeitete Anrufe und ein 40-k\u00f6pfiges Team. Unser Development-Team hat diesen Weg mitgestaltet. Damit unsere Assistenten im Alltag unserer Kunden wirklich ankommen, m\u00fcssen sie im Gespr\u00e4ch \u00fcberzeugen und sich nahtlos in deren Systeme einf\u00fcgen. F\u00fcr dieses n\u00e4chste Wachstumskapitel holen wir zus\u00e4tzliche Expertise und Erfahrung dazu: Du entwickelst gemeinsam mit dem Team Plattform, Integrationen und KI-Funktionen weiter.</p><h3><strong>Dein Platz im Team</strong></h3><p>Du wirst Teil unseres Development-Teams und arbeitest als Allrounder \u00fcber den gesamten Stack. Du verbindest eine moderne Angular-Oberfl\u00e4che mit robusten Python-Backend-Services und bringst Features Ende-zu-Ende in Produktion. Je nach Bedarf liegt dein Schwerpunkt auf Kunden- und Partnerintegrationen, auf der Anbindung von LLM-Komponenten oder auf der Plattform selbst. F\u00fcr deine Themen \u00fcbernimmst du die technische Verantwortung von der Konzeption bis zum Betrieb.</p><p>Dabei arbeitest du eng mit Product, Customer Growth und Support sowie mit externen Partnern zusammen. Du gehst technischen Problemen im Betrieb auf den Grund und unterst\u00fctzt bei komplexen Kundenf\u00e4llen. So bleiben L\u00f6sungen nicht nur funktional, sondern auch wartbar, skalierbar und m\u00f6glichst wiederverwendbar.</p><h3><strong>Deine Verantwortung im Detail</strong></h3><ul><li><p><strong>Fullstack-Entwicklung:</strong> Du entwickelst, erweiterst und pflegst Angular-Anwendungen sowie Python-Backend-",
+    "url": "https://www.arbeitnow.com/jobs/companies/vitas-gmbh/fullstack-developer-nuremberg-454106",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T10:31:30+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Java Fullstack Developer \u2013 Camunda (m/w/d)",
-    "company": "Collaboration Betters The World GmbH",
-    "location": "Frankfurt am Main",
-    "description": "<p>Willkommen bei CBTW! Wir sind ein innovatives Team mit \u00fcber 3.000 Mitarbeitern in 21 L\u00e4ndern und f\u00fchrend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.</p><p>Du m\u00f6chtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeisterst Dich f\u00fcr Java, Spring Boot und Camunda und m\u00f6chtest komplexe Gesch\u00e4ftsprozesse technisch gestalten?</p><p>Dann entwickle gemeinsam mit uns digitale L\u00f6sungen, die Unternehmen effizienter und zukunftsf\u00e4higer machen!</p><h2>Aufgaben</h2><p>Als Java Fullstack Developer mit Schwerpunkt Camunda entwickelst Du moderne Anwendungen und automatisierst komplexe Gesch\u00e4ftsprozesse f\u00fcr unsere Kunden.</p><p><strong>Deine Aufgaben:</strong></p><ul><li><p>Entwicklung und Weiterentwicklung anspruchsvoller Anwendungen mit Java und Spring Boot</p></li><li><p>Modellierung, Implementierung und Automatisierung von Gesch\u00e4ftsprozessen mit Camunda und BPMN</p></li><li><p>Integration von Camunda in bestehende Anwendungen und Systemlandschaften</p></li><li><p>Entwicklung moderner Frontend- und Backend-Komponenten</p></li><li><p>Konzeption und Implementierung von REST APIs und technischen Schnittstellen</p></li><li><p>Optimierung bestehender Anwendungen und Prozesslandschaften</p></li><li><p>Sicherstellung hoher Softwarequalit\u00e4t durch automatisierte Tests und Code Reviews</p></li><li><p>Enge Zusammenarbeit mit Kunden, Fachbereichen und agilen Projektteams</p></li></ul><h2>Qualifikation</h2><p><strong>Das bringst Du mit:</strong></p><ul><li><p>Abgeschlossenes Studium im IT-Bereich oder eine vergleichbare Qualifikation</p></li><li><p>Mehrj\u00e4hrige praktische Erfahrung in der Java-Entwicklung</p></li><li><p>Fundierte Kenntnisse in Spring Boot</p></li><li><p>Praktische Projekterfahrung mit Camunda und BPMN</p></li><li><p>Erfahrung mit modernen Frontend-Technologien wie Angular oder React</p></li><li><p>Kenntnisse in REST APIs sowie relationalen oder NoSQL-Datenbanken</p></li><li><p>Verst\u00e4ndnis ",
-    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-frankfurt-am-main-225361",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-22T10:31:29+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Praktikant:in (m/w/d) AI & Automation \u2013 Operations",
-    "company": "1KOMMA5\u02da",
-    "location": "Berlin",
-    "description": "<h2>1KOMMA5\u00b0</h2>\n<p>Bei <strong>1KOMMA5\u00b0</strong> verfolgen wir eine Vision: <strong>Living on wind and sunlight forever for free</strong>. Daf\u00fcr bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?<br>Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, W\u00e4rmepumpe und E-Mobilit\u00e4t denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt \u2013 in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verf\u00fcgbar und besonders g\u00fcnstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. \u00dcber 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.   </p>\n<p><strong>Du willst Verantwortung \u00fcbernehmen und L\u00f6sungen bauen, die wirklich z\u00e4hlen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen.</strong></p>\n<h2>Deine Position</h2>\n<ul>\n<li><strong>Automatisierungs-Pipelines:</strong> Du baust in Windmill (TypeScript/Python) Automatisierungen vom Prototyp bis in die Produktion, die OS, CRM, BigQuery und den E-Mail-Versand \u00fcber APIs verbinden.</li>\n<li><strong>KI-Agenten & LLM-Flows:</strong> Du entwickelst KI-Agenten und LLM-Workflows \u2013 unter anderem f\u00fcr Dokumentenpr\u00fcfung, Datenextraktion und Kundenkommunikation \u2013 inklusive der Anbindung \u00fcber MCP.</li>\n<li><strong>Prozessanalyse & -design:</strong> Du nimmst Abl\u00e4ufe gemeinsam mit dem Auftragsmanagement und den Standorten auf und \u00fcbersetzt diese in automatisierbare Schritte.</li>\n<li><strong>Qualit\u00e4tssicherung & Betrieb:</strong> Du stellst den laufenden Betrieb durch Monitoring, Fehleranalyse, Tests und Code-Reviews im gemeinsamen Workspace sicher.</li>\n<li><strong>End-to-End-Verantwortung:</strong> Du verantwortest eigene Module von der Anforderungsdefinition bis zum Rollout \u2013 inklusive Wirkungsmessung, Dokumentation und \u00dcbergabe.</li>\n</ul>\n<h2>Dein Profil<",
-    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-187434",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-22T10:31:28+00:00",
+    "posted_at": "2026-12-23T09:01:01+00:00",
     "tags": [
       "Software Development"
     ],
@@ -134,33 +122,47 @@
     ]
   },
   {
-    "title": "Software\u00adentwickler (m/w/d) - AI",
-    "company": "COPA Systeme GmbH & Co. KG",
-    "location": "Wesel",
-    "description": "<p>Wir sind COPA, das f\u00fchrende Beratungs- und Softwarehaus f\u00fcr die Getr\u00e4nkewirtschaft. Seit \u00fcber 40 Jahren vertrauen Kunden aus der Getr\u00e4nkebranche auf unsere branchenspezifischen L\u00f6sungen.</p><p style=\";\"></p><p><em><span style=\"color: #e24512\">Du willst nicht nur \u00fcber KI reden, sondern sie in ein echtes Produkt bringen? Dich reizt die Frage, wie aus einem Sprachmodell eine verl\u00e4ssliche Anwendung wird: mit Agenten, Werkzeugen und sauberer Architektur. Ob Du am Anfang Deiner Karriere stehst oder schon einige Jahre Erfahrung mitbringst, ist f\u00fcr uns zweitrangig. Freue Dich auf ein junges Produkt, ein dynamisches Team mit wenig Hierarchie und viel Gestaltungsspielraum.</span></em></p><p style=\";\"></p><p><strong><span style=\"font-size: 1.3em\"><span style=\"color: #e24512\">DEINE Aufgabe ist es...</span></span></strong><br /></p><ul><li><p>Unser KI-Produkt <a rel=\"noopener\" target=\"_blank\" href=\"http://drink.AI\">drink.AI</a> weiterzuentwickeln, von der Idee bis zum Einsatz beim Kunden</p></li><li><p>Agentenbasierte KI-L\u00f6sungen mit modernen Microsoft-Technologien in .NET zu entwickeln und Sprachmodelle samt Tool-Calling anzubinden</p></li><li><p>Fullstack zu arbeiten: C#, MS SQL und Blazor, vom Datenzugriff bis zur Oberfl\u00e4che</p></li><li><p>Mit Clean Code, Tests und Code Reviews f\u00fcr wartbare und sichere Software zu sorgen</p></li><li><p>Eng mit Fachentwicklern, Produktverantwortlichen und Kunden zusammenzuarbeiten</p></li></ul><br /><br /><p><strong><span style=\"font-size: 1.3em\"><span style=\"color: #e24512\">DICH zeichnet folgendes aus...</span></span></strong></p><ul><li><p>Abgeschlossenes Studium der Informatik oder eine vergleichbare Ausbildung</p></li><li><p>Gute Kenntnisse in C# und .NET, als Berufseinsteiger oder mit Berufserfahrung</p></li><li><p>Grundlegende Erfahrung mit KI in der Softwareentwicklung (z. B. Coding-Assistenten oder LLM-APIs)</p></li><li><p>Erfahrung mit relationalen Datenbanken (idealerweise MS SQL) und Entity Framework</p></li><li><p>Erste Erfahrun",
-    "url": "https://www.arbeitnow.com/jobs/companies/copa-systeme-gmbh-co-kg/softwareentwickler-ai-wesel-185054",
+    "title": "Data Scientist",
+    "company": "Sensor Tower",
+    "location": "London, UK",
+    "description": "<p style=\"min-height:1.5em\">Sensor Tower\u2019s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor\u2019s strategies, and consumer/user audience across mobile, web, and gaming. Sensor Tower\u2019s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"min-height:1.5em\">Data Scientists at Sensor Tower are hybrid Data Scientists and Software Engineers. You would take data all the way from doing initial analysis to building data pipelines to final model implementation and monitoring. Data Scientists take full ownership of the back-end of the products they\u2019re working on. We are looking for a hands-on thinker to help harvest new insights from our constantly growing foundation of quantitative information collected from the mobile app ecosystem.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What You Will Work On</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Prototype machine learning models in Python or Ruby.</p></li><li><p style=\"min-height:1.5em\">Analyze query performance to ensure calculation efficiency.</p></li><li><p style=\"min-height:1.5em\">Write tests for the implementation of machine learning models.</p></li><li><p style=\"min-height:1.5em\">Collaborate with back-end engineers to understand the raw data being collected.</p></li><li><p style=\"min-height:1.5em\">Collaborate with front-end engineers to create data visualizations for both external and internal customers.</p></li><li><p style=\"min-height:1.5em\">Conduct ad-hoc data analysis based on requests from the Sales, CSM or Contents team.</p></li><li><p style=\"min-height:1.5em\">Present results of various data analysis.</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Experience We Are Looki",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/sensor-tower/data-scientist-london-145541",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T10:20:09+00:00",
+    "posted_at": "2026-12-23T06:40:14+00:00",
     "tags": [
-      "Internet and software",
-      "high school coursework"
+      "Data Science"
     ],
     "match_score": 2,
     "matched_skills": [
-      "SQL"
+      "Python"
     ]
   },
   {
-    "title": "Software Tester (m/w/d)",
-    "company": "MY Humancapital GmbH",
-    "location": "Munich",
-    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>M\u00fcnchen</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Software Tester (m/w/d)</strong>. Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet.</p><h3>Aufgaben</h3><ul><li>Als Software Tester (m/w/d) planen und f\u00fchren Sie manuelle und automatisierte Tests durch</li><li>Dabei analysieren Sie Anforderungen und leiten daraus strukturierte Testf\u00e4lle ab</li><li>Sie entwickeln und pflegen Testkonzepte sowie automatisierte Tests</li><li>Die Erfassung, Beschreibung und Weiterverfolgung von Softwarefehlern geh\u00f6rt zu Ihrem Aufgabenbereich</li><li>Dar\u00fcber hinaus arbeiten Sie eng mit der Entwicklung an der Qualit\u00e4tsverbesserung zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein abgeschlossenes Studium, wie Informatiker (m/w/d), Softwareentwickler (m/w/d) oder Wirtschaftsinformatiker (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Software Tester (m/w/d) oder Test Engineer (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in Programmiersprachen wie Java, C++ oder Python mit</li><li>Sichere Kenntnisse in Deutsch und Englisch bringen Sie mit</li><li>Teamgeist, kommunikative St\u00e4rke und eine sorgf\u00e4ltige Arbeitsweise zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Eine gesunde Work-Life-Balance wird gro\u00dfgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen k\u00f6nnen</li><li><strong>Positive Arbeitsatmosph\u00e4re</strong>: Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur</li><li><strong>Einarbeitung</strong>: Dank einer strukturierten Einarbeitung lernen Sie Ihr neues Aufgabengebiet Step-by-Step kennen, sodass Sie schnell eigenst\u00e4ndig arbeiten</li><li><strong>Tarifvertrag</strong>: Profitieren Sie gem\u00e4\u00df Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen</li><li><strong>Langfristigkeit</strong>: Das Team strebt nach einer langfristigen Zusammenarbeit und sucht lan",
-    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702",
+    "title": "STAGE : D\u00e9veloppement banc de test cartes \u00e9lectroniques",
+    "company": "HEMERIA",
+    "location": "Toulouse, Occitanie, France",
+    "description": "<p>Dans le cadre de ses activit\u00e9s de d\u00e9veloppement de syst\u00e8mes spatiaux, HEMERIA souhaite concevoir un banc de test polyvalent destin\u00e9 \u00e0 la validation de cartes \u00e9lectroniques en laboratoire.</p><p>L\u2019objectif du stage est de d\u00e9velopper un banc de test reposant sur une plateforme de type Arduino ou Raspberry Pi, associ\u00e9 \u00e0 un outil de pilotage sur PC d\u00e9velopp\u00e9 en Python.</p><p>Le banc devra r\u00e9pondre \u00e0 trois fonctions principales :</p><ul><li><p><strong>G\u00e9n\u00e9ration de signaux discrets :</strong> g\u00e9n\u00e9rer des signaux logiques permettant de simuler les entr\u00e9es d\u2019une carte sous test ou de contr\u00f4ler ses sorties. Les s\u00e9quences devront \u00eatre pilotables depuis un PC.</p></li><li><p><strong>Communication SPI :</strong> int\u00e9grer une interface de communication SPI en modes ma\u00eetre et esclave, permettant de dialoguer avec les composants ou circuits sous test. Un jeu de commandes simplifi\u00e9, accessible via des scripts Python, permettra de lancer des transactions sans n\u00e9cessiter de d\u00e9veloppement embarqu\u00e9 suppl\u00e9mentaire.</p></li><li><p><strong>Interface d\u2019alimentation de laboratoire :</strong> permettre le raccordement d\u2019une alimentation de laboratoire afin d\u2019alimenter les cartes sous test et de mesurer les grandeurs \u00e9lectriques associ\u00e9es.</p></li></ul><h4>Missions principales</h4><h4>1. R\u00e9daction du cahier des charges</h4><ul><li><p>D\u00e9finir les besoins fonctionnels et techniques du banc de test.</p></li><li><p>Identifier les signaux, niveaux logiques, d\u00e9bits SPI et interfaces n\u00e9cessaires.</p></li><li><p>D\u00e9finir les plages de tension et de courant d\u2019alimentation.</p></li></ul><h4>2. Conception \u00e9lectronique du banc</h4><ul><li><p>R\u00e9aliser la conception sch\u00e9matique de la carte \u00e9lectronique du banc.</p></li><li><p>D\u00e9finir les interfaces entre le microcontr\u00f4leur, les cartes sous test et l\u2019alimentation de laboratoire.</p></li></ul><h4>3. D\u00e9veloppement logiciel et embarqu\u00e9</h4><ul><li><p>D\u00e9velopper le firmware de la plateforme Arduino ou Raspberry Pi.</p></li><li><p>Impl\u00e9menter la g\u00e9n\u00e9ration de",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-banc-de-test-cartes-electroniques-toulouse-212770",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-22T08:30:50+00:00",
+    "posted_at": "2026-12-23T09:31:27+00:00",
     "tags": [
-      "Quality Assurance",
-      "Inspection"
+      "Stage/Alternance"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "STAGE : D\u00e9veloppement d\u2019outils pour les tests et la validation satellite",
+    "company": "HEMERIA",
+    "location": "Toulouse, Occitanie, France",
+    "description": "<p>Dans le cadre de l\u2019am\u00e9lioration continue de ses moyens et m\u00e9thodes de validation, HEMERIA souhaite d\u00e9velopper un ensemble d\u2019outils logiciels \u00e0 destination de ses \u00e9quipes de tests et d\u2019int\u00e9gration.</p><p>L\u2019objectif du stage est de concevoir et de d\u00e9velopper des outils permettant d\u2019automatiser certaines t\u00e2ches de validation, de faciliter l\u2019exploitation des r\u00e9sultats de test et d\u2019am\u00e9liorer l\u2019efficacit\u00e9 des campagnes de validation des \u00e9quipements spatiaux.</p><p>Le stage couvrira notamment les besoins suivants :</p><ul><li><p><strong>Pilotage \u00e0 distance d\u2019instruments de laboratoire :</strong> d\u00e9veloppement d\u2019une solution permettant de commander des \u00e9quipements de mesure et de test.</p></li><li><p><strong>Analyse automatique de logs :</strong> exploitation des journaux de r\u00e9sultats de simulation afin de faciliter l\u2019identification des anomalies.</p></li><li><p><strong>Gestion des rapports de validation :</strong> automatisation de la g\u00e9n\u00e9ration et de l\u2019analyse des rapports de validation.</p></li><li><p><strong>G\u00e9n\u00e9ration de t\u00e9l\u00e9m\u00e9trie :</strong> d\u00e9veloppement d\u2019un g\u00e9n\u00e9rateur de donn\u00e9es de t\u00e9l\u00e9m\u00e9trie permettant de pr\u00e9parer les tests en amont de leur ex\u00e9cution.</p></li></ul><h4>Missions principales</h4><h4>1. Analyse des besoins et sp\u00e9cification</h4><ul><li><p>Prendre en main les outils et m\u00e9thodes existants.</p></li><li><p>Recueillir et analyser les besoins des \u00e9quipes de tests, d\u2019int\u00e9gration et de validation.</p></li><li><p>R\u00e9diger les cahiers des charges fonctionnels et techniques des outils \u00e0 d\u00e9velopper.</p></li></ul><h4>2. D\u00e9veloppement des outils logiciels</h4><ul><li><p>D\u00e9velopper les outils en Python.</p></li><li><p>Concevoir des interfaces utilisateur simples et ergonomiques, lorsque n\u00e9cessaire.</p></li><li><p>Automatiser les t\u00e2ches de traitement et d\u2019analyse des donn\u00e9es de validation.</p></li><li><p>Assurer la compatibilit\u00e9 des outils d\u00e9velopp\u00e9s avec l\u2019environnement existant.</p></li></ul><h4>3. Tests et validation</h4><ul><li><p>R\u00e9aliser les tests fonctionnels",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-doutils-pour-les-tests-et-la-validation-satellite-toulouse-11036",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-23T09:31:27+00:00",
+    "tags": [
+      "Stage/Alternance"
     ],
     "match_score": 2,
     "matched_skills": [
