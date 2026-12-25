@@ -19,6 +19,26 @@
     ]
   },
   {
+    "title": "Data Engineer",
+    "company": "European Dynamics",
+    "location": "Paris, France",
+    "description": "<p>We currently have a vacancy for a <strong>Data Engineer </strong>fluent in English, to offer his/her services as an expert <strong>remotely (within EU)</strong>. In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client\u2019s IT team. </p><p></p><p><strong>Your tasks</strong></p><ul><li>Develop and maintain data pipelines, data marts, ETL processes, data transformations and data export processes;</li><li>Design and implement analytical data models, including data historization and data lineage;</li><li>Implement and maintain data quality controls, validation mechanisms and monitoring processes to ensure data accuracy, consistency and reliability;</li><li>Develop and optimize data processing solutions using Azure Databricks, Python, PySpark, SQL and Delta Lake;</li><li>Perform testing, troubleshooting, performance optimization and operational diagnostics of data pipelines and transformations;</li><li>Support continuous application and data operations, maintenance, deployment and shared platform activities;</li><li>Collaborate with the Lead Data Engineer and other technical teams to ensure reliable and efficient data processing, including regulatory data processing.</li></ul><p><strong>Requirements</strong></p><ul><li>University degree in IT combined with relevant IT professional experience of minimum 7 years;</li><li>Experience in data engineering, including the development and maintenance of data pipelines, ETL processes and data marts;</li><li>Experience with Azure Databricks, Apache Spark, Python and PySpark;</li><li>Strong knowledge of SQL and experience with complex data transformations and query optimisation;</li><li>Experience with Delta Lake and analytical data modelling;</li><li>Experience in implementing data quality controls, data validation, data lineage and data historization;</li><li>Experience in testing, troubleshooting, performance optimisa",
+    "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-24T17:20:04+00:00",
+    "tags": [
+      "Computer Software",
+      "PRD",
+      "Remote"
+    ],
+    "match_score": 5,
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Azure"
+    ]
+  },
+  {
     "title": "Software Engineer E-Commerce (m/w)",
     "company": "Quantum Digital AG",
     "location": "Dietlikon",
@@ -37,71 +57,36 @@
     ]
   },
   {
-    "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-    "company": "NVIDIA",
-    "location": "US Only",
-    "description": "<p><span>We are looking for a </span>Senior Software Engineer<span> to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently.</span></p><p></p><p><b>What You Will Be Doing:</b></p><ul><li><p><span>Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin.</span></p></li><li><p><span>Develop a web-based solution that manages, operates and monitors our distributed storage.</span></p></li><li><p><span>Work closely with other teams to define and implement new APIs.</span></p></li></ul><p></p><p><b>What We Need to See:</b></p><ul><li><p><span>B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience.</span></p></li><li><p><span>8+ years of experience in web development (</span>both client and server<span>)</span></p></li><li><p><span>Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins.</span></p></li><li><p><span>Experience scripting with </span>Python, Bash<span> or similar. </span>Experience with nodejs is a must</p></li><li><p><span>At least 5 years of experience working in a </span>Linux OS<span> environment</span></p></li><li><p><span>You\u00e2\u0080\u0099re smart and a quick learner</span></p></li><li><p><span>You do what it takes to get the job done</span></p></li><li><p><span>Passionate about coding and big challenges</span></p></li></ul><p></p><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>NodeJS<span> for the server side: dominant modules are async &amp; express</span>. Kafka, MongoDB, K8s</p></li><li><p>JavaScript<span> frameworks: </span>React, jQuery, c3j</p></li><li><p>HT",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-20T04:00:08+00:00",
+    "title": "Full Stack / Software Engineer (m/w/d)",
+    "company": "Neotaste",
+    "location": "Berlin",
+    "description": "<h2><strong>Let us give you a taste</strong></h2><p style=\"min-height:1.5em\">Join us in revolutionizing the food-tech industry and become part of one of the fastest-growing restaurant-discovery platforms.</p><p style=\"min-height:1.5em\"></p><h2><strong>Your mission</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build and scale our user-facing web application and API, which reach millions of users</p></li><li><p style=\"min-height:1.5em\">Develop essential partner-facing and internal web applications that are crucial for NeoTaste's operational success and scalability</p></li><li><p style=\"min-height:1.5em\">Raise the quality of our existing codebase and actively look for ways to improve our tooling and development processes</p></li><li><p style=\"min-height:1.5em\">Collaborate closely with our product and design teams to discover, define and ship new features that improve the NeoTaste experience for users, partners and our team</p></li><li><p style=\"min-height:1.5em\">Write clean, efficient and scalable code, following best practices and making use of the latest Next.js, React and Node capabilities across the full stack</p></li><li><p style=\"min-height:1.5em\">Take an active part in sprint planning and refinement, helping to break down user stories and estimate the complexity of work</p></li><li><p style=\"min-height:1.5em\">Work closely with our data scientists to build features and ship experiments</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Your profile</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">You have a proven track record of developing and scaling high-quality web apps, with at least 2\u20133 years of working experience</p></li><li><p style=\"min-height:1.5em\">You are highly proficient in TypeScript/JavaScript, React, Next.js and Node, have worked across the full stack and bring solid experience with PostgreSQL</p></li><li><p style=\"min-height:1.5em\">You have navigated the entire software development lifec",
+    "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-24T12:40:20+00:00",
     "tags": [
-      "programming"
+      "Engineering"
     ],
-    "match_score": 3,
+    "match_score": 4,
     "matched_skills": [
-      "Python",
       "JavaScript",
       "React"
     ]
   },
   {
-    "title": "DevOps Engineer / KI-Orchestrator (m/w/d)",
-    "company": "MB Software und Systeme GmbH",
-    "location": "Wissen",
-    "description": "<h2>\u00dcber MB Software und Systeme GmbH</h2><p>Made in Westerwald \u2013 weltweit genutzt. In der beschaulichen Stadt Wissen an der Sieg entwickelt das kleine Team um Gr\u00fcnder und Gesch\u00e4ftsf\u00fchrer Markus Bl\u00e4ser moderne Software f\u00fcr Produktionsbetriebe, Automatisierer und Maschinenbauer, die bei Kunden weltweit im Einsatz ist.</p><p><strong>Wir suchen technikaffine Menschen mit Leistungsbereitschaft und Teamgeist.</strong></p><h2>Ihre Aufgaben</h2><ul><li><p>Software-Fabriken betreiben und ausbauen: KI-Agenten, Regelwerke, Sprachmodelle</p></li><li><p>Pipelines f\u00fcr Build, Test und Auslieferung in Azure DevOps</p></li><li><p>Qualit\u00e4t des erzeugten Codes sichern: Pr\u00fcfungen, Tests, Reviews</p></li><li><p>Server und Datenbanken unter Windows und Linux</p></li><li><p>Automatisierung von Deployment- und Entwicklungsprozessen</p></li></ul><h2>Das bringen Sie mit</h2><ul><li><p>Mehrj\u00e4hrige Berufserfahrung in Entwicklung, DevOps oder Systemadministration</p></li><li><p>Systeme selbst geplant und aufgebaut, nicht nur Tickets abgearbeitet</p></li><li><p>Praxis mit KI im Alltag, mindestens beim Skripten und Automatisieren</p></li><li><p>Verst\u00e4ndnis f\u00fcr Scrum, Azure DevOps, .NET mit C# und Blazor, Datenbanken</p></li><li><p>Sicher auf Windows- und Linux-Servern</p></li></ul><h2>Das ist ein Plus</h2><ul><li><p>Softwareentwicklung mit Claude Code oder \u00e4hnlichen Werkzeugen</p></li><li><p>MS SQL Server und Grafana</p></li></ul><h2>Das erwartet Sie bei uns</h2><p>Die Arbeitszeiten gestalten Sie flexibel und k\u00f6nnen nach Absprache auch einen Tag pro Woche im Homeoffice arbeiten. </p><p>Es stehen kostenlose Parkpl\u00e4tze zur Verf\u00fcgung, und vor Ort erwarten Sie kostenlose Getr\u00e4nke und Snacks in einer barrierefreien Umgebung mit lockerem Dresscode. Wir unterst\u00fctzen Ihre berufliche Weiterbildung und begleiten Sie durch ein Mentoring, w\u00e4hrend Teamevents und Firmenfeiern den Austausch st\u00e4rken. </p><p>Zudem bieten wir Ihnen 30 Tage Urlaub im Jahr bei einer 30- bis 40-Stunden-Woche und einem unbefristeten ",
-    "url": "https://www.arbeitnow.com/jobs/companies/mb-software-und-systeme-gmbh/devops-engineer-ki-orchestrator-wissen-433215",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T09:30:43+00:00",
+    "title": "CUDA Python Technical Product Manager",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "description": "<p>Are you passionate as we are about distributing software and build system in production environments? <span>CUDA Distribution makes NVIDIA\u00e2\u0080\u0099s CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt!<br /></span></p><p>As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide. </p><br /><p><b>What you\u00e2\u0080\u0099ll be doing:</b></p><ul><li><span>Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels.</span></li><li><span>Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements.</span></li><li><span>Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability.</span></li><li><span>Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations.</span></li><li><span>Advance ecosystem adoption through upstream packaging standards, reference environments, partner licensing, developer education, and measurable onboarding and validation.</span></li></ul><br /><p><b>What we need to see:</b></p><ul><li><span>Bachelor of Science in Electrical Engineering or Computer Science or equivalent experience.</span></li><li>8+ years proven experience in a similar or rela",
+    "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-24T06:20:22+00:00",
     "tags": [
-      "System and Network Administration"
+      "product"
     ],
-    "match_score": 3,
+    "match_score": 2,
     "matched_skills": [
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Full Stack Developer - Java & React (f/m/d)",
-    "company": "ecosio",
-    "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-    "description": "&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Company Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).&lt;br&gt;&lt;br&gt;Our brand slogan is&amp;nbsp;&lt;em data-stringify-type=&quot;italic&quot;&gt;Connections That Work&lt;/em&gt; as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.&lt;/p&gt;\n&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Job Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;&lt;strong&gt;You&#39;ll connect with the role if you enjoy...&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and maintain features for our web applications&lt;/li&gt;\n&lt;li&gt;Take ownership of features, from ideation to deployment and ongoing maintenance&lt;/li&gt;\n&lt;li&gt;Write comprehensive unit tests to ensure code quality and reliability&lt;/li&gt;\n&lt;li&gt;Follow secure coding practices to protect our systems and user data&lt;/li&gt;\n&lt;li&gt;Collaborate closely with product owners to translate requirements into actionable features&lt;/li&gt;\n&lt;li&gt;Build efficient systems that enhance the productivity of our Onboarding &amp;amp; Operations team&lt;/li&gt;\n&lt;li&gt;Work with Java / Spring in the backend and TypeScript / React in the frontend&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Our current tech stack in the Web Application Team is:&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Infrastructure: AWS, Kubernetes, ArgoCD&lt;/li&gt;\n&lt;li&gt;Java frameworks: ",
-    "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T00:55:26+00:00",
-    "tags": [
-      "Web App Development"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Backend Engineer (Junior-Mid Level)",
-    "company": "Clearscoretechnologylimited",
-    "location": "London",
-    "description": "&lt;p&gt;&lt;strong&gt;Backend Engineer (IC2) - D.One&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a talented Software Engineer to come and join our close-knit agile delivery team working directly on serving real-time open banking data to partners. Your contribution in the CategoryOne squad will empower lending decisions across the UK by making them fairer and faster using cutting edge open banking data.&lt;/p&gt;\n&lt;p&gt;Your squad enriches and serves open banking data in aggregates and machine learning driven insights which lenders utilise in real-time to assist in making affordability decisions.&lt;/p&gt;\n&lt;p&gt;D.One operates as a startup within ClearScore group so this is an exciting opportunity to be part of a budding business constantly gaining traction in the lending sector.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you will be doing:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Reporting to the squad captain of CategoryOne&lt;/li&gt;\n&lt;li&gt;Building upon and improving our API products for lenders used for hundreds of thousands of users per day&lt;/li&gt;\n&lt;li&gt;Deploying production code helping to process data in real-time which enables use cases such as lending decisions, credit limit increases and many more&lt;/li&gt;\n&lt;li&gt;Working in a \u201cYou Build It, You Run It\u201d environment to build solutions end to end&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Skills we&#39;d love you to have&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Scala programming experience ideally however Java is also acceptable&lt;/li&gt;\n&lt;li&gt;Relational SQL databases experience&lt;/li&gt;\n&lt;li&gt;Terraform&lt;/li&gt;\n&lt;li&gt;AWS&lt;/li&gt;\n&lt;li&gt;Jenkins&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;You will be joining:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;The CategoryOne squad who will offer support, guidance and collaboration&lt;/li&gt;\n&lt;li&gt;The D\u2022One team are part of the ClearScore group benefiting from being pa",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/backend-engineer-junior-mid-level-london-75333",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T09:55:39+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "SQL",
-      "Agile"
+      "Python"
     ]
   },
   {
@@ -121,47 +106,15 @@
     ]
   },
   {
-    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-    "company": "GitLab",
-    "location": "North America",
-    "description": "<div><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>\n<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values\u00c2\u00a0and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>\n<p>*<em>Fortune 500\u00c2\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2>\n<p>On GitLab\u00e2\u0080\u0099s Evaluations team, you\u00e2\u0080\u0099ll set the technical direction for how we test models, agents, and AI features on real software development tasks. You\u00e2\u0080\u0099ll lead the work on our evaluation methods, the Centralized Evaluation Framework (CEF), and the GitLab software development lifecycle benchmark. Your work will help teams decide which models to use, how to route requests, and when changes are ready to ship in GitLab Duo.</p>\n<p>You\u00e2\u0080\u0099ll write and review Python code, with your bi",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-20T00:00:08+00:00",
-    "tags": [
-      "programming"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Launcher Propulsion Functional Engineer",
-    "company": "The Exploration Company",
-    "location": "Munich",
-    "description": "<p style=\"min-height:1.5em\">Here at The Exploration Company, we are building spacecraft for humanity.</p><p style=\"min-height:1.5em\">We are looking for a Propulsion Functional Engineer to join our team in Munich, Germany.</p><p style=\"min-height:1.5em\">As part of the Propulsion System team, you will help define how the main propulsion system is laid out and how it behaves. That system covers the feed, pressurisation, fill-and-drain and conditioning systems, interfacing with LOX/Methane engines.</p><p style=\"min-height:1.5em\">You will make sure these parts work together across every phase: ground filling, chill-down, engine start, flight, shutdown and safing. You will also make sure the system meets what the the mission needs from it. The work is hands-on and test-driven. You will build system models, use them to shape test campaigns, and correct them against test data.</p><p style=\"min-height:1.5em\"></p><h2>Key Responsibilities</h2><p style=\"min-height:1.5em\">As a Propulsion Functional Engineer, your responsibilities will include:</p><p style=\"min-height:1.5em\"><strong>1. Functional Performance Analysis</strong> </p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Run the performance, sensitivity and risk analyses that support the architecture trade-offs, and provide technical assessments for component selection and make-or-buy decisions</p></li><li><p style=\"min-height:1.5em\">Calculate and track the propulsion system budgets and margins (pressure drops, pressurant, residual propellant, NPSP, engine inlet conditions) against the allocations.</p></li></ul><p style=\"min-height:1.5em\"><strong>2. Modelling &amp; Simulation</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop, own and maintain the detailed steady-state and transient models of the propulsion system (EcosimPro/ESPSS, Python), covering pressurisation, chill-down, engine start-up and shutdown, and draining to depletion</p></li><li><p style=\"min-height:1.5em\">Make these",
-    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+    "title": "R&D Development Engineer",
+    "company": "Optotune",
+    "location": "Dietikon, Zurich",
+    "description": "<p>Are you passionate about cutting-edge technologies and eager to turn innovative ideas into reality? Join our dynamic, multidisciplinary R&amp;D team and contribute to the development of breakthrough optical technologies. As a Development Engineer, you will play a key role in transforming advanced technologies into market-ready products. Working across mechanical, optical, electrical, and materials engineering, you will focus on developing innovative solutions in optical sensing and actuation.</p><br><strong>Tasks</strong><br>\n<li>Work on a new technology at the interface of mechanical, optical, electrical and materials engineering as part of a large multidisciplinary development team</li>\n<li>Take ownership of the full prototyping cycle, from design and simulation to assembly and testing, e.g. for an optical sensor system</li>\n<li>AI-supported design and simulation with series production in mind, using tools such as SOLIDWORKS, Zemax and COMSOL</li>\n<li>Translate optical requirements into mechanical designs for precise positioning and alignment</li>\n<li>Take ownership of the full prototyping cycle for optical sensors, from design and simulation to assembly and testing</li>\n<li>Document test results and adapt the design and test plan with the team as requirements evolve</li>\n<li>Prepare for and participate in design reviews, and present and discuss technical approaches, solutions and results with the team</li>\n<br><strong>Requirements</strong><br>\n<li>MSc or PhD in mechanical or electrical engineering, physics, materials science or equivalent (Uni or FH)</li>\n<li>At least 2 years of hands-on experience in mechanical design and 3D CAD, in an optics lab, or both</li>\n<li>You have a passion for new technology and bringing it to life</li>\n<li>You seek out fast-paced technology development and are interested in working in a team where new findings can quickly change priorities and design requirements</li>\n<li>Experience in data acquisition and analysis with Python (or ",
+    "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-development-engineer-dietikon-zurich-106462",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-24T09:40:16+00:00",
+    "posted_at": "2026-12-25T03:07:24+00:00",
     "tags": [
-      "US & Future Programs"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Forward Deployed Engineer - London",
-    "company": "Hcompany",
-    "location": "Hybrid London",
-    "description": "<p style=\"min-height:1.5em\"><strong>FORWARD DEPLOYED ENGINEER</strong></p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\"><strong>What we're looking for:</strong></p><p style=\"min-height:1.5em\">\u2022 Individuals with impressive achievements and great technical skills, highly proficient in Python .</p><p style=\"min-height:1.5em\">\u2022 Around 3 years of experience in AI with the ability to act autonomously and demonstrate real curiosity for AI.</p><p style=\"min-height:1.5em\">\u2022 Customer-facing experience and confortable working alongside a customer.</p><p style=\"min-height:1.5em\">\u2022 Great communication skills (in both French and English).</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>About H:</strong> H Company is a next-generation AI research and product company pioneering the future of autonomous, agentic AI. Founded to build intelligence that acts, H Company is creating the foundational infrastructure for autonomous AI systems that drive real-world outcomes across industries.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\"><strong>About the Team:</strong></p><p style=\"min-height:1.5em\">The Forward Deployed Team is committed to ensuring the successful implementation of our Agents to help our customer automate and optimize tasks, and allow them to focus on what really matters. The team is also responsible to shape the future vision of our products by distilling learnings from the field into the H platform.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">That platform empowers a wide range of professionals and businesses to safely, easily and autonomously deploy agents at scale for a broad range of tasks: from ensuring websites behave as expected to automating repeated tasks.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\"><strong>Key Responsibilit",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/hcompany/forward-deployed-engineer-london-hybrid-london-48852",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T09:40:17+00:00",
-    "tags": [
-      "Deployment"
+      "Optotune"
     ],
     "match_score": 2,
     "matched_skills": [
