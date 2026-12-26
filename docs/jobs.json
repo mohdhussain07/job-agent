@@ -1,76 +1,20 @@
 [
   {
-    "title": "Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)",
-    "company": "SkelTech  GmbH",
-    "location": "Frechen",
-    "description": "<p>Bei uns verbindest du dein Studium an der FOM Hochschule mit praktischer Erfahrung im Data Engineering. Du arbeitest mit modernen Daten- und Cloud-Technologien, wirkst an realen Kundenprojekten mit und lernst, wie leistungsf\u00e4hige Daten- und Softwarel\u00f6sungen entstehen.</p><h2>Aufgaben</h2><ul><li><p>Du steigst mit Python, SQL und Databricks in das Data Engineering ein.</p></li><li><p>Du lernst den Umgang mit gro\u00dfen Datenmengen, Datenpipelines und Cloud-Plattformen wie Azure, AWS und Google Cloud kennen.</p></li><li><p>Du erh\u00e4ltst Einblicke in die Softwareentwicklung und lernst, Anwendungen strukturiert aufzubauen und wartbaren Code zu schreiben.</p></li><li><p>Du arbeitest aktiv an Kundenprojekten mit und \u00fcbernimmst dabei schrittweise Verantwortung.</p></li><li><p>Parallel zur praktischen Arbeit studierst du an der FOM Hochschule mit Schwerpunkten in Informatik, Wirtschaft und modernen Technologien.</p></li><li><p>Erg\u00e4nzend kannst du eine IHK-Ausbildung zum Fachinformatiker beziehungsweise zur Fachinformatikerin f\u00fcr Anwendungsentwicklung abschlie\u00dfen.</p></li></ul><h2>Qualifikation</h2><ul><li><p>Du hast dein Abitur (allgemeine Hochschulreife) erfolgreich abgeschlossen oder wirst es bis zum Studienbeginn abschlie\u00dfen und bringst gute Leistungen in Mathematik, Informatik oder naturwissenschaftlichen F\u00e4chern mit.</p></li><li><p>Du interessierst dich f\u00fcr IT, Daten sowie moderne Software- und Datenl\u00f6sungen.</p></li><li><p>Du arbeitest gerne mit anderen zusammen, teilst dein Wissen und unterst\u00fctzt das Team bei gemeinsamen Aufgaben.</p></li><li><p>Du kannst dich schriftlich und m\u00fcndlich gut ausdr\u00fccken und bringst eigene Fragen, Ideen und Feedback ein.</p></li><li><p>Du m\u00f6chtest Neues lernen, dich weiterentwickeln und technologische Ver\u00e4nderungen mitgestalten.</p></li><li><p>Du arbeitest strukturiert, h\u00e4ltst Zusagen ein und \u00fcbernimmst Verantwortung f\u00fcr deine Aufgaben.</p></li></ul><h2>Benefits</h2><ul><li><p>Duales Studium an der FOM Hochschule</p></li><li><p>M\u00f6glichkeit e",
-    "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
+    "title": "Interim - Azure Data Platform Engineer",
+    "company": "Athora Netherlands",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "description": "<h3>Wat je over ons moet weten?</h3><p>Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, Belgi\u00eb, Duitsland en Itali\u00eb. Wij zijn een sterk bedrijf met ruim \u00e9\u00e9n miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt.</p><h3>Wat ga je doen?</h3><p>Wij zoeken een ervaren Azure Data Platform Engineer die zich bezig gaat houden met het uitbreiden van de standaard platform functionaliteiten en beheer.<br><br>Belangrijkste doelen:<br>- Selectie en implementatie Issue management oplossing voor Data kwaliteit<br>- Uitbreiding van bestaande functionaliteiten voor implementatie Data kwaliteit binnen de organisatie (dashboarding, user interface)</p><h4>#LI-DNI</h4> <br> <h3>Wat vragen we van jou?</h3><p>- Aantoonbare ervaring met Azure cloud services en data engineering<br>- Kennis van tools zoals Databricks, Azure DevOps en Terraform<br>- Ervaring met het bouwen en beheren van webservices<br>- Vaardigheden in Python, PySpark, SQL en CI/CD-principes</p><h3>Opdrachtgegevens</h3><p>Termijn: 11 maanden</p><p>Startdatum: zo snel mogelijk</p><p>Maximum uurtarief (excl. BTW, incl. reiskosten en brokerfee): \u20ac108,00</p><p>Find <a href=\"https://www.arbeitnow.nl\">Jobs in Netherlands</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-24T12:00:53+00:00",
+    "posted_at": "2026-12-25T15:31:24+00:00",
     "tags": [
-      "Data Processing",
-      "Data Engineer"
+      "Technology"
     ],
     "match_score": 5,
     "matched_skills": [
       "Python",
       "SQL",
       "Azure"
-    ]
-  },
-  {
-    "title": "Data Engineer",
-    "company": "European Dynamics",
-    "location": "Paris, France",
-    "description": "<p>We currently have a vacancy for a <strong>Data Engineer </strong>fluent in English, to offer his/her services as an expert <strong>remotely (within EU)</strong>. In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client\u2019s IT team. </p><p></p><p><strong>Your tasks</strong></p><ul><li>Develop and maintain data pipelines, data marts, ETL processes, data transformations and data export processes;</li><li>Design and implement analytical data models, including data historization and data lineage;</li><li>Implement and maintain data quality controls, validation mechanisms and monitoring processes to ensure data accuracy, consistency and reliability;</li><li>Develop and optimize data processing solutions using Azure Databricks, Python, PySpark, SQL and Delta Lake;</li><li>Perform testing, troubleshooting, performance optimization and operational diagnostics of data pipelines and transformations;</li><li>Support continuous application and data operations, maintenance, deployment and shared platform activities;</li><li>Collaborate with the Lead Data Engineer and other technical teams to ensure reliable and efficient data processing, including regulatory data processing.</li></ul><p><strong>Requirements</strong></p><ul><li>University degree in IT combined with relevant IT professional experience of minimum 7 years;</li><li>Experience in data engineering, including the development and maintenance of data pipelines, ETL processes and data marts;</li><li>Experience with Azure Databricks, Apache Spark, Python and PySpark;</li><li>Strong knowledge of SQL and experience with complex data transformations and query optimisation;</li><li>Experience with Delta Lake and analytical data modelling;</li><li>Experience in implementing data quality controls, data validation, data lineage and data historization;</li><li>Experience in testing, troubleshooting, performance optimisa",
-    "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T17:20:04+00:00",
-    "tags": [
-      "Computer Software",
-      "PRD",
-      "Remote"
-    ],
-    "match_score": 5,
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Software Engineer E-Commerce (m/w)",
-    "company": "Quantum Digital AG",
-    "location": "Dietlikon",
-    "description": "<p>Quantum Digital begeistert Unternehmen mit integrierten Kommunikationsl\u00f6sungen und unterst\u00fctzt diese langfristig bei deren Auftritt am Markt. Wir verbinden Technologie- mit Designverst\u00e4ndnis und entwickeln smarte L\u00f6sungen f\u00fcr E-Commerce und crossmediales Marketing.</p><p>F\u00fcr einen der gr\u00f6ssten B2B-Shops der Schweiz entwickeln wir seit Jahren die komplette Plattform: Shop, PIM, Schnittstellen zu SAP, Produktsuche und Apps. Heute arbeiten wir dabei mit KI-Agenten: Der Agent plant, analysiert und schreibt Code, die Entwickler geben die Richtung vor, pr\u00fcfen und entscheiden. Daf\u00fcr suchen wir Verst\u00e4rkung.</p><h2>Deine Aufgaben</h2><ul><li>Du entwickelst die Shop-Plattform weiter: Features, Bugfixes, Performance und Betrieb, vom Jira-Ticket bis zum Go-Live.Du kannst Anforderungen hinterfragen, Zusammenh\u00e4nge erkennen, sinnvolle L\u00f6sungen vorschlagen und diese auch produktiv zum Laufen bringen.</li><li>Du pflegst unser gemeinsames Kontext-Repo mit: Systembeschreibungen, Entscheide, Tickets und Coding Guidelines. Davon profitieren Menschen und Agenten gleichermassen.</li><li>Du bringst gewachsenen Code und neue Technologien zusammen. ColdFusion und SQL-Prozeduren mit \u00fcber zehn Jahren Geschichte stehen neben Vue 3, Python-Diensten und KI-Suche.</li><li>Du entwickelst unsere KI-basierten L\u00f6sungen weiter \u2013 von intelligenter Produktsuche \u00fcber Embeddings und RAG bis zu agentengest\u00fctzten Prozessen.</li><li>Du analysierst Fehler \u00fcber alle Schichten hinweg, im Austausch mit dem Kunden und in direktem Kontakt mit dem Fachbereich.</li></ul><h2>Unser Stack</h2><p>Bereich Technik Shop Adobe CF, Vue.js, SOLR, Microsoft SQL Server APIs, Schnittstellen, Microservices C# / .NET, Python Frontends Vue 3, TypeScript, Vite Suche Apache SOLR, Vektorsuche, Embeddings KI Claude Code; vLLM und Embedding-Modelle auf eigener GPU; Azure OpenAI; Neo4j Werkzeuge und Betrieb Git, Jira, nginx, AWS, eigenes Rechenzentrum</p><h2>Du bringst mit</h2><ul><li>Mehrere Jahre Erfahrung in der Softwareentwicklung,",
-    "url": "https://www.arbeitnow.ch/jobs/companies/quantum-digital-ag/software-engineer-e-commerce-m-w-dietlikon-456349",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T10:00:41+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 5,
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Azure"
-    ]
-  },
-  {
-    "title": "Full Stack / Software Engineer (m/w/d)",
-    "company": "Neotaste",
-    "location": "Berlin",
-    "description": "<h2><strong>Let us give you a taste</strong></h2><p style=\"min-height:1.5em\">Join us in revolutionizing the food-tech industry and become part of one of the fastest-growing restaurant-discovery platforms.</p><p style=\"min-height:1.5em\"></p><h2><strong>Your mission</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build and scale our user-facing web application and API, which reach millions of users</p></li><li><p style=\"min-height:1.5em\">Develop essential partner-facing and internal web applications that are crucial for NeoTaste's operational success and scalability</p></li><li><p style=\"min-height:1.5em\">Raise the quality of our existing codebase and actively look for ways to improve our tooling and development processes</p></li><li><p style=\"min-height:1.5em\">Collaborate closely with our product and design teams to discover, define and ship new features that improve the NeoTaste experience for users, partners and our team</p></li><li><p style=\"min-height:1.5em\">Write clean, efficient and scalable code, following best practices and making use of the latest Next.js, React and Node capabilities across the full stack</p></li><li><p style=\"min-height:1.5em\">Take an active part in sprint planning and refinement, helping to break down user stories and estimate the complexity of work</p></li><li><p style=\"min-height:1.5em\">Work closely with our data scientists to build features and ship experiments</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Your profile</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">You have a proven track record of developing and scaling high-quality web apps, with at least 2\u20133 years of working experience</p></li><li><p style=\"min-height:1.5em\">You are highly proficient in TypeScript/JavaScript, React, Next.js and Node, have worked across the full stack and bring solid experience with PostgreSQL</p></li><li><p style=\"min-height:1.5em\">You have navigated the entire software development lifec",
-    "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-24T12:40:20+00:00",
-    "tags": [
-      "Engineering"
-    ],
-    "match_score": 4,
-    "matched_skills": [
-      "JavaScript",
-      "React"
     ]
   },
   {
@@ -103,6 +47,56 @@
     "match_score": 2,
     "matched_skills": [
       "SQL"
+    ]
+  },
+  {
+    "title": "AI Engineer (f/m/d)",
+    "company": "Sonarsource",
+    "location": "Bochum",
+    "description": "<h3><strong>Position description</strong></h3>\n<div>\n<p>Help engineers spend less time on repetitive work. You will choose a workflow with a squad, build a small AI-assisted tool and measure whether it saves time without reducing quality.</p>\n<p>&nbsp;</p>\n</div>\n<div>&nbsp;</div><br><strong>What you will do</strong><br>\n<li>Automate a recurring engineering task with a clear human review step.</li>\n<li>Connect models to existing tools and handle failures predictably.</li>\n<li>Track quality, latency and cost before expanding to another squad.</li>\n\n<p>&nbsp;</p><br><strong>Experience and qualifications</strong><br>\n<li>Write maintainable software in Python or a comparable language.</li>\n<li>Evaluate model outputs against real examples and a simple baseline.</li>\n<li>Build reliable integrations with tests, monitoring and data control</li>\n<div>\n<h3><strong>Additional comments</strong></h3>\nThis role is based in Bochum. We are unable to consider candidates unwilling to be in Bochum, but we are willing to relocate the right candidate.</div><p>Find more <a href=\"https://www.arbeitnow.com/english-speaking-jobs\">English Speaking Jobs in Germany</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-26T03:09:34+00:00",
+    "tags": [
+      "Code Security"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Software Tester (m/w/d)",
+    "company": "MY Humancapital GmbH",
+    "location": "Munich",
+    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>M\u00fcnchen</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Software Tester (m/w/d)</strong>. Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet.</p><h3>Aufgaben</h3><ul><li>Als Software Tester (m/w/d) planen und f\u00fchren Sie manuelle und automatisierte Tests durch</li><li>Dabei analysieren Sie Anforderungen und leiten daraus strukturierte Testf\u00e4lle ab</li><li>Sie entwickeln und pflegen Testkonzepte sowie automatisierte Tests</li><li>Die Erfassung, Beschreibung und Weiterverfolgung von Softwarefehlern geh\u00f6rt zu Ihrem Aufgabenbereich</li><li>Dar\u00fcber hinaus arbeiten Sie eng mit der Entwicklung an der Qualit\u00e4tsverbesserung zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein abgeschlossenes Studium, wie Informatiker (m/w/d), Softwareentwickler (m/w/d) oder Wirtschaftsinformatiker (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Software Tester (m/w/d) oder Test Engineer (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in Programmiersprachen wie Java, C++ oder Python mit</li><li>Sichere Kenntnisse in Deutsch und Englisch bringen Sie mit</li><li>Teamgeist, kommunikative St\u00e4rke und eine sorgf\u00e4ltige Arbeitsweise zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Eine gesunde Work-Life-Balance wird gro\u00dfgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen k\u00f6nnen</li><li><strong>Positive Arbeitsatmosph\u00e4re</strong>: Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur</li><li><strong>Einarbeitung</strong>: Dank einer strukturierten Einarbeitung lernen Sie Ihr neues Aufgabengebiet Step-by-Step kennen, sodass Sie schnell eigenst\u00e4ndig arbeiten</li><li><strong>Tarifvertrag</strong>: Profitieren Sie gem\u00e4\u00df Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen</li><li><strong>Langfristigkeit</strong>: Das Team strebt nach einer langfristigen Zusammenarbeit und sucht lan",
+    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-25T18:00:51+00:00",
+    "tags": [
+      "Quality Assurance",
+      "Inspection"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Softwareentwickler Embedded Systems (m/w/d)",
+    "company": "MY Humancapital GmbH",
+    "location": "Dresden",
+    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>Dresden</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Softwareentwickler Embedded Systems (m/w/d)</strong>. Es erwartet Sie ein engagiertes Team, das Ihre Ideen sch\u00e4tzt und gemeinsam an innovativen Projekten w\u00e4chst.</p><h3>Aufgaben</h3><ul><li>Als Softwareentwickler Embedded Systems (m/w/d) entwickeln und bewerten Sie Architekturen f\u00fcr komplexe, verteilte Softwaresysteme</li><li>Dabei gestalten Sie modulare Softwarebausteine und Schnittstellen, die den Aufbau skalierbarer Systeme erm\u00f6glichen</li><li>Sie entwerfen verteilte Systemknoten auf Grundlage g\u00e4ngiger Betriebssystemarchitekturen, einschlie\u00dflich Echtzeitsystemen</li><li>Die Umsetzung von Kommunikationsstandards auf verschiedenen Hardware-Architekturen liegt in Ihrer Hand</li><li>Dar\u00fcber hinaus bringen Sie Ihre Ideen in Entwicklungsprojekte ein und arbeiten mit Partnern zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein Studium in Informatik, Informationssystemtechnik oder Elektrotechnik, wie Informatiker (m/w/d), Informationssystemtechniker (m/w/d) oder Elektroingenieur (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Softwareentwickler (m/w/d) oder Embedded-Systems-Entwickler (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in g\u00e4ngigen Programmiersprachen wie Python oder C/C++ sowie in netzwerkbasierter Kommunikation mit</li><li>Kenntnisse in Linux und Echtzeitsystemen sind von Vorteil</li><li>Eine strukturierte, analytische Arbeitsweise und Freude an der Teamarbeit zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-M\u00f6glichkeit</li><li><strong>Sicherheit</strong>: Langfristige Jobm\u00f6glichkeit in einer krisensicheren Branche</li><li><strong>Weiterentwicklung</strong>: Zahlreiche Weiterbildungs- und Entwicklungsm\u00f6glichkeiten</li><li><strong>Vielseitigkeit</strong>: Freuen Sie sich aufspannende und abwechslungsreiche T\u00e4",
+    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-25T18:00:48+00:00",
+    "tags": [
+      "Embedded Systems",
+      "Firmware Development"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
     ]
   },
   {
