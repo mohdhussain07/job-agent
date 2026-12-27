@@ -3,7 +3,7 @@
     "title": "Interim - Azure Data Platform Engineer",
     "company": "Athora Netherlands",
     "location": "Amsterdam, Noord-Holland, Nederland",
-    "description": "<h3>Wat je over ons moet weten?</h3><p>Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, Belgi\u00eb, Duitsland en Itali\u00eb. Wij zijn een sterk bedrijf met ruim \u00e9\u00e9n miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt.</p><h3>Wat ga je doen?</h3><p>Wij zoeken een ervaren Azure Data Platform Engineer die zich bezig gaat houden met het uitbreiden van de standaard platform functionaliteiten en beheer.<br><br>Belangrijkste doelen:<br>- Selectie en implementatie Issue management oplossing voor Data kwaliteit<br>- Uitbreiding van bestaande functionaliteiten voor implementatie Data kwaliteit binnen de organisatie (dashboarding, user interface)</p><h4>#LI-DNI</h4> <br> <h3>Wat vragen we van jou?</h3><p>- Aantoonbare ervaring met Azure cloud services en data engineering<br>- Kennis van tools zoals Databricks, Azure DevOps en Terraform<br>- Ervaring met het bouwen en beheren van webservices<br>- Vaardigheden in Python, PySpark, SQL en CI/CD-principes</p><h3>Opdrachtgegevens</h3><p>Termijn: 11 maanden</p><p>Startdatum: zo snel mogelijk</p><p>Maximum uurtarief (excl. BTW, incl. reiskosten en brokerfee): \u20ac108,00</p><p>Find <a href=\"https://www.arbeitnow.nl\">Jobs in Netherlands</a> on Arbeitnow</a>",
+    "description": "<h3>Wat je over ons moet weten?</h3><p>Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, Belgi\u00eb, Duitsland en Itali\u00eb. Wij zijn een sterk bedrijf met ruim \u00e9\u00e9n miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt.</p><h3>Wat ga je doen?</h3><p>Wij zoeken een ervaren Azure Data Platform Engineer die zich bezig gaat houden met het uitbreiden van de standaard platform functionaliteiten en beheer.<br><br>Belangrijkste doelen:<br>- Selectie en implementatie Issue management oplossing voor Data kwaliteit<br>- Uitbreiding van bestaande functionaliteiten voor implementatie Data kwaliteit binnen de organisatie (dashboarding, user interface)</p><h4>#LI-DNI</h4> <br> <h3>Wat vragen we van jou?</h3><p>- Aantoonbare ervaring met Azure cloud services en data engineering<br>- Kennis van tools zoals Databricks, Azure DevOps en Terraform<br>- Ervaring met het bouwen en beheren van webservices<br>- Vaardigheden in Python, PySpark, SQL en CI/CD-principes</p><h3>Opdrachtgegevens</h3><p>Termijn: 11 maanden</p><p>Startdatum: zo snel mogelijk</p><p>Maximum uurtarief (excl. BTW, incl. reiskosten en brokerfee): \u20ac108,00</p><p>Find more <a href=\"https://www.arbeitnow.nl/english-speaking-jobs\">English Speaking Jobs in Netherlands</a> on Arbeitnow</a>",
     "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779",
     "source": "Arbeitnow",
     "posted_at": "2026-12-25T15:31:24+00:00",
@@ -15,6 +15,78 @@
       "Python",
       "SQL",
       "Azure"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Lever Implementation Training Environment",
+    "location": "Berlin, Germany",
+    "description": "<div><span style=\"font-size: 11pt;\">Lever was founded eight years ago to tackle the most strategic challenge that companies face: how to recruit and hire top talent. We\u2019re building the next generation of hiring software that companies like Netflix, Yelp, Cirque du Soleil, Shopify, and Spotify rely on to grow their teams. We've rethought the talent acquisition paradigm and are the innovation leaders in our space and looking for the right people to join us as we scale.</span>&nbsp;<span style=\"font-size: 11pt;\">We\u2019re extraordinarily proud of the company we\u2019ve built so far (not to mention humbled to be recognized as the #1 place to work in San Francisco, as well as a top workplace in the entire United States). Our people are Lever\u2019s biggest competitive advantage and we\u2019ll continue investing in our \u201cLeveroos\u201d and people-first culture.&nbsp;&nbsp;</span>&nbsp;</div><div><br></div><div>We're hiring a data scientist!</div><br><strong>Requirements</strong><br><li>SQL</li><li>Python</li><li>C++</li><br><strong></strong><br><li><br></li><div>Benefits:</div><div>-</div><div>-</div><div>-</div><div>-</div><p>Find <a href=\"https://www.arbeitnow.com\">Jobs in Germany</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.com/jobs/companies/lever-implementation-training-environment/data-scientist-berlin-germany-493436",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-27T03:27:36+00:00",
+    "tags": [
+      "Data & Analytics"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Market Data Analyst - Dry Bulk",
+    "company": "Kpler",
+    "location": "United Kingdom",
+    "description": "<div>\n<p>At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors.</p>\n<p>Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 700 experts from 35+ countries works tirelessly to transform intricate data into actionable strategies, ensuring our clients stay ahead in a dynamic market landscape. Join us to leverage cutting-edge innovation for impactful results and experience unparalleled support on your journey to success.</p>\n</div><br><strong>Your future position:</strong><br><p>Kpler\u2019s Dry Bulk business is expanding, and we are looking for a Market Data Analyst \u2013 Dry Bulk to take ownership of data quality and operational processes across assigned geographical regions and product groups.</p>\n<p>While the position is internally known as Market Data Analyst - Metals &amp; Minerals, its scope extends across a broader range of dry bulk commodities, including ferrous and non-ferrous metals, solid fuels, and industrial minerals.</p>\n<p>This is a role for someone who wants to sit close to how global commodity markets actually move. You will combine strong SQL and Python skills with a curiosity about the real-world events shaping those movements - from shifting trade flows and supply chain disruptions to changes in industrial demand, policy, and pricing dynamics.</p>\n<p>You won\u2019t just be processing data. You will play a key role in turning complex, high-volume datasets into reliable market intelligence used by clients to understand what is happening in global physical markets. Your work will directly influence how accurately we reflect real-world commodity flows.</p>\n<p>&nbsp;</p><br><strong>Your mission is to:</strong><br><div>\n\n<li>\n<p>Take charge of specific regions and product groups, ensuring the hi",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-27T03:27:34+00:00",
+    "tags": [
+      "Ags & Dry"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Full Stack Software Engineer",
+    "company": "SkyCell AG",
+    "location": "Remote",
+    "description": "<p>Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.</p><p></p><p>\u00f0\u009f\u0093\u008d <strong>Location:</strong> We are open to candidates based anywhere within Poland, Spain and Romania, with <strong>remote full working available within these countries</strong>. </p><p></p><p>Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions.</p><p>Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide.</p><p>Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains.</p><p></p><p><strong>Why SkyCell?</strong></p><p>\u00f0\u009f\u008c\u00b1 Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare.</p><p>\u00f0\u009f\u009a\u0080 Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation.</p><p>\u00f0\u009f\u008c\u008e Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way.</p><p>\u00f0\u009f\u0092\u00a1 Growth Opportunities: We believe in investing in our people \u00e2\u0080\u0093 continuous learning and development are key pillars of SkyCell.</p><p>\u00f0\u009f\u008f\u0086 Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a \u00e2\u0080\u0098Great Place to work",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-26T00:00:04+00:00",
+    "tags": [
+      "full stack",
+      "dev",
+      "design",
+      "react",
+      "front end",
+      "infosec",
+      "docker",
+      "technical",
+      "customer support",
+      "testing",
+      "marketing",
+      "quality assurance",
+      "finance",
+      "java",
+      "postgres",
+      "typescript",
+      "api",
+      "ops",
+      "sys admin",
+      "medical",
+      "engineer",
+      "backend",
+      "digital nomad"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "React"
     ]
   },
   {
@@ -50,15 +122,31 @@
     ]
   },
   {
-    "title": "AI Engineer (f/m/d)",
-    "company": "Sonarsource",
-    "location": "Bochum",
-    "description": "<h3><strong>Position description</strong></h3>\n<div>\n<p>Help engineers spend less time on repetitive work. You will choose a workflow with a squad, build a small AI-assisted tool and measure whether it saves time without reducing quality.</p>\n<p>&nbsp;</p>\n</div>\n<div>&nbsp;</div><br><strong>What you will do</strong><br>\n<li>Automate a recurring engineering task with a clear human review step.</li>\n<li>Connect models to existing tools and handle failures predictably.</li>\n<li>Track quality, latency and cost before expanding to another squad.</li>\n\n<p>&nbsp;</p><br><strong>Experience and qualifications</strong><br>\n<li>Write maintainable software in Python or a comparable language.</li>\n<li>Evaluate model outputs against real examples and a simple baseline.</li>\n<li>Build reliable integrations with tests, monitoring and data control</li>\n<div>\n<h3><strong>Additional comments</strong></h3>\nThis role is based in Bochum. We are unable to consider candidates unwilling to be in Bochum, but we are willing to relocate the right candidate.</div><p>Find more <a href=\"https://www.arbeitnow.com/english-speaking-jobs\">English Speaking Jobs in Germany</a> on Arbeitnow</a>",
-    "url": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
+    "title": "Enterprise Migrations Practice Area Lead",
+    "company": "Infinite Lambda",
+    "location": "London",
+    "description": "<h2><strong>About us</strong></h2><p style=\"min-height:1.5em\">Infinite Lambda is a data and AI consultancy that helps the world\u2019s leading companies become data-first. We design and build modern, cloud-native data platforms, and we help our clients turn them into real business value with AI.</p><p style=\"min-height:1.5em\">We\u2019re one of Europe\u2019s fastest-growing consultancies, and we\u2019re now a global team across three regions. Headquartered in London, we have engineers and consultants in the United States, the UK, France, Italy, Hungary, Slovakia, Romania, Bulgaria, Vietnam and Singapore. We\u2019re also building new teams in Brazil, Argentina and Chile.</p><p style=\"min-height:1.5em\">Our mission is to bring exceptional people together to make an impact where technology meets sustainable growth. You\u2019ll work alongside experts in dbt, Snowflake and the wider modern data stack on complex, meaningful projects, in a culture built on curiosity, experimentation and continuous learning.</p><p style=\"min-height:1.5em\">We\u2019re a diverse team, and we want everyone to feel comfortable being themselves at work. If you want to grow fast, learn constantly and help shape where we go next, we\u2019d love to hear from you.</p><p style=\"min-height:1.5em\"></p><h2><strong>About the role</strong></h2><p style=\"min-height:1.5em\">Every enterprise wants to be AI-ready, and most are held back by legacy data estates built over decades. As Enterprise Migrations Practice Area Lead, you\u2019ll own how Infinite Lambda solves that problem: moving the world\u2019s largest organisations off Informatica, Talend, SSIS/SQL Server, DataStage, stored procedures and, increasingly, SAS and Alteryx, onto modern platforms ready for AI.</p><p style=\"min-height:1.5em\">Enterprise migrations are a core pillar of our growth strategy, and this role sets the standard for how we deliver them globally. The practice spans the full migration lifecycle:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Assess:</strong> Esta",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/infinite-lambda/enterprise-migrations-practice-area-lead-london-234462",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-26T03:09:34+00:00",
+    "posted_at": "2026-12-27T09:40:21+00:00",
     "tags": [
-      "Code Security"
+      "Engineering"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "title": "BI Engineer",
+    "company": "Jobgether",
+    "location": "France",
+    "description": "<div>\n<p data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a&nbsp;</strong></span><strong><span data-d-stream-run=\"\" data-d-text-flow=\"run\">BI Engineer</span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> based in </span><span data-d-stream-run=\"\" data-d-text-flow=\"run\">France</span><span data-d-stream-run=\"\" data-d-text-flow=\"run\">.</span></strong></p>\n<p data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\">As a BI Engineer, you will play a key role in transforming raw data into meaningful insights that support strategic and operational decisions. You will join a collaborative Data &amp; AI team working across an international, remote-first environment. Your mission will be to develop interactive dashboards, reliable reporting solutions, and scalable data models that improve business visibility. Working closely with data specialists and business stakeholders, you will help make complex information accessible and actionable. You will also leverage AI-powered tools to accelerate analysis, improve reporting quality, and uncover valuable insights. This is an opportunity to combine technical expertise, analytical thinking, and innovation while contributing to a growing technology-driven organisation.</span></p>\n</div><br><strong>Accountabilities:</strong><br><div>\n\n<li>\n<div>\n<div>\n<p>Design, develop, and maintain interactive dashboards and reports using Power BI, translating complex datasets into clear and actionable visualisations.</p>\n</div>\n</div>\n</li>\n<li>\n<div>\n<div>\n<p>Build and transform data models using Python, particularly pandas, and analytical tools such as Plotly or Streamlit.</p>\n</div>\n</div>\n</li>\n<li>\n<div>\n<div>\n<p>Collaborate with Data Engineers to understand data structures and ensure reporting solutions rely on clean, accurate",
+    "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-27T03:27:35+00:00",
+    "tags": [
+      "IT"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -66,53 +154,36 @@
     ]
   },
   {
-    "title": "Software Tester (m/w/d)",
-    "company": "MY Humancapital GmbH",
-    "location": "Munich",
-    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>M\u00fcnchen</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Software Tester (m/w/d)</strong>. Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet.</p><h3>Aufgaben</h3><ul><li>Als Software Tester (m/w/d) planen und f\u00fchren Sie manuelle und automatisierte Tests durch</li><li>Dabei analysieren Sie Anforderungen und leiten daraus strukturierte Testf\u00e4lle ab</li><li>Sie entwickeln und pflegen Testkonzepte sowie automatisierte Tests</li><li>Die Erfassung, Beschreibung und Weiterverfolgung von Softwarefehlern geh\u00f6rt zu Ihrem Aufgabenbereich</li><li>Dar\u00fcber hinaus arbeiten Sie eng mit der Entwicklung an der Qualit\u00e4tsverbesserung zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein abgeschlossenes Studium, wie Informatiker (m/w/d), Softwareentwickler (m/w/d) oder Wirtschaftsinformatiker (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Software Tester (m/w/d) oder Test Engineer (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in Programmiersprachen wie Java, C++ oder Python mit</li><li>Sichere Kenntnisse in Deutsch und Englisch bringen Sie mit</li><li>Teamgeist, kommunikative St\u00e4rke und eine sorgf\u00e4ltige Arbeitsweise zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Eine gesunde Work-Life-Balance wird gro\u00dfgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen k\u00f6nnen</li><li><strong>Positive Arbeitsatmosph\u00e4re</strong>: Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur</li><li><strong>Einarbeitung</strong>: Dank einer strukturierten Einarbeitung lernen Sie Ihr neues Aufgabengebiet Step-by-Step kennen, sodass Sie schnell eigenst\u00e4ndig arbeiten</li><li><strong>Tarifvertrag</strong>: Profitieren Sie gem\u00e4\u00df Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen</li><li><strong>Langfristigkeit</strong>: Das Team strebt nach einer langfristigen Zusammenarbeit und sucht lan",
-    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
+    "title": "Software Test Engineer",
+    "company": "SwissPeak Partners GmbH",
+    "location": "Remote job",
+    "description": "<p style=\"text-align:start;\">Wir rekrutieren einen Software Test Engineer (m/w/d) f\u00fcr ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.</p><p style=\"text-align:start;\">Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualit\u00e4tsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt \u00fcberwiegend auf manuellem Testing, mit der M\u00f6glichkeit, sp\u00e4ter in die Automatisierung hineinzuwachsen.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Must-have Anforderungen</strong></p><ul><li><p>Mehrj\u00e4hrige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten</p></li><li><p>Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray</p></li><li><p>Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform</p></li><li><p>Sehr gutes Deutsch und fliessendes Englisch</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Nice-to-have Anforderungen</strong></p><ul><li><p>ISTQB Zertifizierung</p></li><li><p>Kenntnisse in Power Platform oder Azure</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Das erwartet dich</strong></p><ul><li><p>Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im B\u00fcro arbeitest</p></li><li><p>Flache Hierarchien</p></li><li><p>Grossz\u00fcgige Weiterbildungsf\u00f6rderung</p></li><li><p>Halbtax, Gesundheitsangebote, gemeinsame Anl\u00e4sse</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\">Interessiert an weiteren Informationen? Melde dich gerne unter <a rel=\"noopener\" target=\"_blank\" ---------- oder bewirb dich direkt!</p><p style=\"min-height: 1.7em;\"></p> <br> <p>Find",
+    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-25T18:00:51+00:00",
+    "posted_at": "2026-12-27T09:31:30+00:00",
     "tags": [
-      "Quality Assurance",
-      "Inspection"
+      "Software Engineering",
+      "Remote"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Python"
+      "Azure"
     ]
   },
   {
-    "title": "Softwareentwickler Embedded Systems (m/w/d)",
-    "company": "MY Humancapital GmbH",
-    "location": "Dresden",
-    "description": "<p>F\u00fcr unser Partnerunternehmen in <strong>Dresden</strong> suchen wir Sie zum n\u00e4chstm\u00f6glichen Zeitpunkt als <strong>Softwareentwickler Embedded Systems (m/w/d)</strong>. Es erwartet Sie ein engagiertes Team, das Ihre Ideen sch\u00e4tzt und gemeinsam an innovativen Projekten w\u00e4chst.</p><h3>Aufgaben</h3><ul><li>Als Softwareentwickler Embedded Systems (m/w/d) entwickeln und bewerten Sie Architekturen f\u00fcr komplexe, verteilte Softwaresysteme</li><li>Dabei gestalten Sie modulare Softwarebausteine und Schnittstellen, die den Aufbau skalierbarer Systeme erm\u00f6glichen</li><li>Sie entwerfen verteilte Systemknoten auf Grundlage g\u00e4ngiger Betriebssystemarchitekturen, einschlie\u00dflich Echtzeitsystemen</li><li>Die Umsetzung von Kommunikationsstandards auf verschiedenen Hardware-Architekturen liegt in Ihrer Hand</li><li>Dar\u00fcber hinaus bringen Sie Ihre Ideen in Entwicklungsprojekte ein und arbeiten mit Partnern zusammen</li></ul><h3>Anforderungen</h3><ul><li>Sie haben ein Studium in Informatik, Informationssystemtechnik oder Elektrotechnik, wie Informatiker (m/w/d), Informationssystemtechniker (m/w/d) oder Elektroingenieur (m/w/d)</li><li>Idealerweise haben Sie bereits Erfahrung als Softwareentwickler (m/w/d) oder Embedded-Systems-Entwickler (m/w/d) gesammelt</li><li>Sie bringen Kenntnisse in g\u00e4ngigen Programmiersprachen wie Python oder C/C++ sowie in netzwerkbasierter Kommunikation mit</li><li>Kenntnisse in Linux und Echtzeitsystemen sind von Vorteil</li><li>Eine strukturierte, analytische Arbeitsweise und Freude an der Teamarbeit zeichnen Sie aus</li></ul><h3>Benefits</h3><ul><li><strong>Work-Life-Balance</strong>: Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-M\u00f6glichkeit</li><li><strong>Sicherheit</strong>: Langfristige Jobm\u00f6glichkeit in einer krisensicheren Branche</li><li><strong>Weiterentwicklung</strong>: Zahlreiche Weiterbildungs- und Entwicklungsm\u00f6glichkeiten</li><li><strong>Vielseitigkeit</strong>: Freuen Sie sich aufspannende und abwechslungsreiche T\u00e4",
-    "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
+    "title": "Avaloq-Developer Credit und IT-Processes",
+    "company": "coni+partner AG",
+    "location": "Z\u00fcrich",
+    "description": "<p>coni + partner ist ein seit 1993 bestehendes Beratungshaus mit Sitz in Z\u00fcrich und Niederlassungen in D\u00fcsseldorf und Shanghai. Unsere St\u00e4rke ist die passgenaue Besetzung von Positionen entsprechend der Unternehmenskultur, unter genauer Betrachtung fachlicher Kompetenzen, Referenzen und \u00absoft skills\u00bb der Kandidaten.</p><p>Unser Kunde ist eine Privatbank in Z\u00fcrich. Wir suchen einen Informatiker (m, w, d) als</p><p><strong>Avaloq-Developer Credit und IT-Processes</strong></p><p>Ihre Aufgaben:</p><p>Verantwortlich f\u00fcr die Entwicklung und Pflege des Bereichs Kredit und Prozesse / Betreuung der Kreditfunktionen  innerhalb des Kernbankensystems f\u00fcr Finanzierungen, Hypotheken, Darlehen, Sicherheiten, etc. / Erarbeitung der funktionalen Anforderungen, Weiterentwicklung von  Standardmodulen und Schnittstellen sowie Sicherzustellung technischer Standards / Als Bindeglied zwischen der IT und der Kreditabteilung selbst\u00e4ndige Abwicklung von Produktions-Rollouts, Unterst\u00fctzung von Testkampagnen, Fehlerbehebung und L\u00f6sung von Produktionsproblemen, um eine hohe Qualit\u00e4t sicherzustellen / Anpassung und Pr\u00fcfung der Dokumentation bez\u00fcglich der umgesetzten Anforderungen / Zusammenarbeit mit Entwicklern in verwandten Bereichen sowie internen und externen Stakeholdern / Proaktive Gestaltung des Entwicklungslebenszyklus und Steigerung der Effizienz in den Arbeitsabl\u00e4ufen / Ad-hoc Projekte.</p><p>Ihr Profil:</p><p>Bachelor oder Master in Informatik, Engineering / Avaloq-Erfahrung / Bankerfahrung im Private Banking oder Asset Management von Vorteil / Berufserfahrung im Bereich der Entwicklung von Kernbankensystemen / Kenntnisse in SQL, PL/SQL, relationalen Datenbanken und UNIX / Analytische Pers\u00f6nlichkeit mit Probleml\u00f6sungskompetenz und Interesse am gesamten Entwicklungslebenszyklus / Ausgepr\u00e4gte Teamorientierung, um Wissen mit anderen Avaloq-Spezialisten und relevante Informationen mit den Stakeholdern zu teilen /  F\u00e4higkeit, durch Abw\u00e4gung von Problemen und Priorit\u00e4tensetzung pragmatisch",
+    "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/avaloq-developer-credit-und-it-processes-zurich-371717",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-25T18:00:48+00:00",
+    "posted_at": "2026-12-27T06:00:51+00:00",
     "tags": [
-      "Embedded Systems",
-      "Firmware Development"
+      "Software Development"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "R&D Development Engineer",
-    "company": "Optotune",
-    "location": "Dietikon, Zurich",
-    "description": "<p>Are you passionate about cutting-edge technologies and eager to turn innovative ideas into reality? Join our dynamic, multidisciplinary R&amp;D team and contribute to the development of breakthrough optical technologies. As a Development Engineer, you will play a key role in transforming advanced technologies into market-ready products. Working across mechanical, optical, electrical, and materials engineering, you will focus on developing innovative solutions in optical sensing and actuation.</p><br><strong>Tasks</strong><br>\n<li>Work on a new technology at the interface of mechanical, optical, electrical and materials engineering as part of a large multidisciplinary development team</li>\n<li>Take ownership of the full prototyping cycle, from design and simulation to assembly and testing, e.g. for an optical sensor system</li>\n<li>AI-supported design and simulation with series production in mind, using tools such as SOLIDWORKS, Zemax and COMSOL</li>\n<li>Translate optical requirements into mechanical designs for precise positioning and alignment</li>\n<li>Take ownership of the full prototyping cycle for optical sensors, from design and simulation to assembly and testing</li>\n<li>Document test results and adapt the design and test plan with the team as requirements evolve</li>\n<li>Prepare for and participate in design reviews, and present and discuss technical approaches, solutions and results with the team</li>\n<br><strong>Requirements</strong><br>\n<li>MSc or PhD in mechanical or electrical engineering, physics, materials science or equivalent (Uni or FH)</li>\n<li>At least 2 years of hands-on experience in mechanical design and 3D CAD, in an optics lab, or both</li>\n<li>You have a passion for new technology and bringing it to life</li>\n<li>You seek out fast-paced technology development and are interested in working in a team where new findings can quickly change priorities and design requirements</li>\n<li>Experience in data acquisition and analysis with Python (or ",
-    "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-development-engineer-dietikon-zurich-106462",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-25T03:07:24+00:00",
-    "tags": [
-      "Optotune"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
+      "SQL"
     ]
   }
 ]
