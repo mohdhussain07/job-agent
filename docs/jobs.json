@@ -38,6 +38,24 @@
     ]
   },
   {
+    "title": "Senior Full-Stack Developer (m/w/d) \u2013 PHP/Symfony",
+    "company": "Girona Softwareentwicklung GmbH",
+    "location": "Berlin",
+    "description": "<p>Der Plan steht: Jetzt fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React.</p><h2>Auf einen Blick</h2><p>Stack: PHP 8.1 (Legacy) \u2192 Symfony \u00b7 jQuery/Vanilla-JS \u2192 React \u00b7 MySQL/MariaDB, SingleStore \u00b7 Git, CI/CD</p><p>Deutsch: mindestens C1 (Voraussetzung)</p><p>Gehalt: 52.000\u201362.000 \u20ac brutto/Jahr, f\u00fcr au\u00dfergew\u00f6hnliche Profile auch mehr \u00b7 unbefristet, Vollzeit</p><p>Arbeitsmodell: hybrid, 3 Tage B\u00fcro / 2 Tage remote</p><p>Standort: Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)</p><h2>Die Rolle</h2><p>Unser Produkt Konsentas l\u00e4uft t\u00e4glich in B\u00fcrger\u00e4mtern in ganz Deutschland, und es ist \u00fcber viele Jahre gewachsen: Das Backend l\u00e4uft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazit\u00e4t.</p><p>Du entwickelst Features, pflegst und modernisierst den bestehenden Code, f\u00fchrst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenst\u00e4ndig technische Entscheidungen im Arbeitsalltag. Au\u00dferdem begleitest du unsere zwei Auszubildenden fachlich und nimmst gelegentlich an Kundenterminen teil.</p><h2>Dein Profil</h2><p><strong>Erfahrung: </strong>etwa 4\u20135 Jahre in der professionellen Softwareentwicklung (ein Richtwert, keine harte Grenze)</p><p><strong>PHP:</strong> Fundiertes modernes PHP 8.x und praktische Erfahrung mit Symfony</p><p><strong>Legacy-Code:</strong> Du gehst sicher mit gewachsenen Codebasen um. Du refaktorierst, debuggst und entwickelst weiter, ohne alles neu zu schreiben.</p><p><strong>JavaScript/React: </strong>solide Erfahrung im Frontend, jQuery schreckt dich nicht ab</p><p><strong>Datenbanken:</strong> relationale Datenbanken wie MySQL/MariaDB oder SingleStore und sicherer Umgang mit SQL</p><p><strong>Tooling: </strong>Git und Arbeit mit CI/CD</p><p><strong>AI:</strong> produktiver Einsatz von KI-Tools wie Claude Code oder Codex</p><p><s",
+    "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-29T09:30:46+00:00",
+    "tags": [
+      "Software Development"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "JavaScript",
+      "React",
+      "SQL"
+    ]
+  },
+  {
     "title": "CUDA Python Technical Product Manager",
     "company": "NVIDIA",
     "location": "US Only",
@@ -67,72 +85,6 @@
     "match_score": 2,
     "matched_skills": [
       "SQL"
-    ]
-  },
-  {
-    "title": "Software Engineer Python (Mid/Senior) (m/f/d) \u2013 Berlin, Hybrid | momox fashionMid or Senior Software",
-    "company": "momox",
-    "location": "Berlin",
-    "description": "<p>Join Solaris Fashion in Berlin (hybrid) and build the technology behind momox fashion: the services that bring more than a million second-hand items to our shop and to marketplaces across Europe, giving used clothes a new home. We are three engineers and a product owner, own everything between warehouse and customer, ship several times a day and write most of our code with AI coding agents. You are pragmatic, take ownership and work with merchandising, pricing, marketing and accounting.</p>\n<h2>Your mission</h2>\n<ul>\n<li>Build and run the event-driven Python services that move every item from our warehouse to the momox fashion shop and external marketplaces, and keep prices, stock and sold-out status in sync within seconds</li>\n<li>Connect new marketplaces and sales channels</li>\n<li>Own the order-to-cash flow: orders, payments, invoices, returns and refunds</li>\n<li>Take ownership of your services in production: monitoring, alerting, performance, cost and security</li>\n<li>Share your expertise in code reviews and knowledge sharing, improve engineering practices and actively contribute to agile ceremonies</li>\n</ul>\n<h2>Our Tech Stack</h2>\n<ul>\n<li>Python, FastAPI, Django</li>\n<li>Google Cloud: GKE, Pub/Sub, Cloud SQL</li>\n<li>PostgreSQL, MySQL, Redis</li>\n<li>Docker, Kubernetes, GitLab CI/CD</li>\n<li>Grafana, Sentry, OpenTelemetry</li>\n<li>Shopify, eBay and other marketplace APIs</li>\n<li>DDD, pytest, mypy</li>\n<li>AI-assisted development and agentic workflows</li>\n</ul>\n<h2>Your profile</h2>\n<ul>\n<li>Several years of professional experience with Python and FastAPI or Django</li>\n<li>Proven experience with distributed, event-driven systems (for example Pub/Sub, Kafka or RabbitMQ) and cloud technologies, preferably GCP</li>\n<li>Experience running your own services on Kubernetes, including observability and incident handling</li>\n<li>Experience using AI-assisted development tools and coding agents to deliver software efficiently while maintaining high-quality stan",
-    "url": "https://www.arbeitnow.com/jobs/companies/momox/software-engineer-python-mid-senior-berlin-hybrid-momox-fashionmid-or-senior-software-75544",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-28T10:30:39+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python",
-      "SQL",
-      "Agile"
-    ]
-  },
-  {
-    "title": "Werkstudent:in Bioinformatik - Mikrobiom",
-    "company": "Spira Labs GmbH",
-    "location": "Munich",
-    "description": "<h2>\u00dcber die Position</h2><p>Als Werkstudent:in entwickelst du die bioinformatische Auswertung f\u00fcr ein Mikrobiom-Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen und technischen Team zusammen und \u00fcberf\u00fchrst metagenomische Methoden in reproduzierbare Analysen, die wir im Produkt einsetzen k\u00f6nnen. Deine Arbeit tr\u00e4gt direkt dazu bei, wie verl\u00e4sslich wir Mikrobiomdaten auswerten und wie gut sich die Ergebnisse nachvollziehen lassen.</p><h2>Deine Aufgaben</h2><ul><li><p>Metagenomische Sequenzierungsdaten auswerten, von der Qualit\u00e4tskontrolle bis zur taxonomischen und funktionellen Profilierung.</p></li><li><p>Analysewerkzeuge und Referenzdatenbanken vergleichen und gemeinsam mit dem Team entscheiden, welche Methoden f\u00fcr unsere Fragestellungen geeignet sind.</p></li><li><p>Bioinformatische Pipelines implementieren, testen und dokumentieren, damit sie sich mit neuen Datens\u00e4tzen zuverl\u00e4ssig ausf\u00fchren lassen.</p></li><li><p>Analyseergebnisse gemeinsam mit dem wissenschaftlichen Team einordnen und methodische Grenzen sichtbar machen.</p></li></ul><h2>Dein Profil</h2><ul><li><p>Du bist in einem Masterstudiengang in Bioinformatik, Computational Biology oder einem verwandten Fach eingeschrieben.</p></li><li><p>Du hast bereits selbst metagenomische Sequenzierungsdaten ausgewertet, zum Beispiel in einem Forschungsprojekt, einer Abschlussarbeit oder einem Praktikum. Erfahrung mit Shotgun-Metagenomik ist besonders relevant.</p></li><li><p>Du arbeitest sicher mit Linux und der Kommandozeile und setzt bioinformatische Analysen in Python um.</p></li><li><p>Du kannst erkl\u00e4ren, warum du eine Analysemethode gew\u00e4hlt hast, wie du ihre Ergebnisse \u00fcberpr\u00fcfst und wo ihre Grenzen liegen.</p></li><li><p>Du verf\u00fcgst \u00fcber sehr gute Englischkenntnisse in Wort und Schrift und kannst technische und wissenschaftliche Themen auf Englisch besprechen und dokumentieren.</p></li><li><p>Erfahrung mit Workflow-Tools wie Nextflow oder Snakemake sowie mit dem Betrieb von An",
-    "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-bioinformatik-mikrobiom-munich-128904",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-28T09:30:49+00:00",
-    "tags": [
-      "Data Scientist"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "Werkstudent:in Software & KI",
-    "company": "Spira Labs GmbH",
-    "location": "Munich",
-    "description": "<h2>\u00dcber die Position</h2><p>Als Werkstudent:in entwickelst du zentrale Softwarekomponenten f\u00fcr ein Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen Team zusammen und \u00fcbersetzt fachliche Methoden in verl\u00e4ssliche Software. Dabei gestaltest du mit, wie wir Daten verarbeiten, Analysen durchf\u00fchren und KI dort einsetzen, wo sie fachlich einen Mehrwert liefert.</p><p>Du begleitest deine L\u00f6sungen von der ersten Umsetzung bis in den produktiven Betrieb. Deine Arbeit beeinflusst direkt, wie zuverl\u00e4ssig und nachvollziehbar die Ergebnisse unseres Produkts sind.</p><p></p><h2>Deine Aufgaben</h2><ul><li><p>Wissenschaftliche Anforderungen gemeinsam mit dem Team konkretisieren und in Datenpipelines, Analyse-Workflows und APIs umsetzen.</p></li><li><p>KI-Anwendungen entwickeln, geeignete Modelle und Werkzeuge ausw\u00e4hlen und ihre Ergebnisse systematisch evaluieren.</p></li><li><p>Software produktionsreif machen und betreiben. Dazu geh\u00f6ren automatisierte Tests, ein sauberer Umgang mit Fehlerf\u00e4llen und Monitoring.</p></li><li><p>Technische Entscheidungen mitgestalten, damit wir die Software mit neuen Daten und Methoden zuverl\u00e4ssig weiterentwickeln k\u00f6nnen.</p></li></ul><p></p><h2>Dein Profil</h2><ul><li><p>Du studierst Informatik, Data Science, Bioinformatik oder ein vergleichbares Fach und programmierst sicher in Python und dem Terminal.</p></li><li><p>Du hast bereits eine KI-Anwendung selbst umgesetzt und kannst erkl\u00e4ren, wie du ihre Ergebnisse gepr\u00fcft, Fehlerf\u00e4lle behandelt und die Anwendung f\u00fcr den Einsatz vorbereitet hast.</p></li><li><p>Du verf\u00fcgst \u00fcber sehr gute Englischkenntnisse in Wort und Schrift und kannst technische und wissenschaftliche Themen auf Englisch besprechen und dokumentieren.</p></li><li><p>Du m\u00f6chtest Verantwortung daf\u00fcr \u00fcbernehmen, dass deine L\u00f6sungen im laufenden Betrieb zuverl\u00e4ssig funktionieren und f\u00fcr andere wartbar bleiben.</p></li><li><p>Du arbeitest gerne mit Menschen aus anderen Fachgebieten zusammen und fragst nach,",
-    "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-28T09:30:48+00:00",
-    "tags": [
-      "Data Scientist"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "BI Engineer",
-    "company": "Jobgether",
-    "location": "France",
-    "description": "<div>\n<p data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\"><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a&nbsp;</strong></span><strong><span data-d-stream-run=\"\" data-d-text-flow=\"run\">BI Engineer</span><span data-d-stream-run=\"\" data-d-text-flow=\"run\"> based in </span><span data-d-stream-run=\"\" data-d-text-flow=\"run\">France</span><span data-d-stream-run=\"\" data-d-text-flow=\"run\">.</span></strong></p>\n<p data-d-text-flow=\"\" data-d-component=\"text\"><span data-d-stream-run=\"\" data-d-text-flow=\"run\">As a BI Engineer, you will play a key role in transforming raw data into meaningful insights that support strategic and operational decisions. You will join a collaborative Data &amp; AI team working across an international, remote-first environment. Your mission will be to develop interactive dashboards, reliable reporting solutions, and scalable data models that improve business visibility. Working closely with data specialists and business stakeholders, you will help make complex information accessible and actionable. You will also leverage AI-powered tools to accelerate analysis, improve reporting quality, and uncover valuable insights. This is an opportunity to combine technical expertise, analytical thinking, and innovation while contributing to a growing technology-driven organisation.</span></p>\n</div><br><strong>Accountabilities:</strong><br><div>\n\n<li>\n<div>\n<div>\n<p>Design, develop, and maintain interactive dashboards and reports using Power BI, translating complex datasets into clear and actionable visualisations.</p>\n</div>\n</div>\n</li>\n<li>\n<div>\n<div>\n<p>Build and transform data models using Python, particularly pandas, and analytical tools such as Plotly or Streamlit.</p>\n</div>\n</div>\n</li>\n<li>\n<div>\n<div>\n<p>Collaborate with Data Engineers to understand data structures and ensure reporting solutions rely on clean, accurate",
-    "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/bi-engineer-france-31343",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-27T03:27:35+00:00",
-    "tags": [
-      "IT"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
     ]
   },
   {
