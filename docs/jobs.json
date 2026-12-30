@@ -38,24 +38,6 @@
     ]
   },
   {
-    "title": "Senior Full-Stack Developer (m/w/d) \u2013 PHP/Symfony",
-    "company": "Girona Softwareentwicklung GmbH",
-    "location": "Berlin",
-    "description": "<p>Der Plan steht: Jetzt fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React.</p><h2>Auf einen Blick</h2><p>Stack: PHP 8.1 (Legacy) \u2192 Symfony \u00b7 jQuery/Vanilla-JS \u2192 React \u00b7 MySQL/MariaDB, SingleStore \u00b7 Git, CI/CD</p><p>Deutsch: mindestens C1 (Voraussetzung)</p><p>Gehalt: 52.000\u201362.000 \u20ac brutto/Jahr, f\u00fcr au\u00dfergew\u00f6hnliche Profile auch mehr \u00b7 unbefristet, Vollzeit</p><p>Arbeitsmodell: hybrid, 3 Tage B\u00fcro / 2 Tage remote</p><p>Standort: Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)</p><h2>Die Rolle</h2><p>Unser Produkt Konsentas l\u00e4uft t\u00e4glich in B\u00fcrger\u00e4mtern in ganz Deutschland, und es ist \u00fcber viele Jahre gewachsen: Das Backend l\u00e4uft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazit\u00e4t.</p><p>Du entwickelst Features, pflegst und modernisierst den bestehenden Code, f\u00fchrst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenst\u00e4ndig technische Entscheidungen im Arbeitsalltag. Au\u00dferdem begleitest du unsere zwei Auszubildenden fachlich und nimmst gelegentlich an Kundenterminen teil.</p><h2>Dein Profil</h2><p><strong>Erfahrung: </strong>etwa 4\u20135 Jahre in der professionellen Softwareentwicklung (ein Richtwert, keine harte Grenze)</p><p><strong>PHP:</strong> Fundiertes modernes PHP 8.x und praktische Erfahrung mit Symfony</p><p><strong>Legacy-Code:</strong> Du gehst sicher mit gewachsenen Codebasen um. Du refaktorierst, debuggst und entwickelst weiter, ohne alles neu zu schreiben.</p><p><strong>JavaScript/React: </strong>solide Erfahrung im Frontend, jQuery schreckt dich nicht ab</p><p><strong>Datenbanken:</strong> relationale Datenbanken wie MySQL/MariaDB oder SingleStore und sicherer Umgang mit SQL</p><p><strong>Tooling: </strong>Git und Arbeit mit CI/CD</p><p><strong>AI:</strong> produktiver Einsatz von KI-Tools wie Claude Code oder Codex</p><p><s",
-    "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-29T09:30:46+00:00",
-    "tags": [
-      "Software Development"
-    ],
-    "match_score": 3,
-    "matched_skills": [
-      "JavaScript",
-      "React",
-      "SQL"
-    ]
-  },
-  {
     "title": "CUDA Python Technical Product Manager",
     "company": "NVIDIA",
     "location": "US Only",
@@ -88,36 +70,67 @@
     ]
   },
   {
-    "title": "Software Test Engineer",
-    "company": "SwissPeak Partners GmbH",
-    "location": "Remote job",
-    "description": "<p style=\"text-align:start;\">Wir rekrutieren einen Software Test Engineer (m/w/d) f\u00fcr ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.</p><p style=\"text-align:start;\">Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualit\u00e4tsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt \u00fcberwiegend auf manuellem Testing, mit der M\u00f6glichkeit, sp\u00e4ter in die Automatisierung hineinzuwachsen.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Must-have Anforderungen</strong></p><ul><li><p>Mehrj\u00e4hrige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten</p></li><li><p>Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray</p></li><li><p>Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform</p></li><li><p>Sehr gutes Deutsch und fliessendes Englisch</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Nice-to-have Anforderungen</strong></p><ul><li><p>ISTQB Zertifizierung</p></li><li><p>Kenntnisse in Power Platform oder Azure</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\"><strong>Das erwartet dich</strong></p><ul><li><p>Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im B\u00fcro arbeitest</p></li><li><p>Flache Hierarchien</p></li><li><p>Grossz\u00fcgige Weiterbildungsf\u00f6rderung</p></li><li><p>Halbtax, Gesundheitsangebote, gemeinsame Anl\u00e4sse</p><p style=\"min-height: 1.7em;\"></p></li></ul><p style=\"text-align:start;\">Interessiert an weiteren Informationen? Melde dich gerne unter <a rel=\"noopener\" target=\"_blank\" ---------- oder bewirb dich direkt!</p><p style=\"min-height: 1.7em;\"></p> <br> <p>Find",
-    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+    "title": "EMEA Data Center Engineer",
+    "company": "Point72",
+    "location": "Remote",
+    "description": "&lt;p&gt;&lt;strong&gt;Data Center Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;A Career with Point72\u2019s Technology team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As Point72 reimagines the future of investing, our Technology team is constantly evolving our firm\u2019s IT infrastructure and engineering capabilities, positioning us at the forefront of a rapidly evolving technology landscape. We\u2019re a team of experts who experiment and work to discover new ways to harness open-source solutions, modern cloud architectures, and sophisticated Artificial Intelligence (AI) solutions, while embracing enterprise agile methodologies. Our commitment to building and innovating in the AI space provides the framework intended to drive smarter decision making and enhance how we build and operate our platforms and applications.&lt;/p&gt;\n&lt;p&gt;As a member of Point72\u2019s Technology team, we encourage and support your professional development from day one\u2014helping you advance your technical skills, contribute innovative ideas, and satisfy your own intellectual curiosity\u2014all while delivering real business impact for our multi-billion-dollar global business.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build, install, rack, stack, and cable enterprise server, storage, and networking hardware \u2014 including top-of-rack and end-of-row switches, patch panels, and fiber enclosures \u2014 across data centers and colocation facilities.&lt;/li&gt;\n&lt;li&gt;Build and maintain structured cabling infrastructure to standard, including copper and fiber termination, cross-connects, trunk runs, and accurate patch schedules; install and validate optics and transceivers to specification, performing fiber testing and light-level verification to confirm link quality before handover.&lt;/li&gt;\n&lt;li&gt;Deploy, configure, and support Linux and Windows server operating systems, including VMware-based virtual environments.&lt;/li&gt;\n&lt;li&gt;Perform hands-on trouble",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/point72/emea-data-center-engineer-231245",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-27T09:31:30+00:00",
+    "posted_at": "2026-12-30T09:55:20+00:00",
     "tags": [
-      "Software Engineering",
-      "Remote"
+      "Technology"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Azure"
+      "Agile"
     ]
   },
   {
-    "title": "Avaloq-Developer Credit und IT-Processes",
-    "company": "coni+partner AG",
-    "location": "Z\u00fcrich",
-    "description": "<p>coni + partner ist ein seit 1993 bestehendes Beratungshaus mit Sitz in Z\u00fcrich und Niederlassungen in D\u00fcsseldorf und Shanghai. Unsere St\u00e4rke ist die passgenaue Besetzung von Positionen entsprechend der Unternehmenskultur, unter genauer Betrachtung fachlicher Kompetenzen, Referenzen und \u00absoft skills\u00bb der Kandidaten.</p><p>Unser Kunde ist eine Privatbank in Z\u00fcrich. Wir suchen einen Informatiker (m, w, d) als</p><p><strong>Avaloq-Developer Credit und IT-Processes</strong></p><p>Ihre Aufgaben:</p><p>Verantwortlich f\u00fcr die Entwicklung und Pflege des Bereichs Kredit und Prozesse / Betreuung der Kreditfunktionen  innerhalb des Kernbankensystems f\u00fcr Finanzierungen, Hypotheken, Darlehen, Sicherheiten, etc. / Erarbeitung der funktionalen Anforderungen, Weiterentwicklung von  Standardmodulen und Schnittstellen sowie Sicherzustellung technischer Standards / Als Bindeglied zwischen der IT und der Kreditabteilung selbst\u00e4ndige Abwicklung von Produktions-Rollouts, Unterst\u00fctzung von Testkampagnen, Fehlerbehebung und L\u00f6sung von Produktionsproblemen, um eine hohe Qualit\u00e4t sicherzustellen / Anpassung und Pr\u00fcfung der Dokumentation bez\u00fcglich der umgesetzten Anforderungen / Zusammenarbeit mit Entwicklern in verwandten Bereichen sowie internen und externen Stakeholdern / Proaktive Gestaltung des Entwicklungslebenszyklus und Steigerung der Effizienz in den Arbeitsabl\u00e4ufen / Ad-hoc Projekte.</p><p>Ihr Profil:</p><p>Bachelor oder Master in Informatik, Engineering / Avaloq-Erfahrung / Bankerfahrung im Private Banking oder Asset Management von Vorteil / Berufserfahrung im Bereich der Entwicklung von Kernbankensystemen / Kenntnisse in SQL, PL/SQL, relationalen Datenbanken und UNIX / Analytische Pers\u00f6nlichkeit mit Probleml\u00f6sungskompetenz und Interesse am gesamten Entwicklungslebenszyklus / Ausgepr\u00e4gte Teamorientierung, um Wissen mit anderen Avaloq-Spezialisten und relevante Informationen mit den Stakeholdern zu teilen /  F\u00e4higkeit, durch Abw\u00e4gung von Problemen und Priorit\u00e4tensetzung pragmatisch",
-    "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/avaloq-developer-credit-und-it-processes-zurich-371717",
+    "title": "Stage: DevOps et processus CI/CD (F/H)",
+    "company": "HEMERIA",
+    "location": "16000 Angoul\u00eame, Nouvelle-Aquitaine, France",
+    "description": "<p>Nous recherchons un stagiaire DevOps et processus CI/CD (F/H) pour une dur\u00e9e de 6 mois \u00e0 partir du 1er trimestre 2027 au sein de la division Land &amp; Sea sur le site d\u2019Angoul\u00eame.</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Contexte :</u></strong></p><p>L'identification de nouveaux outils conduit \u00e0 une am\u00e9lioration constante du process pour garantir la qualit\u00e9 des d\u00e9veloppements logiciels.</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Objectif du stage :</u></strong></p><ul><li><p>Travailler sur le r\u00e9f\u00e9rentiel qualit\u00e9 des projets logiciels et les outils associ\u00e9s</p></li><li><p>Participer \u00e0 la d\u00e9marche DevOps</p></li><li><p>Evaluer et r\u00e9aliser les changements d'outils</p></li><li><p>Proposer des am\u00e9liorations dans les pratiques en vigueur</p></li><li><p>Assurer la conformit\u00e9 aux standards applicables du cycle de d\u00e9veloppement</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Missions :</u></strong></p></li><li><p>Gestion de configuration</p></li><li><p>Int\u00e9gration et livraison continues</p></li><li><p>R\u00e9daction du plan de d\u00e9veloppement</p></li><li><p>Standard qualit\u00e9 logiciel</p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><u>Profil:</u></strong> </p><ul><li><p>Etudiant ing\u00e9nieur / master en informatique / g\u00e9nie logiciel</p></li><li><p>Bonnes connaissances de la d\u00e9marche DevOps</p></li><li><p>Sensibilit\u00e9 \u00e0 la qualit\u00e9 logiciel et aux tests</p></li><li><p>Connaissance python, C++, conan, cmake, git</p></li></ul> <br> <p>Find more <a href=\"https://www.arbeitnow.fr/english-speaking-jobs\">English Speaking Jobs in France</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-27T06:00:51+00:00",
+    "posted_at": "2026-12-29T15:51:48+00:00",
     "tags": [
-      "Software Development"
+      "Stage/Alternance"
     ],
     "match_score": 2,
     "matched_skills": [
-      "SQL"
+      "Python"
+    ]
+  },
+  {
+    "title": "R&D Test & Validation Engineer",
+    "company": "Coprod",
+    "location": "Lausanne",
+    "description": "<p style=\"min-height:1.5em\"><strong>About coprod</strong></p><p style=\"min-height:1.5em\">At coprod, we're developing a complete ecosystem of robotic components, including actuators, gearboxes, sensors, power systems, and embedded electronics.</p><p style=\"min-height:1.5em\">We're looking for an <strong>R&amp;D Test &amp; Validation Engineer</strong> to design test benches, automate testing procedures, and validate the performance and reliability of our products.</p><p style=\"min-height:1.5em\"><strong>What You'll Work On</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Design, build, and operate test benches for actuators, sensors, power electronics, and electromechanical systems.</p></li><li><p style=\"min-height:1.5em\">Define test plans, validation procedures, and measurable acceptance criteria.</p></li><li><p style=\"min-height:1.5em\">Characterize actuator performance, including torque, speed, efficiency, backlash, stiffness, precision, and thermal behavior.</p></li><li><p style=\"min-height:1.5em\">Develop automated testing software using Python, C++, or equivalent tools.</p></li><li><p style=\"min-height:1.5em\">Integrate sensors, measurement instruments, data acquisition systems, and control hardware.</p></li><li><p style=\"min-height:1.5em\">Perform reliability, endurance, fatigue, and environmental testing.</p></li><li><p style=\"min-height:1.5em\">Develop calibration and characterization procedures for robotic components.</p></li><li><p style=\"min-height:1.5em\">Analyze test data, investigate failures, and provide feedback to engineering teams.</p></li><li><p style=\"min-height:1.5em\">Develop reusable testing infrastructure, automated reporting, and documentation.</p></li><li><p style=\"min-height:1.5em\">Support the development of testing procedures for manufacturing and production validation.</p></li></ul><p style=\"min-height:1.5em\"><strong>What We're Looking For</strong></p><p style=\"min-height:1.5em\"><strong>Core qualifications</strong></p><ul s",
+    "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-29T15:40:19+00:00",
+    "tags": [
+      "Engineering"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
+    ]
+  },
+  {
+    "title": "Software Engineer - EtherCAT & Real-Time Systems",
+    "company": "Coprod",
+    "location": "Lausanne",
+    "description": "<h2>About coprod</h2><p style=\"min-height:1.5em\">At coprod, we're developing a complete ecosystem of high-performance robotic components, including actuators, sensors, power systems, and embedded controllers.</p><p style=\"min-height:1.5em\">We're building a software stack that enables deterministic communication, synchronization, and control of these components using EtherCAT, alongside SDKs and developer tools that make our hardware easy to integrate, configure, and operate.</p><p style=\"min-height:1.5em\">We're looking for a <strong>Software Engineer with strong experience in EtherCAT, C/C++, and real-time Linux systems</strong>. You'll work on the core communication infrastructure powering our robotic ecosystem while contributing to the libraries and tools that make it accessible to developers.</p><h2>What You'll Work On</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop and optimize <strong>EtherCAT master software</strong> for high-performance robotic systems.</p></li><li><p style=\"min-height:1.5em\">Implement deterministic cyclic communication, Distributed Clocks synchronization, and device management.</p></li><li><p style=\"min-height:1.5em\">Optimize Linux real-time performance, CPU affinity, scheduling, and interrupt management.</p></li><li><p style=\"min-height:1.5em\">Develop device discovery, configuration, diagnostics, and fault recovery mechanisms.</p></li><li><p style=\"min-height:1.5em\">Design efficient and reliable communication interfaces between real-time processes and higher-level applications.</p></li><li><p style=\"min-height:1.5em\">Develop and maintain <strong>C++ and Python libraries, APIs, and SDKs</strong> for controlling and monitoring robotic components.</p></li><li><p style=\"min-height:1.5em\">Build developer tools for actuator configuration, calibration, commissioning, diagnostics, and firmware management.</p></li><li><p style=\"min-height:1.5em\">Implement efficient data pipelines for live telemetry, data logging, and signal ",
+    "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-29T15:40:19+00:00",
+    "tags": [
+      "Engineering"
+    ],
+    "match_score": 2,
+    "matched_skills": [
+      "Python"
     ]
   }
 ]
