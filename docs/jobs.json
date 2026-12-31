@@ -1,5 +1,57 @@
 [
   {
+    "title": "Founding Software Engineer",
+    "company": "Neuroscale AI",
+    "location": "Remote",
+    "description": "<h2>About Neuroscale</h2><p style=\"min-height:1.5em\">Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.</p><p style=\"min-height:1.5em\">We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.</p><p style=\"min-height:1.5em\">We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.</p><p style=\"min-height:1.5em\"></p><h2>The Role</h2><p style=\"min-height:1.5em\">You'll work on things that sit at the center of Arbi.</p><p style=\"min-height:1.5em\">AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire.</p><p style=\"min-height:1.5em\">Recruiting OS. You'll build the tools that make Arbi the place where recruiters do their best work: a recruiter CRM, AI-assisted workflows, and deep integrations that take the friction out of every step from first touch to signed offer.</p><p style=\"min-height:1.5em\">The whole stack is TypeScript.</p><p style=\"min-height:1.5em\"></p><h1>Who You Are</h1><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">You have design taste, and you know what elegant SaaS looks like.</p></li><li><p style=\"min-height:1.5em\">You're an ex-founder or ex-founding engineer who's done ",
+    "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "source": "RemoteOK",
+    "posted_at": "2026-12-29T16:01:06+00:00",
+    "tags": [
+      "dev",
+      "design",
+      "saas",
+      "react",
+      "redis",
+      "hr",
+      "sys admin",
+      "infosec",
+      "exec",
+      "technical",
+      "recruiter",
+      "customer support",
+      "marketing",
+      "web dev",
+      "javascript",
+      "typescript",
+      "api",
+      "engineer",
+      "digital nomad"
+    ],
+    "match_score": 5,
+    "matched_skills": [
+      "JavaScript",
+      "React"
+    ]
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Janestreet",
+    "location": "London",
+    "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for a Data Engineer to turn messy, real-world datasets into reliable inputs for research and trading. Jane Street depends on data from a wide variety of sources to understand markets and the global economy\u2014think world news, decades of weather patterns, deidentified credit card spending, or packet captures of stock exchange market data feeds. Clean, well-structured data is the difference between noise and a profitable trading signal.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You&#39;ll work closely with trading desks to identify Jane Street&#39;s data needs, evaluate datasets, and build pipelines that ingest and transform external data. You&#39;ll figure out what data means and how best to represent it. We build our own tools and software when needed, so you&#39;ll also help shape the systems you use every day.&lt;/p&gt;\n&lt;p&gt;This is a collaborative role, but you&#39;ll own your work from end to end. It requires a mix of engineering, data analysis, and product sense. You&#39;ll develop deep expertise in your data domains and use that understanding to decide what&#39;s worth building next.&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Have strong programming skills in any language (Python a plus); you write clear, correct, and maintainable code&lt;/li&gt;\n&lt;li&gt;Proficient with SQL or DataFrame libraries like pandas or Polars&lt;/li&gt;\n&lt;li&gt;Intellectually curious with a meticulous approach to data investigation; you enjoy the detective work required to make sense of unfamiliar datasets&lt;/li&gt;\n&lt;li&gt;A clear and concise communicator&lt;/li&gt;\n&lt;li&gt;Fluency in English required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;If you&#39;re a recruiting agency and want to partner with us, please reach out to &lt;/em&gt;&lt;a ----------<p>Find <a href=\"https://www.arbeitnow.co.uk\">Jobs in United Kingdom</a> on Arbeitnow</a>",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/data-engineer-london-27657",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-31T09:55:16+00:00",
+    "tags": [
+      "Software Engineering"
+    ],
+    "match_score": 4,
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
     "title": "Full Stack Software Engineer",
     "company": "SkyCell AG",
     "location": "Remote",
@@ -38,6 +90,40 @@
     ]
   },
   {
+    "title": "Applikationsentwickler",
+    "company": "Callista Group AG",
+    "location": "Z\u00fcrich, Z\u00fcrich, Switzerland",
+    "description": "<p>F\u00fcr die Weiterentwicklung der Research-Landschaft bei einer Schweizer Bank suchen wir einen erfahrenen Java-Full-Stack-Entwickler. Das Investment Research liefert fundamentale Erkenntnisse f\u00fcr die Kundschaft und ist ein wesentlicher Teil der Wertsch\u00f6pfungskette in Brokerage und Kapitalmarkt. Als Teil eines DevOps-Teams entwickelst du die Webapplikationen rund um Erstellung, Verwaltung und Verteilung von Research-Publikationen weiter und stellst deren Betrieb sicher. Dabei arbeitest du in einer agilen Organisation nach SAFe eng mit Research-Analysten, Product Ownern, SaaS-Anbietern und weiteren IT-Teams zusammen.</p><p style=\"min-height: 1.7em;\"></p><p><strong>Aufgaben</strong></p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Neu- und Weiterentwicklung sowie Wartung von Webapplikationen im Frontend mit TypeScript, Angular, Node.js, HTML5 und CSS3</p></li><li><p>Entwicklung im Backend mit Java, Spring Boot, Hibernate/JPA, Oracle, SQL und XPath</p></li><li><p>Analyse, Spezifikation und Umsetzung von Anforderungen, von der Idee bis zum L\u00f6sungsvorschlag</p></li><li><p>Testing inkl. Testautomatisierung und Einf\u00fchrung neuer Funktionalit\u00e4ten im agilen Vorgehen (Scrum/SAFe), gemeinsam mit Product Owner, Projektleitung und Fachbereich</p></li><li><p>Betriebs- und Anwendersupport f\u00fcr Research-Analysten sowie f\u00fcr Redaktionsplattform, Research-Portal und Integrations- und Distributionsplattform</p></li><li><p>Mitarbeit bei L\u00f6sungsvorschl\u00e4gen zu Systemanforderungen</p></li><li><p>Lifecycle-Management und Security Patching der Research-Applikationen</p></li></ul> <br> <p style=\"min-height: 1.7em;\"></p><ul><li><p>Mehrj\u00e4hrige, nachweisliche Erfahrung als Java-Full-Stack-Entwickler mit modernen Webapplikationen in Backend und Frontend, on-premises und in der Cloud (MS Azure von Vorteil)</p></li><li><p>Gutes Verst\u00e4ndnis des gesamten Investment-Research-Lifecycles: Erstellung, Verwaltung, Verteilung und Kundenzugang zu Research-Publikationen</p></li><li><p>Fundierte Informatikausbild",
+    "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-31T00:31:34+00:00",
+    "tags": [
+      "Software Engineering"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "SQL",
+      "Azure"
+    ]
+  },
+  {
+    "title": "Junior Beheerder DevOps",
+    "company": "The Trainee Company",
+    "location": "Assen, Drenthe, Nederland",
+    "description": "<p class=\"MsoNormal\">Wil jij jezelf ontwikkelen binnen softwareontwikkeling \u00e9n applicatiebeheer?</p><p class=\"MsoNormal\">Heb jij interesse in softwareontwikkeling, DevOps en het werken met verschillende ontwikkeltools? En wil je jezelf ontwikkelen tot een professionele IT'er binnen een omgeving waarin ontwikkeling en beheer samenkomen?</p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\">Via het Business &amp; IT-traineeship van <strong>The Trainee Company</strong> start je jouw carri\u00e8re als junior IT-professional. Vanuit het traineeship kun je aan de slag binnen een professionele DevOps-omgeving.</p><p class=\"MsoNormal\">Je hoeft nog geen ervaren ontwikkelaar of DevOps-specialist te zijn. We zijn juist op zoek naar starters die technisch nieuwsgierig zijn, graag leren en zich willen ontwikkelen binnen softwareontwikkeling en beheer.</p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\"><strong>Wat ga je doen?</strong></p><p class=\"MsoNormal\">Als Junior Beheerder DevOps houd je je bezig met het ontwikkelen en beheren van software en applicaties. Je houdt je onder andere bezig met:</p><ul><li><p>ontwikkelen en onderhouden van software;</p></li><li><p>programmeren en testen van applicaties;</p></li><li><p>analyseren en oplossen van incidenten;</p></li><li><p>werken met verschillende ontwikkeltools;</p></li><li><p>samenwerken binnen een Agile/Scrum- of DevOps-team.</p></li></ul><p style=\"min-height: 1.7em;\"></p> <br> <p class=\"MsoNormal\">Je hebt affiniteit met softwareontwikkeling en bij voorkeur basiskennis van \u00e9\u00e9n of meerdere van deze technologie\u00ebn:</p><ul><li><p>React, Java;</p></li><li><p>Java programmeren;</p></li><li><p>OpenAPI;</p></li><li><p>Kubernetes;</p></li><li><p>Jenkins;</p></li><li><p>Docker</p></li></ul><p class=\"MsoNormal\">Je hoeft nog niet alles te beheersen. Een relevante opleiding, stage of eigen projecten zijn een goede basis.</p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\"><strong>Het Business &amp; IT-traineeship</strong></p><p ",
+    "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-31T06:31:51+00:00",
+    "tags": [
+      "Business & ICT"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "React",
+      "Agile"
+    ]
+  },
+  {
     "title": "CUDA Python Technical Product Manager",
     "company": "NVIDIA",
     "location": "US Only",
@@ -70,47 +156,31 @@
     ]
   },
   {
-    "title": "EMEA Data Center Engineer",
-    "company": "Point72",
-    "location": "Remote",
-    "description": "&lt;p&gt;&lt;strong&gt;Data Center Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;A Career with Point72\u2019s Technology team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As Point72 reimagines the future of investing, our Technology team is constantly evolving our firm\u2019s IT infrastructure and engineering capabilities, positioning us at the forefront of a rapidly evolving technology landscape. We\u2019re a team of experts who experiment and work to discover new ways to harness open-source solutions, modern cloud architectures, and sophisticated Artificial Intelligence (AI) solutions, while embracing enterprise agile methodologies. Our commitment to building and innovating in the AI space provides the framework intended to drive smarter decision making and enhance how we build and operate our platforms and applications.&lt;/p&gt;\n&lt;p&gt;As a member of Point72\u2019s Technology team, we encourage and support your professional development from day one\u2014helping you advance your technical skills, contribute innovative ideas, and satisfy your own intellectual curiosity\u2014all while delivering real business impact for our multi-billion-dollar global business.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build, install, rack, stack, and cable enterprise server, storage, and networking hardware \u2014 including top-of-rack and end-of-row switches, patch panels, and fiber enclosures \u2014 across data centers and colocation facilities.&lt;/li&gt;\n&lt;li&gt;Build and maintain structured cabling infrastructure to standard, including copper and fiber termination, cross-connects, trunk runs, and accurate patch schedules; install and validate optics and transceivers to specification, performing fiber testing and light-level verification to confirm link quality before handover.&lt;/li&gt;\n&lt;li&gt;Deploy, configure, and support Linux and Windows server operating systems, including VMware-based virtual environments.&lt;/li&gt;\n&lt;li&gt;Perform hands-on trouble",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/point72/emea-data-center-engineer-231245",
+    "title": "Tech Director - Mobile (f/m/d)",
+    "company": "adjoe",
+    "location": "Hamburg",
+    "description": "<h2><strong>Tech Director - Mobile (f/m/d)</strong></h2><h3><strong>Job Description</strong></h3><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://adjoe.io/\"><u>adjoe</u></a> is a leading mobile ad platform developing cutting-edge advertising and monetization solutions to meet the diverse needs of app publishers. Being part of the<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://applike-group.com/\"> <u>applike group</u></a> ecosystem plus the significant financial backing from Bertelsmann empowers us to do this. At adjoe, we are proud of our<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://adjoe.io/techstack/\"> <u>advanced tech stack</u></a> and dynamic and innovative workforce.</p><p style=\"min-height:1.5em\"></p><h3><strong>Meet Your Team: Rewarded Solutions - Mobile Integrations</strong></h3><p style=\"min-height:1.5em\">The Mobile Integrations Team is part of our Rewarded Solutions Department which  develops the technology behind adjoe's innovative rewarded engagement products that serve over 57 million daily mobile users.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">Mobile Integrations is responsible for the native Android and iOS SDKs written in Java/Kotlin, Swift, and Unity that handle much of the complex engagement flows. On top of the SDKs are widely customizable web applications built with React TypeScript; and a highly performant Golang backend hosted on AWS that processes millions of events hourly. Our system matches each game with its ideal users, delivering rewards optimized for satisfaction through data processed via  Kafka, Spark, S3, Trino, and MySQL.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">For team members, this means having state-of-the-art resources to build engaging rewarded ad experiences that seamlessly integrate into the world\u2019s top apps while delive",
+    "url": "https://www.arbeitnow.com/jobs/companies/adjoe/tech-director-mobile-hamburg-83316",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-30T09:55:20+00:00",
+    "posted_at": "2026-12-31T12:40:15+00:00",
     "tags": [
-      "Technology"
+      "adjoe"
     ],
     "match_score": 2,
     "matched_skills": [
-      "Agile"
+      "React"
     ]
   },
   {
-    "title": "Stage: DevOps et processus CI/CD (F/H)",
-    "company": "HEMERIA",
-    "location": "16000 Angoul\u00eame, Nouvelle-Aquitaine, France",
-    "description": "<p>Nous recherchons un stagiaire DevOps et processus CI/CD (F/H) pour une dur\u00e9e de 6 mois \u00e0 partir du 1er trimestre 2027 au sein de la division Land &amp; Sea sur le site d\u2019Angoul\u00eame.</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Contexte :</u></strong></p><p>L'identification de nouveaux outils conduit \u00e0 une am\u00e9lioration constante du process pour garantir la qualit\u00e9 des d\u00e9veloppements logiciels.</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Objectif du stage :</u></strong></p><ul><li><p>Travailler sur le r\u00e9f\u00e9rentiel qualit\u00e9 des projets logiciels et les outils associ\u00e9s</p></li><li><p>Participer \u00e0 la d\u00e9marche DevOps</p></li><li><p>Evaluer et r\u00e9aliser les changements d'outils</p></li><li><p>Proposer des am\u00e9liorations dans les pratiques en vigueur</p></li><li><p>Assurer la conformit\u00e9 aux standards applicables du cycle de d\u00e9veloppement</p><p style=\"min-height: 1.7em;\"></p><p><strong><u>Missions :</u></strong></p></li><li><p>Gestion de configuration</p></li><li><p>Int\u00e9gration et livraison continues</p></li><li><p>R\u00e9daction du plan de d\u00e9veloppement</p></li><li><p>Standard qualit\u00e9 logiciel</p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><u>Profil:</u></strong> </p><ul><li><p>Etudiant ing\u00e9nieur / master en informatique / g\u00e9nie logiciel</p></li><li><p>Bonnes connaissances de la d\u00e9marche DevOps</p></li><li><p>Sensibilit\u00e9 \u00e0 la qualit\u00e9 logiciel et aux tests</p></li><li><p>Connaissance python, C++, conan, cmake, git</p></li></ul> <br> <p>Find more <a href=\"https://www.arbeitnow.fr/english-speaking-jobs\">English Speaking Jobs in France</a> on Arbeitnow</a>",
-    "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164",
+    "title": "Software Engineer",
+    "company": "Janestreet",
+    "location": "London",
+    "description": "&lt;div class=&quot;overview-content&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We&#39;re always hiring software engineers for all of our offices. Technology is at the core of how we approach our work, and engineers are intimately involved in every area of the business.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are big believers in functional programming and use OCaml, a statically typed functional programming language, as our primary tool. More recently, Python has become a vital part of Jane Street\u2019s research and trading work, acting as the go-to language for data analysis, visualization, and machine learning.&lt;/p&gt;\n&lt;p&gt;We also believe in the value of open source software, using it in our daily work and releasing over a million lines of our own code as open source.&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Top-notch programming skills&lt;/li&gt;\n&lt;li&gt;Deep experience with\u2014and love for\u2014technology. There&#39;s no specific checklist; we use software to approach a variety of problems, so we&#39;re interested in everything from machine learning to systems administration to programming language design&lt;/li&gt;\n&lt;li&gt;Strong interpersonal skills. Software engineering at Jane Street is highly collaborative, and we are looking for people who can work effectively in small, close-knit teams&lt;/li&gt;\n&lt;li&gt;We &lt;em&gt;don\u2019t &lt;/em&gt;expect you to have experience with functional programming, OCaml, Python, or finance; we\u2019re happy to hire talented engineers and teach them what they need to know.&lt;/li&gt;\n&lt;li&gt;Fluency in English required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you&#39;d like to get an idea of what we cover in our software engineering interview process, you can visit our &lt;a href=&quot;https://www.janestreet.com/preparing-for-a-software-engineering-interview/&quot;&gt;interview prep page&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;If you&#39;re a re",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/software-engineer-london-73611",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-29T15:51:48+00:00",
+    "posted_at": "2026-12-31T09:55:16+00:00",
     "tags": [
-      "Stage/Alternance"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "Python"
-    ]
-  },
-  {
-    "title": "R&D Test & Validation Engineer",
-    "company": "Coprod",
-    "location": "Lausanne",
-    "description": "<p style=\"min-height:1.5em\"><strong>About coprod</strong></p><p style=\"min-height:1.5em\">At coprod, we're developing a complete ecosystem of robotic components, including actuators, gearboxes, sensors, power systems, and embedded electronics.</p><p style=\"min-height:1.5em\">We're looking for an <strong>R&amp;D Test &amp; Validation Engineer</strong> to design test benches, automate testing procedures, and validate the performance and reliability of our products.</p><p style=\"min-height:1.5em\"><strong>What You'll Work On</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Design, build, and operate test benches for actuators, sensors, power electronics, and electromechanical systems.</p></li><li><p style=\"min-height:1.5em\">Define test plans, validation procedures, and measurable acceptance criteria.</p></li><li><p style=\"min-height:1.5em\">Characterize actuator performance, including torque, speed, efficiency, backlash, stiffness, precision, and thermal behavior.</p></li><li><p style=\"min-height:1.5em\">Develop automated testing software using Python, C++, or equivalent tools.</p></li><li><p style=\"min-height:1.5em\">Integrate sensors, measurement instruments, data acquisition systems, and control hardware.</p></li><li><p style=\"min-height:1.5em\">Perform reliability, endurance, fatigue, and environmental testing.</p></li><li><p style=\"min-height:1.5em\">Develop calibration and characterization procedures for robotic components.</p></li><li><p style=\"min-height:1.5em\">Analyze test data, investigate failures, and provide feedback to engineering teams.</p></li><li><p style=\"min-height:1.5em\">Develop reusable testing infrastructure, automated reporting, and documentation.</p></li><li><p style=\"min-height:1.5em\">Support the development of testing procedures for manufacturing and production validation.</p></li></ul><p style=\"min-height:1.5em\"><strong>What We're Looking For</strong></p><p style=\"min-height:1.5em\"><strong>Core qualifications</strong></p><ul s",
-    "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-29T15:40:19+00:00",
-    "tags": [
-      "Engineering"
+      "Software Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -118,15 +188,15 @@
     ]
   },
   {
-    "title": "Software Engineer - EtherCAT & Real-Time Systems",
-    "company": "Coprod",
-    "location": "Lausanne",
-    "description": "<h2>About coprod</h2><p style=\"min-height:1.5em\">At coprod, we're developing a complete ecosystem of high-performance robotic components, including actuators, sensors, power systems, and embedded controllers.</p><p style=\"min-height:1.5em\">We're building a software stack that enables deterministic communication, synchronization, and control of these components using EtherCAT, alongside SDKs and developer tools that make our hardware easy to integrate, configure, and operate.</p><p style=\"min-height:1.5em\">We're looking for a <strong>Software Engineer with strong experience in EtherCAT, C/C++, and real-time Linux systems</strong>. You'll work on the core communication infrastructure powering our robotic ecosystem while contributing to the libraries and tools that make it accessible to developers.</p><h2>What You'll Work On</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Develop and optimize <strong>EtherCAT master software</strong> for high-performance robotic systems.</p></li><li><p style=\"min-height:1.5em\">Implement deterministic cyclic communication, Distributed Clocks synchronization, and device management.</p></li><li><p style=\"min-height:1.5em\">Optimize Linux real-time performance, CPU affinity, scheduling, and interrupt management.</p></li><li><p style=\"min-height:1.5em\">Develop device discovery, configuration, diagnostics, and fault recovery mechanisms.</p></li><li><p style=\"min-height:1.5em\">Design efficient and reliable communication interfaces between real-time processes and higher-level applications.</p></li><li><p style=\"min-height:1.5em\">Develop and maintain <strong>C++ and Python libraries, APIs, and SDKs</strong> for controlling and monitoring robotic components.</p></li><li><p style=\"min-height:1.5em\">Build developer tools for actuator configuration, calibration, commissioning, diagnostics, and firmware management.</p></li><li><p style=\"min-height:1.5em\">Implement efficient data pipelines for live telemetry, data logging, and signal ",
-    "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
+    "title": "IT Infrastructure Security Engineer",
+    "company": "Janestreet",
+    "location": "London",
+    "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for an Infrastructure Security Engineer with a strong cross platform engineering background and practical exposure to modern platform security controls to help our global team secure Jane Street\u2019s IT platforms. In this role, you\u2019ll need strong judgement and discerning taste to prioritise potentially complex and extensive remediation efforts. You&#39;ll help decide where we focus our resources, providing technical advice and making decisions on behalf of the group where needed. We&#39;re looking for builders: people who spend their time writing code and automation (e.g. PowerShell modules, Python) and integrating security products via their APIs, rather than primarily configuring and operating the tools themselves.&lt;/p&gt;\n&lt;p&gt;In this role, you will proactively propose, design, test, implement and document strategic security controls. You will coordinate and deliver security solutions across our IT platforms while identifying opportunities to further automate intelligent workflows. You will help secure internal IT and remote working platforms through a combination of hands-on technical work, consultancy and security influence to the wider IT team. This role will encompass a range of responsibilities, including building security controls that scale, investigating emerging threats, developing new security tooling and driving vulnerability management initiatives.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;This position sits within our IT Engineering group, a highly dedicated team of engineers who monitor and manage our environment across a physical/virtual computing landscape that spans three continents. Your analytical thinking and expertise will be invaluable as we support the daily work of our colleagues and keep our systems operating at the highest standard.&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Proficient in securing Windows OS platforms and resolving complex technical issues",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/it-infrastructure-security-engineer-london-460596",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-29T15:40:19+00:00",
+    "posted_at": "2026-12-31T09:55:16+00:00",
     "tags": [
-      "Engineering"
+      "IT and Systems Engineering"
     ],
     "match_score": 2,
     "matched_skills": [
