@@ -35,20 +35,37 @@
     ]
   },
   {
-    "title": "Data Engineer",
-    "company": "Janestreet",
-    "location": "London",
-    "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for a Data Engineer to turn messy, real-world datasets into reliable inputs for research and trading. Jane Street depends on data from a wide variety of sources to understand markets and the global economy\u2014think world news, decades of weather patterns, deidentified credit card spending, or packet captures of stock exchange market data feeds. Clean, well-structured data is the difference between noise and a profitable trading signal.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You&#39;ll work closely with trading desks to identify Jane Street&#39;s data needs, evaluate datasets, and build pipelines that ingest and transform external data. You&#39;ll figure out what data means and how best to represent it. We build our own tools and software when needed, so you&#39;ll also help shape the systems you use every day.&lt;/p&gt;\n&lt;p&gt;This is a collaborative role, but you&#39;ll own your work from end to end. It requires a mix of engineering, data analysis, and product sense. You&#39;ll develop deep expertise in your data domains and use that understanding to decide what&#39;s worth building next.&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Have strong programming skills in any language (Python a plus); you write clear, correct, and maintainable code&lt;/li&gt;\n&lt;li&gt;Proficient with SQL or DataFrame libraries like pandas or Polars&lt;/li&gt;\n&lt;li&gt;Intellectually curious with a meticulous approach to data investigation; you enjoy the detective work required to make sense of unfamiliar datasets&lt;/li&gt;\n&lt;li&gt;A clear and concise communicator&lt;/li&gt;\n&lt;li&gt;Fluency in English required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;If you&#39;re a recruiting agency and want to partner with us, please reach out to &lt;/em&gt;&lt;a ----------<p>Find <a href=\"https://www.arbeitnow.co.uk\">Jobs in United Kingdom</a> on Arbeitnow</a>",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/data-engineer-london-27657",
+    "title": "Data Engineer (everyone is welcome)",
+    "company": "Sirius Facilities GmbH",
+    "location": "Berlin SGS",
+    "description": "<br><strong>Deine Aufgaben</strong><p><ul><li>Verantwortung f\u00fcr die produktive Datenversorgung von Business Analytics und weiteren Fachbereichen</li><li>Sicherstellung eines stabilen Betriebs der Datenpipelines aus SAP und Salesforce, sowohl w\u00e4hrend der \u00dcbergabe von MIS an Business Analytics als auch danach im laufenden Betrieb</li><li>Integration von Daten aus SAP und Salesforce, einschlie\u00dflich inkrementeller Ladeprozesse und Pr\u00fcfung der Datenqualit\u00e4t</li><li>\u00dcberwachung der produktiven Datenpipelines, Analyse von St\u00f6rungen und Sicherstellung des Wiederanlaufs</li><li>Abstimmung der technischen \u00dcbergabe mit MIS sowie Dokumentation von Betriebsabl\u00e4ufen, Abh\u00e4ngigkeiten und Zust\u00e4ndigkeiten</li></ul></p><br><strong>Dein Profil</strong><p><ul><li>Fundierte Erfahrung mit SQL und Python, insbesondere in der Entwicklung robuster ETL/ELT-Transformationen mit Datenvalidierung, Logging und Fehlerbehandlung</li><li>Erfahrung mit Azure bzw. Microsoft Fabric oder einer vergleichbaren Datenplattform, von der Orchestrierung \u00fcber die Speicherung bis zum Berechtigungsmanagement</li><li>Praxis in der Anbindung von SAP und Salesforce, einschlie\u00dflich Kenntnis der jeweiligen Datenmodelle sowie Erfahrung mit REST, OData, Pagination und inkrementellen Ladevorg\u00e4ngen</li><li>Sicherer Umgang mit Datenmodellierung (Star Schema, Historisierung), Data Contracts, Datenkatalogen und Lineage</li><li>Erfahrung mit modernen Engineering-Praktiken wie Git, CI/CD, Unit- und Integrationstests, Monitoring und Incident Response sowie Kostenoptimierung</li><li>Gutes Verst\u00e4ndnis von Datensicherheit und Datenschutz: Least Privilege, Secrets Management und DSGVO-konforme Verarbeitung personenbezogener Daten</li></ul></p><br><strong>Was wir Dir bieten</strong><p><ul><li>Ein attraktives Gehalt sowie flexible Arbeitszeiten und teilweise Homeoffice</li><li>\u00dcberdurchschnittlicher Zuschuss zur betrieblichen Altersversorgung\u00a0</li><li>Betriebliche Krankenzusatzversicherung</li><li>Mitarbeiterrabatte</li><li>Du-Kultur",
+    "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-31T09:55:16+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "match_score": 4,
+    "posted_at": "2026-12-31T21:32:36+00:00",
+    "tags": [],
+    "match_score": 5,
     "matched_skills": [
       "Python",
-      "SQL"
+      "SQL",
+      "Azure"
+    ]
+  },
+  {
+    "title": "Python Software Engineer - Product team",
+    "company": "Channable",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "description": "<h4><span style=\"color:#121317\">What\u2019s in it for you (to start with):</span></h4><ul><li><p><span style=\"color:#000000\">Gross monthly salary ranging from \u20ac 3.600 to \u20ac 4.600 based on a 40-hour work week. This salary range reflects our career framework. Your final role level will be determined throughout the recruitment process, based on alignment with this framework.</span></p></li><li><p><span style=\"color:#000000\">8% holiday allowance - 8% of your yearly salary, which is paid together with your May salary.</span></p></li><li><p><span style=\"color:#000000\">Saving for old age - we have a savings scheme for old age, which can accrue up to 5% of your monthly salary, or you can get an additional +2.5% to your monthly base salary.</span></p></li></ul><p><span style=\"color:#000000\">And many more benefits that you can read about at the bottom of the job description!</span></p><h4><span style=\"color:#121317\">Your challenges:</span></h4><p><span style=\"color:#000000\">In this position, you will be part of our diverse product team that works on our main application. Your day-to-day challenges will include:</span></p><ul><li><p><span style=\"color:#000000\">Research external eCommerce APIs, understand their value for our customers and build Python integrations with them&nbsp;&nbsp;</span></p></li><li><p><span style=\"color:#000000\">Work together with Product Managers and own feature or project implementation from initial design to production delivery</span></p></li><li><p><span style=\"color:#000000\">Collaborate with team members in agile software development by actively contributing to code reviews, sprint planning and retrospectives</span></p></li><li><p><span style=\"color:#000000\">Improve the reliability and robustness of our application</span></p></li><li><p><span style=\"color:#000000\">Work with varying technologies, such as strictly typed Python (3.14), SQL, Postgres, GCS, mypy, asyncio, aiohttp, pytest, Sentry, Grafana, Redis and many more!</span></p></li></ul><h4><span style",
+    "url": "https://www.arbeitnow.nl/jobs/companies/channable/python-software-engineer-product-team-utrecht-262086",
+    "source": "Arbeitnow",
+    "posted_at": "2026-12-31T15:31:29+00:00",
+    "tags": [
+      "Engineering"
+    ],
+    "match_score": 5,
+    "matched_skills": [
+      "Python",
+      "SQL",
+      "Agile"
     ]
   },
   {
@@ -87,6 +104,24 @@
     "match_score": 3,
     "matched_skills": [
       "React"
+    ]
+  },
+  {
+    "title": "(Senior) Java Fullstack Developer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Hamburg, Hamburg, Deutschland",
+    "description": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des \u00f6ffentlichen Sektors voran und schaffen echten Mehrwert f\u00fcr Millionen Menschen in Deutschland. Wir k\u00f6nnen vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem K\u00f6nnen und Engagement etwas bewegen wollen. F\u00fchlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.</p><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#a9c23f\">DEINE MISSION</span></h3><p>Als (<strong>Senior) Java Fullstack Developer (m/w/d)</strong> gestaltest du leistungsf\u00e4hige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualit\u00e4tssicherung der Software ein.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:start;\">Deine Aufgaben </p><ul><li><p>Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate</p></li><li><p>Umsetzung moderner Benutzeroberfl\u00e4chen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML</p></li><li><p>Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme</p></li><li><p>Design, Konzeption und Optimierung von Oracle-Datenbanken, einschlie\u00dflich Performancetuning sowie Entwicklung mit SQL und PL/SQL</p></li><li><p>Verwaltung des Quellcodes mit GIT sowie Automatisierung von Build- und Deployment-Prozessen mit Jenkins und Maven</p></li><li><p>Betrieb und Konfiguration von Anwendungen auf JBoss Webserver, Oracle Application Server und Apache Tomcat</p></li><li><p>Einsatz und Anbindung von Elastic Search zur Such- und Analysefunktionalit\u00e4t</p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#A9C23F\">DAS IST UNS WICHTIG</span></h3><ul><li><p>Mindestens 5 Jahre praktische Erfahrung in",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
+    "source": "Arbeitnow",
+    "posted_at": "2027-01-01T00:31:54+00:00",
+    "tags": [
+      "Customer Cluster Finance"
+    ],
+    "match_score": 3,
+    "matched_skills": [
+      "JavaScript",
+      "React",
+      "SQL"
     ]
   },
   {
@@ -140,47 +175,16 @@
     ]
   },
   {
-    "title": "GCP Cloud Administrator",
-    "company": "Rackspace",
-    "location": "Asia",
-    "description": "<p><b>Job Description \u00e2\u0080\u0093 GCP Cloud Administrator<br />Role Overview:<br /></b>Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization.<br /><b>Key Responsibilities:<br /></b></p><ul><li>Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL.</li><li>Manage IAM roles, permissions, service accounts, and security configurations.</li><li>Implement approved standard and scheduled changes following change management procedures.</li><li>Configure and troubleshoot networking components, including VPCs, firewall rules, VPNs, and load balancers.</li><li>Monitor cloud infrastructure using Cloud Monitoring and Cloud Logging.</li><li>Must be Good in Billing related issues.</li><li>Support incident management, root cause analysis, and resolution of cloud-related issues.</li><li>Maintain infrastructure documentation and operational procedures.</li><li>Collaborate with application, network and OS teams to ensure smooth cloud operations.</li><li>Perform routine maintenance, configuration updates, and patch management.</li></ul><p><br /><b>Required Skills:<br /></b></p><ul><li>Hands-on experience with Google Cloud Platform (GCP) administration.</li><li>Knowledge of Compute Engine, Cloud Storage, Cloud SQL, VPC, IAM, and Cloud Monitoring.</li><li>Understanding of cloud networking, security, and access management.</li><li>Experience with Linux/Windows server administration and basic troubleshooting.</li><li>Familiarity with GCP billing, cost monitoring, and resource optimization.</li><li>Basic knowledge of Terraform is an added advantage.</li></ul><p><b>Preferred Certification:<br /></b></p><ul><li>Google Cloud Associate Cloud Engineer.</li></ul>&amp;#xa;&amp;#xa;<p><b>About Rackspace</b></p><p>Rackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI ",
-    "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
-    "source": "RemoteOK",
-    "posted_at": "2026-12-22T20:40:21+00:00",
-    "tags": [
-      "devops"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "SQL"
-    ]
-  },
-  {
-    "title": "Tech Director - Mobile (f/m/d)",
-    "company": "adjoe",
-    "location": "Hamburg",
-    "description": "<h2><strong>Tech Director - Mobile (f/m/d)</strong></h2><h3><strong>Job Description</strong></h3><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://adjoe.io/\"><u>adjoe</u></a> is a leading mobile ad platform developing cutting-edge advertising and monetization solutions to meet the diverse needs of app publishers. Being part of the<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://applike-group.com/\"> <u>applike group</u></a> ecosystem plus the significant financial backing from Bertelsmann empowers us to do this. At adjoe, we are proud of our<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://adjoe.io/techstack/\"> <u>advanced tech stack</u></a> and dynamic and innovative workforce.</p><p style=\"min-height:1.5em\"></p><h3><strong>Meet Your Team: Rewarded Solutions - Mobile Integrations</strong></h3><p style=\"min-height:1.5em\">The Mobile Integrations Team is part of our Rewarded Solutions Department which  develops the technology behind adjoe's innovative rewarded engagement products that serve over 57 million daily mobile users.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">Mobile Integrations is responsible for the native Android and iOS SDKs written in Java/Kotlin, Swift, and Unity that handle much of the complex engagement flows. On top of the SDKs are widely customizable web applications built with React TypeScript; and a highly performant Golang backend hosted on AWS that processes millions of events hourly. Our system matches each game with its ideal users, delivering rewards optimized for satisfaction through data processed via  Kafka, Spark, S3, Trino, and MySQL.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">For team members, this means having state-of-the-art resources to build engaging rewarded ad experiences that seamlessly integrate into the world\u2019s top apps while delive",
-    "url": "https://www.arbeitnow.com/jobs/companies/adjoe/tech-director-mobile-hamburg-83316",
+    "title": "KI-Entwickler Fullstack \u2013 KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+    "company": "Rockstardevelopers GmbH",
+    "location": "Stuttgart",
+    "description": "<p>Du baust KI-Funktionen, die Menschen bei ihrer t\u00e4glichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells \u00fcber das gepr\u00fcfte Ergebnis bis zur Oberfl\u00e4che. Wer KI bisher nur als Werkzeug beim eigenen Programmieren einsetzt, ist bei dieser Stelle nicht richtig.</p><h3>Wer wir sind</h3><p>Rockstardevelopers wurde 2015 in Mannheim gegr\u00fcndet und hat B\u00fcros in Stuttgart und M\u00fcnchen. Wir haben hunderte Projekte f\u00fcr Enterprise- und Mittelstandskunden umgesetzt. Seit einiger Zeit verschiebt sich unser Schwerpunkt in Richtung KI und Machine Learning, und zwar mit L\u00f6sungen, die beim Kunden produktiv gehen.</p><h3>Worum es geht</h3><p>Unser Kunde ist ein Softwarehersteller, dessen Produkte viele Anwender jeden Tag beruflich nutzen, im Web und in der App. In diese Produkte bauen wir gemeinsam mit den Entwicklern des Kunden KI-Funktionen ein. Ein Beispiel: Ein Nutzer spricht oder tippt, was er gerade erledigt hat. Die KI erkennt daraus die einzelnen Vorg\u00e4nge und legt sie strukturiert an, der Nutzer gibt das Ergebnis frei, dann wird gespeichert.</p><p>Die Daten in diesen Produkten sind sensibel. Entsprechend sorgf\u00e4ltig arbeiten wir mit ihnen.</p><p>Du arbeitest in einem gemischten Team und gibst dein Wissen an die Entwickler des Kunden weiter. Der Start ist f\u00fcr Anfang 2027 geplant. Du arbeitest \u00fcberwiegend remote und bist zum Start und zu einzelnen Terminen vor Ort beim Kunden in Deutschland. Projektsprache ist Deutsch.</p><p>Der Kunde will ein festes Team, in dem das Wissen bleibt. Deshalb suchen wir dich in Festanstellung.</p><h3>Aufgaben</h3><ul><li><p>KI-Funktionen in bestehende Apps und Weboberfl\u00e4chen einbauen</p></li><li><p>Backend-Dienste f\u00fcr den KI-Teil entwickeln: Modellaufrufe, Werkzeugaufrufe (Tool Calling) und Ergebnisse in einem festen Schema</p></li><li><p>Gesprochene und getippte Eingaben verarbeiten, bis zum gepr\u00fcften Datensatz</p></li><li><p>Die Freigabe durch den Menschen a",
+    "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-31T12:40:15+00:00",
+    "posted_at": "2027-01-01T09:30:59+00:00",
     "tags": [
-      "adjoe"
-    ],
-    "match_score": 2,
-    "matched_skills": [
-      "React"
-    ]
-  },
-  {
-    "title": "Software Engineer",
-    "company": "Janestreet",
-    "location": "London",
-    "description": "&lt;div class=&quot;overview-content&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We&#39;re always hiring software engineers for all of our offices. Technology is at the core of how we approach our work, and engineers are intimately involved in every area of the business.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are big believers in functional programming and use OCaml, a statically typed functional programming language, as our primary tool. More recently, Python has become a vital part of Jane Street\u2019s research and trading work, acting as the go-to language for data analysis, visualization, and machine learning.&lt;/p&gt;\n&lt;p&gt;We also believe in the value of open source software, using it in our daily work and releasing over a million lines of our own code as open source.&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Top-notch programming skills&lt;/li&gt;\n&lt;li&gt;Deep experience with\u2014and love for\u2014technology. There&#39;s no specific checklist; we use software to approach a variety of problems, so we&#39;re interested in everything from machine learning to systems administration to programming language design&lt;/li&gt;\n&lt;li&gt;Strong interpersonal skills. Software engineering at Jane Street is highly collaborative, and we are looking for people who can work effectively in small, close-knit teams&lt;/li&gt;\n&lt;li&gt;We &lt;em&gt;don\u2019t &lt;/em&gt;expect you to have experience with functional programming, OCaml, Python, or finance; we\u2019re happy to hire talented engineers and teach them what they need to know.&lt;/li&gt;\n&lt;li&gt;Fluency in English required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;If you&#39;d like to get an idea of what we cover in our software engineering interview process, you can visit our &lt;a href=&quot;https://www.janestreet.com/preparing-for-a-software-engineering-interview/&quot;&gt;interview prep page&lt;/a&gt;.&lt;/p&gt;\n&lt;/div&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;If you&#39;re a re",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/software-engineer-london-73611",
-    "source": "Arbeitnow",
-    "posted_at": "2026-12-31T09:55:16+00:00",
-    "tags": [
-      "Software Engineering"
+      "Remote",
+      "Software Development"
     ],
     "match_score": 2,
     "matched_skills": [
@@ -188,15 +192,19 @@
     ]
   },
   {
-    "title": "IT Infrastructure Security Engineer",
-    "company": "Janestreet",
-    "location": "London",
-    "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for an Infrastructure Security Engineer with a strong cross platform engineering background and practical exposure to modern platform security controls to help our global team secure Jane Street\u2019s IT platforms. In this role, you\u2019ll need strong judgement and discerning taste to prioritise potentially complex and extensive remediation efforts. You&#39;ll help decide where we focus our resources, providing technical advice and making decisions on behalf of the group where needed. We&#39;re looking for builders: people who spend their time writing code and automation (e.g. PowerShell modules, Python) and integrating security products via their APIs, rather than primarily configuring and operating the tools themselves.&lt;/p&gt;\n&lt;p&gt;In this role, you will proactively propose, design, test, implement and document strategic security controls. You will coordinate and deliver security solutions across our IT platforms while identifying opportunities to further automate intelligent workflows. You will help secure internal IT and remote working platforms through a combination of hands-on technical work, consultancy and security influence to the wider IT team. This role will encompass a range of responsibilities, including building security controls that scale, investigating emerging threats, developing new security tooling and driving vulnerability management initiatives.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;This position sits within our IT Engineering group, a highly dedicated team of engineers who monitor and manage our environment across a physical/virtual computing landscape that spans three continents. Your analytical thinking and expertise will be invaluable as we support the daily work of our colleagues and keep our systems operating at the highest standard.&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;About You&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Proficient in securing Windows OS platforms and resolving complex technical issues",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/it-infrastructure-security-engineer-london-460596",
+    "title": "Engineering Manager for Government Solutions (f/m/x)",
+    "company": "LiveEO GmbH",
+    "location": "LiveEO GmbH Berlin Office (Hybrid)",
+    "description": "<br><strong>Build the Market Leader in Satellite Analytics with us at LiveEO</strong><p>We are looking for an Engineering Manager, Platform &amp; Delivery (f/m/x) to lead how Sektion 4, LiveEO's government-solutions team, builds software and AI services for mission-critical applications. We build AI and geospatial software for governmental and armed-forces customers.<br><br>Our project portfolio is growing faster than expected. Much of the demand is about operationalizing our applications and AI software, which have to integrate with systems our customers already run. You will own two things: the development of our platform and applications, and the delivery of several customer projects in parallel.<br><br>You will also lead people. Sektion 4 is organised as a matrix: engineers report by function and are assigned to projects as needs change. You will take over line management for part of the team and work as the right hand of the Sektion 4 lead.<br><br>Tech stack &amp; tools, which potential candidate will work with:<ul><li>Languages: TypeScript (backend and frontend), Python</li><li>Cloud &amp; Infrastructure as Code: AWS, Terraform</li><li>Containers &amp; orchestration: Docker, Kubernetes</li><li>CI/CD: GitLab</li><li>Workloads &amp; data: Prefect, Anyscale/Ray, PostgreSQL</li><li>Geospatial: GDAL, Rasterio, STAC</li><li>On-prem: air-gapped Linux GPU environment with SLURM and self-hosted developer tooling</li></ul></p><br><strong>Your challenge</strong><p><ul><li>Own project delivery: run several customer projects in parallel from kickoff to acceptance: scope, plan, staff, track milestones, and manage risks and changes with the customer.</li><li>Lead platform and application development: set direction and priorities for the software Sektion 4 builds and reuses across projects, and decide what belongs in a shared platform versus a project-specific build.</li><li>Line management: lead part of the team of 4-6 people as their manager: 1:1s, feedback, performance rev",
+    "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
     "source": "Arbeitnow",
-    "posted_at": "2026-12-31T09:55:16+00:00",
+    "posted_at": "2026-12-31T21:32:38+00:00",
     "tags": [
-      "IT and Systems Engineering"
+      "TypeScript",
+      "People management",
+      "Python",
+      "AWS",
+      "Kubernetes"
     ],
     "match_score": 2,
     "matched_skills": [
